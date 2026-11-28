@@ -1,53 +1,53 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T17:48:14+00:00",
-  "date": "2026-11-27",
-  "date_nl": "vrijdag 27 november 2026",
-  "mail_date": "2026-11-28",
-  "data_until": "2026-11-28T17:44:57+00:00",
+  "generated_at": "2026-11-28T23:58:46+00:00",
+  "date": "2026-11-28",
+  "date_nl": "zaterdag 28 november 2026",
+  "mail_date": "2026-11-29",
+  "data_until": "2026-11-28T22:45:00+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 101,
-    "avg_year": 76,
+    "plays": 125,
+    "avg_year": 77,
     "year": 2026,
     "verdict": "boven",
-    "line": "Gisteren: 101 nummers — boven je daggemiddelde van 2026 (76)."
+    "line": "Gisteren: 125 nummers — ruim boven je daggemiddelde van 2026 (77; +62%)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds december 2019 weer Édith Piaf (1× gisteren)."
+      "text": "Voor het eerst sinds oktober 2015 weer Ruby Rushton (1× gisteren)."
     },
     {
       "type": "discoveries",
       "label": "Ontdekkingen",
-      "text": "10 artiesten hoorde je gisteren voor het eerst, o.a. Jakub Dubik, Jaja, KatzPascale."
+      "text": "6 artiesten hoorde je gisteren voor het eerst, o.a. Purelink, Don Glori, Raisa K."
     },
     {
       "type": "shelf",
       "label": "Kast × luisteren",
-      "text": "The Band – The Last Waltz (DVD DVD-Video PAL Special Edition) staat al sinds september 2024 in je kast; gisteren 14 nummers van gedraaid."
+      "text": "Daft Punk – Random Access Memories (CD Album Stereo) staat al sinds maart 2024 in je kast; gisteren 13 nummers van gedraaid."
     }
   ],
   "tip": {
-    "date": "2026-11-28",
-    "faded_line": "Henry Jackman – Uncharted 4: A Thief's End (Original Soundtrack) — 244× gedraaid, piek in 2019, laatst op 28 juni 2021.",
+    "date": "2026-11-29",
+    "faded_line": "Tycho – Awake — 219× gedraaid, piek in 2014, laatst op 16 juni 2025.",
     "faded": {
       "type": "album",
-      "artist": "Henry Jackman",
-      "album": "Uncharted 4: A Thief's End (Original Soundtrack)",
-      "plays": 244,
-      "peak_year": 2019,
-      "last_played": "2021-06-28",
-      "rank": 180,
+      "artist": "Tycho",
+      "album": "Awake",
+      "plays": 219,
+      "peak_year": 2014,
+      "last_played": "2025-06-16",
+      "rank": 220,
       "in_collection": false
     },
-    "kast_line": "The Rolling Stones – Steel Wheels (1989, cd), nog nooit gedraaid.",
+    "kast_line": "Ryuichi Sakamoto – High Heels Soundtrack (1991, cd), nog nooit gedraaid.",
     "followup_line": "De tip van 22 november heb je opgevolgd: Robbie Williams – Sing When You're Winning (1×).",
     "stats": {
-      "given": 35,
+      "given": 36,
       "followed": 12
     }
   },
@@ -55,40 +55,26 @@
     "lastfm": {
       "highlights": [
         {
-          "type": "first-artist",
-          "name": "July Skies",
-          "total": 491,
-          "year": "2009"
-        },
-        {
-          "type": "m-track",
-          "artist": "Tosca",
-          "title": "Suzuki (Burnt Friedman/Nonplace dub)",
-          "n": 25,
-          "year": "2014"
-        },
-        {
-          "type": "first-track",
-          "artist": "Portishead",
-          "title": "Sour Times",
-          "total": 35,
-          "year": "2008"
+          "type": "m-artist",
+          "name": "The Beatles",
+          "n": 1500,
+          "year": "2017"
         },
         {
           "type": "busiest",
-          "year": "2019",
-          "plays": 113,
+          "year": "2024",
+          "plays": 93,
           "top": {
-            "name": "Michel de Hey",
-            "plays": 9
+            "name": "U2",
+            "plays": 22
           }
         },
         {
           "type": "quietest",
-          "year": "2007",
+          "year": "2005",
           "plays": 3,
           "top": {
-            "name": "The Opposites feat. Dio, Willie Wartaal",
+            "name": "Pharrell",
             "plays": 1
           }
         }
@@ -96,180 +82,184 @@
       "years": [
         {
           "year": "2025",
-          "plays": 3,
+          "plays": 79,
           "top": {
-            "name": "Paul Simon",
-            "plays": 1
+            "name": "Eric Clapton",
+            "plays": 16
           }
         },
         {
           "year": "2024",
-          "plays": 46,
+          "plays": 93,
           "top": {
-            "name": "Stanley Jordan",
-            "plays": 7
+            "name": "U2",
+            "plays": 22
           }
         },
         {
           "year": "2023",
-          "plays": 73,
+          "plays": 70,
           "top": {
-            "name": "Jungle by Night",
-            "plays": 50
+            "name": "The Prodigy",
+            "plays": 7
           }
         },
         {
           "year": "2022",
-          "plays": 37,
+          "plays": 74,
           "top": {
-            "name": "Calvin Harris",
+            "name": "Max Richter",
             "plays": 13
           }
         },
         {
           "year": "2021",
-          "plays": 48,
+          "plays": 38,
           "top": {
-            "name": "Marvin Gaye",
+            "name": "John Coltrane",
             "plays": 2
           }
         },
         {
           "year": "2020",
-          "plays": 77,
+          "plays": 6,
           "top": {
-            "name": "Tosca",
-            "plays": 5
-          }
-        },
-        {
-          "year": "2019",
-          "plays": 113,
-          "top": {
-            "name": "Michel de Hey",
-            "plays": 9
-          }
-        },
-        {
-          "year": "2018",
-          "plays": 37,
-          "top": {
-            "name": "Vincent Diamante",
-            "plays": 10
-          }
-        },
-        {
-          "year": "2017",
-          "plays": 64,
-          "top": {
-            "name": "Elbow",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2016",
-          "plays": 19,
-          "top": {
-            "name": "PolyNation",
-            "plays": 6
-          }
-        },
-        {
-          "year": "2015",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2014",
-          "plays": 56,
-          "top": {
-            "name": "Up, Bustle & Out",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2013",
-          "plays": 28,
-          "top": {
-            "name": "The Knife",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 15,
-          "top": {
-            "name": "Wagon Christ",
-            "plays": 4
-          }
-        },
-        {
-          "year": "2011",
-          "plays": 9,
-          "top": {
-            "name": "Hans Zimmer",
-            "plays": 9
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 48,
-          "top": {
-            "name": "Paul Kalkbrenner",
-            "plays": 13
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 10,
-          "top": {
-            "name": "Sia",
+            "name": "Kiesza",
             "plays": 1
           }
         },
         {
-          "year": "2008",
-          "plays": 104,
+          "year": "2019",
+          "plays": 92,
           "top": {
-            "name": "Yann Tiersen",
+            "name": "De Gouden Nachtegaaltjes",
+            "plays": 20
+          }
+        },
+        {
+          "year": "2018",
+          "plays": 64,
+          "top": {
+            "name": "Joris de Man",
+            "plays": 32
+          }
+        },
+        {
+          "year": "2017",
+          "plays": 59,
+          "top": {
+            "name": "Hans Zimmer",
+            "plays": 3
+          }
+        },
+        {
+          "year": "2016",
+          "plays": 57,
+          "top": {
+            "name": "Brian Eno",
+            "plays": 18
+          }
+        },
+        {
+          "year": "2015",
+          "plays": 22,
+          "top": {
+            "name": "Beastie Boys",
+            "plays": 3
+          }
+        },
+        {
+          "year": "2014",
+          "plays": 11,
+          "top": {
+            "name": "Samson & Gert",
+            "plays": 3
+          }
+        },
+        {
+          "year": "2013",
+          "plays": 32,
+          "top": {
+            "name": "RJD2",
+            "plays": 16
+          }
+        },
+        {
+          "year": "2012",
+          "plays": 9,
+          "top": {
+            "name": "Seba",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2010",
+          "plays": 84,
+          "top": {
+            "name": "Moby",
+            "plays": 14
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 59,
+          "top": {
+            "name": "Coldplay",
+            "plays": 21
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 70,
+          "top": {
+            "name": "De Jeugd van Tegenwoordig",
             "plays": 19
           }
         },
         {
           "year": "2007",
-          "plays": 3,
+          "plays": 16,
           "top": {
-            "name": "The Opposites feat. Dio, Willie Wartaal",
-            "plays": 1
+            "name": "Wir sind Helden",
+            "plays": 13
           }
         },
         {
           "year": "2006",
-          "plays": 15,
+          "plays": 39,
           "top": {
-            "name": "Acda en de Munnik",
-            "plays": 8
+            "name": "Nelly Furtado",
+            "plays": 16
           }
         },
         {
           "year": "2005",
-          "plays": 0,
-          "top": null
+          "plays": 3,
+          "top": {
+            "name": "Pharrell",
+            "plays": 1
+          }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Acda en de Munnik",
-      "Calvin Harris",
-      "Elbow",
+      "Beastie Boys",
+      "Coldplay",
+      "Eric Clapton",
       "Hans Zimmer",
-      "Marvin Gaye",
-      "Michel De Hey",
-      "Paul Simon",
-      "Portishead",
-      "Stanley Jordan",
-      "Tosca",
-      "Yann Tiersen"
+      "John Coltrane",
+      "Max Richter",
+      "Moby",
+      "Nelly Furtado",
+      "The Beatles",
+      "The Prodigy",
+      "U2",
+      "Wir Sind Helden"
     ],
     "discogs": []
   }
