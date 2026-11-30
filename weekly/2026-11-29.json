@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T04:10:28+00:00",
- "data_until": "2026-11-29T13:13:00+00:00",
+ "generated_at": "2026-11-30T15:02:30+00:00",
+ "data_until": "2026-11-30T13:55:38+00:00",
  "sync_ok": true,
  "period": {
   "from": "2026-11-23",
@@ -1672,184 +1672,184 @@
  },
  "recent": [
   {
-   "ts": "2026-11-29T14:13:00+01:00",
-   "artist": "Tosca",
-   "track": "Orozco",
-   "album": "Suzuki"
+   "ts": "2026-11-30T14:55:38+01:00",
+   "artist": "Gareth Coker",
+   "track": "The Ancestral Trees",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T14:08:50+01:00",
-   "artist": "Tosca",
-   "track": "Annanas",
-   "album": "Suzuki"
+   "ts": "2026-11-30T14:53:49+01:00",
+   "artist": "Gareth Coker",
+   "track": "Down the Moon Grotto",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T14:02:30+01:00",
-   "artist": "Tosca",
-   "track": "Suzuki",
-   "album": "Suzuki"
+   "ts": "2026-11-30T14:49:54+01:00",
+   "artist": "Gareth Coker",
+   "track": "Thornfelt Swamp (feat. Tom Boyd)",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:57:20+01:00",
-   "artist": "The Whitest Boy Alive",
-   "track": "All Ears",
-   "album": "Dreams"
+   "ts": "2026-11-30T14:45:47+01:00",
+   "artist": "Gareth Coker",
+   "track": "Kuro's Tale I - Her Rage",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:53:40+01:00",
-   "artist": "The Whitest Boy Alive",
-   "track": "Golden Cage",
-   "album": "Dreams"
+   "ts": "2026-11-30T14:44:31+01:00",
+   "artist": "Gareth Coker",
+   "track": "The Spirit Tree (feat. Aeralie Brighton)",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:48:49+01:00",
-   "artist": "The Whitest Boy Alive",
-   "track": "Borders",
-   "album": "Dreams"
+   "ts": "2026-11-30T14:42:42+01:00",
+   "artist": "Gareth Coker",
+   "track": "Up the Spirit Caverns Walls (feat. Tom Boyd)",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:44:09+01:00",
-   "artist": "The Whitest Boy Alive",
-   "track": "Figures",
-   "album": "Dreams"
+   "ts": "2026-11-30T13:59:45+01:00",
+   "artist": "Gareth Coker",
+   "track": "Finding Sein",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:39:19+01:00",
-   "artist": "The Whitest Boy Alive",
-   "track": "Don't Give Up",
-   "album": "Dreams"
+   "ts": "2026-11-30T13:57:59+01:00",
+   "artist": "Gareth Coker",
+   "track": "First Steps Into Sunken Glades",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:33:39+01:00",
-   "artist": "The Whitest Boy Alive",
-   "track": "Done With You",
-   "album": "Dreams"
+   "ts": "2026-11-30T13:53:25+01:00",
+   "artist": "Gareth Coker",
+   "track": "Inspiriting",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:29:19+01:00",
-   "artist": "The Whitest Boy Alive",
-   "track": "Fireworks",
-   "album": "Dreams"
+   "ts": "2026-11-30T13:52:02+01:00",
+   "artist": "Gareth Coker",
+   "track": "The Blinded Forest",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:25:49+01:00",
-   "artist": "The Whitest Boy Alive",
-   "track": "Inflation",
-   "album": "Dreams"
+   "ts": "2026-11-30T13:48:34+01:00",
+   "artist": "Gareth Coker",
+   "track": "Calling Out",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:22:19+01:00",
-   "artist": "The Whitest Boy Alive",
-   "track": "Above You",
-   "album": "Dreams"
+   "ts": "2026-11-30T13:47:06+01:00",
+   "artist": "Gareth Coker",
+   "track": "Naru, Embracing the Light (feat. Rachel Mellis)",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:18:59+01:00",
-   "artist": "The Whitest Boy Alive",
-   "track": "Burning",
-   "album": "Dreams"
+   "ts": "2026-11-30T13:45:42+01:00",
+   "artist": "Gareth Coker",
+   "track": "Ori, Lost In the Storm (feat. Aeralie Brighton)",
+   "album": "Ori and the Blind Forest (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:14:19+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Dag Sinterklaasje",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T13:44:17+01:00",
+   "artist": "Gareth Coker",
+   "track": "Main Theme",
+   "album": "Ori and the Will of the Wisps (Original Soundtrack)"
   },
   {
-   "ts": "2026-11-29T13:12:49+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "De Zak Van Sinterklaas",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T13:42:29+01:00",
+   "artist": "Extrawelt",
+   "track": "Error Medley",
+   "album": "Error Medley EP"
   },
   {
-   "ts": "2026-11-29T13:10:59+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Sinterklaas Goed Heiligman",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T13:39:20+01:00",
+   "artist": "Extrawelt",
+   "track": "Der Dicke Mann Von Nebenan",
+   "album": "Error Medley EP"
   },
   {
-   "ts": "2026-11-29T13:09:09+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Sinterklaas Die Goede Heer",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T13:31:43+01:00",
+   "artist": "Extrawelt",
+   "track": "Unter Tage",
+   "album": "Error Medley EP"
   },
   {
-   "ts": "2026-11-29T13:07:39+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Strooien, Strooien, Strooien",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T12:24:00+01:00",
+   "artist": "Cris Velasco & Sascha Dikiciyan",
+   "track": "Creation",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T13:05:59+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Rommeldebommel",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T12:21:40+01:00",
+   "artist": "Christopher Lennertz",
+   "track": "Betrayal",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T13:04:09+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Op De Hoge, Hoge Daken",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T12:18:48+01:00",
+   "artist": "Faunts",
+   "track": "Das Malefitz",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T13:02:19+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Hoort Wie Klopt Daar Kind'ren?",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T12:14:42+01:00",
+   "artist": "Clint Mansell & Sam Hulick",
+   "track": "An End, Once and for All",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T13:00:39+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "O, Kom Er Eens Kijken",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T12:11:50+01:00",
+   "artist": "Sam Hulick",
+   "track": "I'm Proud Of You",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T12:58:59+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Wat Heb Je In Je Schoen Gelegd?",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T12:10:34+01:00",
+   "artist": "Sam Hulick",
+   "track": "We Face Our Enemy Together",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T12:57:59+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Sinterklaasje Bonne, Bonne, Bonne",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T12:08:55+01:00",
+   "artist": "Sam Hulick",
+   "track": "The Fleets Arrive",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T12:57:19+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Sinterklaas, Zegt Moe",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T12:07:14+01:00",
+   "artist": "Sam Hulick",
+   "track": "I Was Lost Without You",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T12:56:18+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Sinterklaas Kapoentje",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T11:59:24+01:00",
+   "artist": "Christopher Lennertz",
+   "track": "Stand Strong, Stand Together",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T12:55:38+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Daar Wordt Aan De Deur Geklopt",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T11:57:31+01:00",
+   "artist": "Cris Velasco & Sascha Dikiciyan",
+   "track": "Reaper Chase",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T12:54:28+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Zie De Maan Schijnt Door De Bomen",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T11:55:29+01:00",
+   "artist": "Cris Velasco & Sascha Dikiciyan",
+   "track": "Defeat",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T12:53:08+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Zachtjes Gaan De Paardevoetjes",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T11:52:11+01:00",
+   "artist": "Cris Velasco & Sascha Dikiciyan",
+   "track": "Prothean Beacon",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   },
   {
-   "ts": "2026-11-29T12:51:38+01:00",
-   "artist": "De Leeuwerikjes",
-   "track": "Hoor, De Wind Waait Door De Bomen",
-   "album": "Sinterklaas Is Jarig"
+   "ts": "2026-11-30T11:48:52+01:00",
+   "artist": "Cris Velasco & Sascha Dikiciyan",
+   "track": "Aralakh Company",
+   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
   }
  ],
  "kast": {
@@ -2201,12 +2201,6 @@
     "lastPlayed": "2019-03-17"
    },
    {
-    "name": "Sam Hulick",
-    "plays": 158,
-    "peakYear": "2014",
-    "lastPlayed": "2023-02-13"
-   },
-   {
     "name": "David García Díaz",
     "plays": 151,
     "peakYear": "2019",
@@ -2361,6 +2355,12 @@
     "plays": 102,
     "peakYear": "2014",
     "lastPlayed": "2015-01-25"
+   },
+   {
+    "name": "Richard Cheese",
+    "plays": 100,
+    "peakYear": "2007",
+    "lastPlayed": "2009-03-25"
    }
   ]
  },
