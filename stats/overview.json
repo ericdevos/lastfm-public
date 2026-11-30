@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-23T14:13:29+00:00",
- "data_until": "2026-11-23T11:05:52+00:00",
- "asof": "2026-11-23",
+ "generated_at": "2026-11-30T00:44:40+00:00",
+ "data_until": "2026-11-29T13:13:00+00:00",
+ "asof": "2026-11-30",
  "months": [
   {
    "m": "2005-02",
@@ -1051,19 +1051,19 @@
  "top20": [
   {
    "name": "The Beatles",
-   "n": 3227
+   "n": 3230
   },
   {
    "name": "Röyksopp",
-   "n": 3111
-  },
-  {
-   "name": "Beastie Boys",
-   "n": 2414
+   "n": 3113
   },
   {
    "name": "Daft Punk",
-   "n": 2404
+   "n": 2420
+  },
+  {
+   "name": "Beastie Boys",
+   "n": 2415
   },
   {
    "name": "Jason Mraz",
@@ -1079,15 +1079,15 @@
   },
   {
    "name": "Bonobo",
-   "n": 1708
+   "n": 1721
   },
   {
    "name": "The xx",
-   "n": 1647
+   "n": 1648
   },
   {
    "name": "Thievery Corporation",
-   "n": 1637
+   "n": 1638
   },
   {
    "name": "Yann Tiersen",
@@ -1103,19 +1103,19 @@
   },
   {
    "name": "The Prodigy",
-   "n": 1427
+   "n": 1428
   },
   {
    "name": "John Mayer",
-   "n": 1400
-  },
-  {
-   "name": "Tosca",
-   "n": 1350
+   "n": 1426
   },
   {
    "name": "Air",
-   "n": 1345
+   "n": 1353
+  },
+  {
+   "name": "Tosca",
+   "n": 1353
   },
   {
    "name": "Acda en de Munnik",
@@ -1127,53 +1127,53 @@
   },
   {
    "name": "The Cinematic Orchestra",
-   "n": 1252
+   "n": 1255
   }
  ],
  "top30d": [
   {
    "name": "Air",
-   "n": 99
+   "n": 80
   },
   {
    "name": "Röyksopp",
-   "n": 69
+   "n": 62
   },
   {
    "name": "Justin Hurwitz",
    "n": 59
   },
   {
+   "name": "Daft Punk",
+   "n": 55
+  },
+  {
    "name": "Koji Kondo",
    "n": 53
-  },
-  {
-   "name": "MF DOOM",
-   "n": 53
-  },
-  {
-   "name": "Daft Punk",
-   "n": 51
   },
   {
    "name": "Michiel Borstlap",
    "n": 46
   },
   {
-   "name": "Putumayo",
-   "n": 43
-  },
-  {
-   "name": "Frédéric Chopin",
+   "name": "Thievery Corporation",
    "n": 35
   },
   {
    "name": "Max Richter",
    "n": 34
+  },
+  {
+   "name": "Putumayo",
+   "n": 33
+  },
+  {
+   "name": "The Band",
+   "n": 31
   }
  ],
  "top30d_period": {
-  "from": "2026-10-24",
-  "to": "2026-11-22"
+  "from": "2026-10-31",
+  "to": "2026-11-29"
  }
 }
