@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T16:32:40+00:00",
+  "generated_at": "2026-12-01T19:58:36+00:00",
   "date": "2026-11-30",
   "date_nl": "maandag 30 november 2026",
   "mail_date": "2026-12-01",
-  "data_until": "2026-12-01T16:05:59+00:00",
+  "data_until": "2026-12-01T19:02:27+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 71,
-    "avg_year": 76,
+    "plays": 72,
+    "avg_year": 77,
     "year": 2026,
     "verdict": "gelijk",
-    "line": "Gisteren: 71 nummers — ongeveer gelijk aan je daggemiddelde van 2026 (76)."
+    "line": "Gisteren: 72 nummers — ongeveer gelijk aan je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
