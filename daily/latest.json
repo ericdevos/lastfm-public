@@ -1,53 +1,53 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T14:22:36+00:00",
-  "date": "2026-11-29",
-  "date_nl": "zondag 29 november 2026",
-  "mail_date": "2026-11-30",
-  "data_until": "2026-11-30T13:55:38+00:00",
+  "generated_at": "2026-12-01T06:05:54+00:00",
+  "date": "2026-11-30",
+  "date_nl": "maandag 30 november 2026",
+  "mail_date": "2026-12-01",
+  "data_until": "2026-11-30T21:46:55+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 73,
-    "avg_year": 77,
+    "plays": 71,
+    "avg_year": 76,
     "year": 2026,
     "verdict": "gelijk",
-    "line": "Gisteren: 73 nummers — ongeveer gelijk aan je daggemiddelde van 2026 (77)."
+    "line": "Gisteren: 71 nummers — ongeveer gelijk aan je daggemiddelde van 2026 (76)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds mei 2025 weer Lou Donaldson (1× gisteren)."
+      "text": "Voor het eerst sinds mei 2021 weer Faunts (1× gisteren)."
+    },
+    {
+      "type": "new",
+      "label": "Nieuwe aanwinst",
+      "text": "Je nieuwe aanwinst MF DOOM – MM..Food (CD Album Reissue Repress, binnen sinds 28 oktober) draaide je gisteren 4×."
     },
     {
       "type": "shelf",
       "label": "Kast × luisteren",
-      "text": "Tosca – Suzuki (CD Album) staat al sinds september 2024 in je kast; gisteren 3 nummers van gedraaid."
-    },
-    {
-      "type": "top",
-      "label": "Topper",
-      "text": "De Leeuwerikjes was je topper met 24 nummers (vooral Sinterklaas Is Jarig); in totaal 48 plays sinds december 2025."
+      "text": "Placebo – Once More With Feeling (Singles 1996-2004) (CD Compilation Copy Protected Stereo) staat al sinds februari 2024 in je kast; gisteren 5 nummers van gedraaid."
     }
   ],
   "tip": {
-    "date": "2026-11-30",
-    "faded_line": "Pantha du Prince – Black Noise — 213× gedraaid, piek in 2015, laatst op 23 oktober 2024.",
+    "date": "2026-12-01",
+    "faded_line": "Mick Gordon – DOOM (Original Game Soundtrack) — 345× gedraaid, piek in 2016, laatst op 23 augustus 2023.",
     "faded": {
       "type": "album",
-      "artist": "Pantha du Prince",
-      "album": "Black Noise",
-      "plays": 213,
-      "peak_year": 2015,
-      "last_played": "2024-10-23",
-      "rank": 233,
+      "artist": "Mick Gordon",
+      "album": "DOOM (Original Game Soundtrack)",
+      "plays": 345,
+      "peak_year": 2016,
+      "last_played": "2023-08-23",
+      "rank": 80,
       "in_collection": false
     },
-    "kast_line": "Bruce Springsteen – Magic (2007, cd), pas 2× gedraaid.",
+    "kast_line": "R.E.M. – Monster (1994, cd), nog nooit gedraaid.",
     "followup_line": "De tip van 22 november heb je opgevolgd: Robbie Williams – Sing When You're Winning (1×).",
     "stats": {
-      "given": 37,
+      "given": 38,
       "followed": 13
     }
   },
@@ -56,224 +56,230 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Chilly Gonzales",
-          "total": 81,
-          "year": "2012"
+          "name": "London Philharmonic Orchestra",
+          "total": 280,
+          "year": "2011"
         },
         {
-          "type": "m-track",
-          "artist": "The Weeknd",
-          "title": "Blinding Lights",
-          "n": 75,
+          "type": "comeback",
+          "name": "VOF de Kunst",
+          "gapDays": 3651,
+          "since": "2014-12-03",
+          "plays": 19,
+          "before": 71,
           "year": "2024"
         },
         {
+          "type": "m-track",
+          "artist": "Massive Attack",
+          "title": "Unfinished Sympathy",
+          "n": 100,
+          "year": "2023"
+        },
+        {
           "type": "first-track",
-          "artist": "Baby Mammoth",
-          "title": "I'm Not Joking",
-          "total": 36,
-          "year": "2010"
+          "artist": "Anouk",
+          "title": "Good God",
+          "total": 65,
+          "year": "2007"
         },
         {
           "type": "busiest",
-          "year": "2022",
-          "plays": 104,
+          "year": "2024",
+          "plays": 161,
           "top": {
-            "name": "MF DOOM",
-            "plays": 7
+            "name": "VOF de Kunst",
+            "plays": 19
           }
         },
         {
           "type": "quietest",
-          "year": "2005",
-          "plays": 1,
+          "year": "2019",
+          "plays": 7,
           "top": {
-            "name": "Le Clerque",
-            "plays": 1
+            "name": "Video Game Players",
+            "plays": 6
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 92,
-          "top": {
-            "name": "Jazzamor",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2024",
-          "plays": 66,
+          "plays": 87,
           "top": {
             "name": "Simon & Garfunkel",
             "plays": 19
           }
         },
         {
-          "year": "2023",
-          "plays": 34,
+          "year": "2024",
+          "plays": 161,
           "top": {
-            "name": "Jimi Hendrix",
-            "plays": 3
+            "name": "VOF de Kunst",
+            "plays": 19
+          }
+        },
+        {
+          "year": "2023",
+          "plays": 70,
+          "top": {
+            "name": "The Beatles",
+            "plays": 14
           }
         },
         {
           "year": "2022",
-          "plays": 104,
+          "plays": 40,
           "top": {
-            "name": "MF DOOM",
-            "plays": 7
+            "name": "Fred again..",
+            "plays": 17
           }
         },
         {
           "year": "2021",
-          "plays": 40,
+          "plays": 87,
           "top": {
-            "name": "Guns N’ Roses",
-            "plays": 3
+            "name": "Abakus",
+            "plays": 2
           }
         },
         {
           "year": "2020",
-          "plays": 60,
+          "plays": 73,
           "top": {
-            "name": "Daddy Yankee",
-            "plays": 3
+            "name": "4TLR",
+            "plays": 24
           }
         },
         {
           "year": "2019",
-          "plays": 103,
+          "plays": 7,
           "top": {
-            "name": "Monique Smit",
-            "plays": 13
+            "name": "Video Game Players",
+            "plays": 6
           }
         },
         {
           "year": "2018",
-          "plays": 53,
-          "top": {
-            "name": "The 1975",
-            "plays": 15
-          }
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2017",
-          "plays": 42,
+          "plays": 54,
           "top": {
-            "name": "The Mercury Program",
-            "plays": 9
+            "name": "Foo Fighters",
+            "plays": 11
           }
         },
         {
           "year": "2016",
-          "plays": 6,
+          "plays": 28,
           "top": {
-            "name": "Metallica",
-            "plays": 4
+            "name": "Tycho",
+            "plays": 7
           }
         },
         {
           "year": "2015",
-          "plays": 46,
-          "top": {
-            "name": "Audion",
-            "plays": 5
-          }
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2014",
-          "plays": 96,
+          "plays": 91,
           "top": {
-            "name": "Up, Bustle & Out",
+            "name": "Angus & Julia Stone",
             "plays": 17
           }
         },
         {
           "year": "2013",
-          "plays": 1,
+          "plays": 99,
           "top": {
-            "name": "TARZAN;Chantal Janzen;Ron Link",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 53,
-          "top": {
-            "name": "Alicia Keys",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2011",
-          "plays": 58,
-          "top": {
-            "name": "Daft Punk",
-            "plays": 22
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 52,
-          "top": {
-            "name": "Baby Mammoth",
-            "plays": 19
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 67,
-          "top": {
-            "name": "Alex Under",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 74,
-          "top": {
-            "name": "Dido",
-            "plays": 10
-          }
-        },
-        {
-          "year": "2007",
-          "plays": 24,
-          "top": {
-            "name": "Common",
+            "name": "The xx",
             "plays": 11
           }
         },
         {
-          "year": "2006",
-          "plays": 91,
+          "year": "2012",
+          "plays": 76,
           "top": {
-            "name": "Keane",
-            "plays": 12
+            "name": "Goldmund",
+            "plays": 15
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 34,
+          "top": {
+            "name": "London Philharmonic Orchestra",
+            "plays": 10
+          }
+        },
+        {
+          "year": "2010",
+          "plays": 70,
+          "top": {
+            "name": "DJ Paul Elstak",
+            "plays": 16
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 57,
+          "top": {
+            "name": "Beastie Boys",
+            "plays": 15
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 56,
+          "top": {
+            "name": "Krezip",
+            "plays": 25
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 17,
+          "top": {
+            "name": "Anouk",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2006",
+          "plays": 63,
+          "top": {
+            "name": "Pearl Jam",
+            "plays": 14
           }
         },
         {
           "year": "2005",
-          "plays": 1,
+          "plays": 29,
           "top": {
-            "name": "Le Clerque",
-            "plays": 1
+            "name": "Supertramp",
+            "plays": 6
           }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Alicia Keys",
-      "Daft Punk",
-      "Dido",
-      "Jimi Hendrix",
-      "Keane",
-      "MF Doom",
-      "Metallica",
+      "Anouk",
+      "Beastie Boys",
+      "Foo Fighters",
+      "Fred again..",
+      "Krezip",
+      "London Philharmonic Orchestra",
+      "Massive Attack",
+      "Pearl Jam",
       "Simon & Garfunkel",
-      "The Weeknd"
+      "Supertramp",
+      "The Beatles",
+      "The xx"
     ],
     "discogs": []
   }
