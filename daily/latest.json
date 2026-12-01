@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T13:21:59+00:00",
+  "generated_at": "2026-12-01T14:30:02+00:00",
   "date": "2026-11-30",
   "date_nl": "maandag 30 november 2026",
   "mail_date": "2026-12-01",
-  "data_until": "2026-12-01T11:24:03+00:00",
+  "data_until": "2026-12-01T14:22:17+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
@@ -42,7 +42,9 @@
       "peak_year": 2016,
       "last_played": "2023-08-23",
       "rank": 80,
-      "in_collection": false
+      "in_collection": false,
+      "rolling_stone_rank": null,
+      "in_1001": false
     },
     "kast_line": "R.E.M. – Monster (1994, cd), nog nooit gedraaid.",
     "followup_line": "De tip van 22 november heb je opgevolgd: Robbie Williams – Sing When You're Winning (1×).",
