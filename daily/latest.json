@@ -1,56 +1,56 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T19:58:36+00:00",
-  "date": "2026-11-30",
-  "date_nl": "maandag 30 november 2026",
-  "mail_date": "2026-12-01",
+  "generated_at": "2026-12-02T03:29:02+00:00",
+  "date": "2026-12-01",
+  "date_nl": "dinsdag 1 december 2026",
+  "mail_date": "2026-12-02",
   "data_until": "2026-12-01T19:02:27+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 72,
-    "avg_year": 77,
+    "plays": 60,
+    "avg_year": 76,
     "year": 2026,
-    "verdict": "gelijk",
-    "line": "Gisteren: 72 nummers — ongeveer gelijk aan je daggemiddelde van 2026 (77)."
+    "verdict": "onder",
+    "line": "Gisteren: 60 nummers — onder je daggemiddelde van 2026 (76)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds mei 2021 weer Faunts (1× gisteren)."
+      "text": "Voor het eerst sinds oktober 2023 weer Mick Gordon (21× gisteren)."
     },
     {
       "type": "new",
       "label": "Nieuwe aanwinst",
-      "text": "Je nieuwe aanwinst MF DOOM – MM..Food (CD Album Reissue Repress, binnen sinds 28 oktober) draaide je gisteren 4×."
+      "text": "Je haalde onlangs The Rolling Stones – The Rolling Stones in huis (30 oktober); gisteren draaide je 1 nummers van The Rolling Stones."
     },
     {
-      "type": "shelf",
-      "label": "Kast × luisteren",
-      "text": "Placebo – Once More With Feeling (Singles 1996-2004) (CD Compilation Copy Protected Stereo) staat al sinds februari 2024 in je kast; gisteren 5 nummers van gedraaid."
+      "type": "waiting",
+      "label": "Nog op de stapel",
+      "text": "Audioslave – Audioslave (CD Album, binnen sinds 7 oktober) wacht nog op zijn eerste draaibeurt."
     }
   ],
   "tip": {
-    "date": "2026-12-01",
-    "faded_line": "Mick Gordon – DOOM (Original Game Soundtrack) — 345× gedraaid, piek in 2016, laatst op 23 augustus 2023.",
+    "date": "2026-12-02",
+    "faded_line": "Simon & Garfunkel – The Essential Simon & Garfunkel — 211× gedraaid, piek in 2010, laatst op 24 mei 2025.",
     "faded": {
       "type": "album",
-      "artist": "Mick Gordon",
-      "album": "DOOM (Original Game Soundtrack)",
-      "plays": 345,
-      "peak_year": 2016,
-      "last_played": "2023-08-23",
-      "rank": 80,
+      "artist": "Simon & Garfunkel",
+      "album": "The Essential Simon & Garfunkel",
+      "plays": 211,
+      "peak_year": 2010,
+      "last_played": "2025-05-24",
+      "rank": 240,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "R.E.M. – Monster (1994, cd), nog nooit gedraaid.",
-    "followup_line": "De tip van 22 november heb je opgevolgd: Robbie Williams – Sing When You're Winning (1×).",
+    "kast_line": "Roni Size / Reprazent – In The Mode (2000, cd), nog nooit gedraaid.",
+    "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (21×).",
     "stats": {
-      "given": 38,
-      "followed": 14
+      "given": 39,
+      "followed": 15
     }
   },
   "onthisday": {
@@ -58,48 +58,47 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "London Philharmonic Orchestra",
-          "total": 280,
-          "year": "2011"
+          "name": "Cast Mary Poppins",
+          "total": 55,
+          "year": "2010"
         },
         {
           "type": "comeback",
-          "name": "VOF de Kunst",
-          "gapDays": 3651,
-          "since": "2014-12-03",
-          "plays": 19,
-          "before": 71,
+          "name": "Macy Gray",
+          "gapDays": 708,
+          "since": "2015-12-25",
+          "plays": 16,
+          "before": 189,
+          "year": "2017"
+        },
+        {
+          "type": "m-artist",
+          "name": "Röyksopp",
+          "n": 2000,
           "year": "2024"
         },
         {
-          "type": "m-track",
-          "artist": "Massive Attack",
-          "title": "Unfinished Sympathy",
-          "n": 100,
-          "year": "2023"
-        },
-        {
-          "type": "first-track",
-          "artist": "Anouk",
-          "title": "Good God",
-          "total": 65,
-          "year": "2007"
+          "type": "repeat",
+          "artist": "Kollektiv Turmstrasse",
+          "title": "Dazwischen - Original",
+          "n": 6,
+          "year": "2011"
         },
         {
           "type": "busiest",
-          "year": "2024",
-          "plays": 161,
+          "year": "2025",
+          "plays": 157,
           "top": {
-            "name": "VOF de Kunst",
+            "name": "Eric Clapton",
             "plays": 19
           }
         },
         {
           "type": "quietest",
-          "year": "2019",
-          "plays": 7,
+          "year": "2015",
+          "plays": 6,
           "top": {
-            "name": "Video Game Players",
+            "name": "Music For Programming",
             "plays": 6
           }
         }
@@ -107,58 +106,58 @@
       "years": [
         {
           "year": "2025",
-          "plays": 87,
+          "plays": 157,
           "top": {
-            "name": "Simon & Garfunkel",
+            "name": "Eric Clapton",
             "plays": 19
           }
         },
         {
           "year": "2024",
-          "plays": 161,
+          "plays": 86,
           "top": {
-            "name": "VOF de Kunst",
-            "plays": 19
+            "name": "Röyksopp",
+            "plays": 8
           }
         },
         {
           "year": "2023",
-          "plays": 70,
+          "plays": 44,
           "top": {
-            "name": "The Beatles",
-            "plays": 14
+            "name": "Red&White Crowd",
+            "plays": 3
           }
         },
         {
           "year": "2022",
-          "plays": 40,
+          "plays": 64,
           "top": {
-            "name": "Fred again..",
-            "plays": 17
+            "name": "Metallica",
+            "plays": 4
           }
         },
         {
           "year": "2021",
-          "plays": 87,
+          "plays": 83,
           "top": {
-            "name": "Abakus",
-            "plays": 2
+            "name": "Fred V & Grafix",
+            "plays": 13
           }
         },
         {
           "year": "2020",
-          "plays": 73,
+          "plays": 43,
           "top": {
-            "name": "4TLR",
-            "plays": 24
+            "name": "Dominik Eulberg",
+            "plays": 3
           }
         },
         {
           "year": "2019",
-          "plays": 7,
+          "plays": 14,
           "top": {
-            "name": "Video Game Players",
-            "plays": 6
+            "name": "Gui Boratto",
+            "plays": 1
           }
         },
         {
@@ -168,120 +167,117 @@
         },
         {
           "year": "2017",
-          "plays": 54,
+          "plays": 119,
           "top": {
-            "name": "Foo Fighters",
-            "plays": 11
+            "name": "Macy Gray",
+            "plays": 16
           }
         },
         {
           "year": "2016",
-          "plays": 28,
+          "plays": 8,
           "top": {
-            "name": "Tycho",
-            "plays": 7
+            "name": "Stephan Bodzin",
+            "plays": 4
           }
         },
         {
           "year": "2015",
-          "plays": 0,
-          "top": null
+          "plays": 6,
+          "top": {
+            "name": "Music For Programming",
+            "plays": 6
+          }
         },
         {
           "year": "2014",
-          "plays": 91,
-          "top": {
-            "name": "Angus & Julia Stone",
-            "plays": 17
-          }
-        },
-        {
-          "year": "2013",
-          "plays": 99,
-          "top": {
-            "name": "The xx",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 76,
+          "plays": 43,
           "top": {
             "name": "Goldmund",
             "plays": 15
           }
         },
         {
+          "year": "2013",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2012",
+          "plays": 63,
+          "top": {
+            "name": "Adele",
+            "plays": 12
+          }
+        },
+        {
           "year": "2011",
-          "plays": 34,
+          "plays": 43,
           "top": {
-            "name": "London Philharmonic Orchestra",
-            "plays": 10
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 70,
-          "top": {
-            "name": "DJ Paul Elstak",
-            "plays": 16
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 57,
-          "top": {
-            "name": "Beastie Boys",
+            "name": "De Jeugd van Tegenwoordig",
             "plays": 15
           }
         },
         {
-          "year": "2008",
-          "plays": 56,
+          "year": "2010",
+          "plays": 22,
           "top": {
-            "name": "Krezip",
-            "plays": 25
+            "name": "Andrew Lloyd Webber",
+            "plays": 8
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 15,
+          "top": {
+            "name": "Izmar",
+            "plays": 9
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 91,
+          "top": {
+            "name": "Coldplay",
+            "plays": 16
           }
         },
         {
           "year": "2007",
-          "plays": 17,
+          "plays": 66,
           "top": {
             "name": "Anouk",
-            "plays": 2
+            "plays": 12
           }
         },
         {
           "year": "2006",
-          "plays": 63,
+          "plays": 7,
           "top": {
-            "name": "Pearl Jam",
-            "plays": 14
+            "name": "Afrika Bambaataa and Soulsonic Force",
+            "plays": 1
           }
         },
         {
           "year": "2005",
-          "plays": 29,
+          "plays": 18,
           "top": {
-            "name": "Supertramp",
-            "plays": 6
+            "name": "Natalie Imbruglia",
+            "plays": 5
           }
         }
       ]
     },
     "lastfm_artists_in_collection": [
+      "Adele",
       "Anouk",
-      "Beastie Boys",
-      "Foo Fighters",
-      "Fred again..",
-      "Krezip",
-      "London Philharmonic Orchestra",
-      "Massive Attack",
-      "Pearl Jam",
-      "Simon & Garfunkel",
-      "Supertramp",
-      "The Beatles",
-      "The xx"
+      "Coldplay",
+      "Eric Clapton",
+      "Izmar",
+      "Macy Gray",
+      "Metallica",
+      "Natalie Imbruglia",
+      "Röyksopp"
     ],
     "discogs": []
   }
