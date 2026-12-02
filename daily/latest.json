@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T03:29:02+00:00",
+  "generated_at": "2026-12-02T18:21:12+00:00",
   "date": "2026-12-01",
   "date_nl": "dinsdag 1 december 2026",
   "mail_date": "2026-12-02",
-  "data_until": "2026-12-01T19:02:27+00:00",
+  "data_until": "2026-12-02T18:07:08+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 60,
+    "plays": 61,
     "avg_year": 76,
     "year": 2026,
     "verdict": "onder",
-    "line": "Gisteren: 60 nummers — onder je daggemiddelde van 2026 (76)."
+    "line": "Gisteren: 61 nummers — onder je daggemiddelde van 2026 (76)."
   },
   "highlights": [
     {
@@ -47,7 +47,7 @@
       "in_1001": false
     },
     "kast_line": "Roni Size / Reprazent – In The Mode (2000, cd), nog nooit gedraaid.",
-    "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (21×).",
+    "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
     "stats": {
       "given": 39,
       "followed": 15
