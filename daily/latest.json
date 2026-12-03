@@ -1,55 +1,55 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T21:57:18+00:00",
-  "date": "2026-12-01",
-  "date_nl": "dinsdag 1 december 2026",
-  "mail_date": "2026-12-02",
-  "data_until": "2026-12-02T18:07:08+00:00",
+  "generated_at": "2026-12-03T03:03:57+00:00",
+  "date": "2026-12-02",
+  "date_nl": "woensdag 2 december 2026",
+  "mail_date": "2026-12-03",
+  "data_until": "2026-12-02T20:57:21+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 61,
-    "avg_year": 76,
+    "plays": 139,
+    "avg_year": 77,
     "year": 2026,
-    "verdict": "onder",
-    "line": "Gisteren: 61 nummers — onder je daggemiddelde van 2026 (76)."
+    "verdict": "boven",
+    "line": "Gisteren: 139 nummers — ruim boven je daggemiddelde van 2026 (77; +81%)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds oktober 2023 weer Mick Gordon (21× gisteren)."
+      "text": "Voor het eerst sinds mei 2021 weer El Huervo (1× gisteren)."
     },
     {
       "type": "new",
       "label": "Nieuwe aanwinst",
-      "text": "Je haalde onlangs The Rolling Stones – The Rolling Stones in huis (30 oktober); gisteren draaide je 1 nummers van The Rolling Stones."
+      "text": "Je nieuwe aanwinst MF DOOM – Operation: Doomsday (CD Album Reissue, binnen sinds 5 november) draaide je gisteren 1×."
     },
     {
-      "type": "waiting",
-      "label": "Nog op de stapel",
-      "text": "Audioslave – Audioslave (CD Album, binnen sinds 7 oktober) wacht nog op zijn eerste draaibeurt."
+      "type": "milestone",
+      "label": "Mijlpaal",
+      "text": "Fleetwood Mac ging gisteren over de 1.000 plays (nu 1.000, eerst gehoord in juni 2006)."
     }
   ],
   "tip": {
-    "date": "2026-12-02",
-    "faded_line": "Simon & Garfunkel – The Essential Simon & Garfunkel — 211× gedraaid, piek in 2010, laatst op 24 mei 2025.",
+    "date": "2026-12-03",
+    "faded_line": "Paul Kalkbrenner – Berlin Calling — 208× gedraaid, piek in 2015, laatst op 21 augustus 2024.",
     "faded": {
       "type": "album",
-      "artist": "Simon & Garfunkel",
-      "album": "The Essential Simon & Garfunkel",
-      "plays": 211,
-      "peak_year": 2010,
-      "last_played": "2025-05-24",
-      "rank": 240,
+      "artist": "Paul Kalkbrenner",
+      "album": "Berlin Calling",
+      "plays": 208,
+      "peak_year": 2015,
+      "last_played": "2024-08-21",
+      "rank": 247,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Roni Size / Reprazent – In The Mode (2000, cd), nog nooit gedraaid.",
+    "kast_line": "Mike Oldfield – Amarok (1990, cd), pas 1× gedraaid.",
     "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
     "stats": {
-      "given": 39,
+      "given": 40,
       "followed": 15
     }
   },
@@ -57,227 +57,211 @@
     "lastfm": {
       "highlights": [
         {
-          "type": "first-artist",
-          "name": "Cast Mary Poppins",
-          "total": 55,
-          "year": "2010"
-        },
-        {
-          "type": "comeback",
-          "name": "Macy Gray",
-          "gapDays": 708,
-          "since": "2015-12-25",
-          "plays": 16,
-          "before": 189,
-          "year": "2017"
-        },
-        {
           "type": "m-artist",
-          "name": "Röyksopp",
-          "n": 2000,
-          "year": "2024"
+          "name": "System of a Down",
+          "n": 500,
+          "year": "2009"
         },
         {
-          "type": "repeat",
-          "artist": "Kollektiv Turmstrasse",
-          "title": "Dazwischen - Original",
-          "n": 6,
-          "year": "2011"
+          "type": "first-track",
+          "artist": "MGMT",
+          "title": "Kids",
+          "total": 41,
+          "year": "2008"
         },
         {
           "type": "busiest",
           "year": "2025",
-          "plays": 157,
+          "plays": 117,
           "top": {
-            "name": "Eric Clapton",
-            "plays": 19
+            "name": "Meindert Bosklopper",
+            "plays": 29
           }
         },
         {
           "type": "quietest",
-          "year": "2015",
-          "plays": 6,
+          "year": "2020",
+          "plays": 12,
           "top": {
-            "name": "Music For Programming",
-            "plays": 6
+            "name": "Sascha Funke",
+            "plays": 2
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 157,
+          "plays": 117,
           "top": {
-            "name": "Eric Clapton",
-            "plays": 19
+            "name": "Meindert Bosklopper",
+            "plays": 29
           }
         },
         {
           "year": "2024",
-          "plays": 86,
+          "plays": 96,
           "top": {
-            "name": "Röyksopp",
-            "plays": 8
+            "name": "Beastie Boys",
+            "plays": 13
           }
         },
         {
           "year": "2023",
-          "plays": 44,
+          "plays": 65,
           "top": {
-            "name": "Red&White Crowd",
+            "name": "Four Tet",
             "plays": 3
           }
         },
         {
           "year": "2022",
-          "plays": 64,
+          "plays": 51,
           "top": {
-            "name": "Metallica",
-            "plays": 4
-          }
-        },
-        {
-          "year": "2021",
-          "plays": 83,
-          "top": {
-            "name": "Fred V & Grafix",
-            "plays": 13
-          }
-        },
-        {
-          "year": "2020",
-          "plays": 43,
-          "top": {
-            "name": "Dominik Eulberg",
+            "name": "Grace George",
             "plays": 3
           }
         },
         {
-          "year": "2019",
-          "plays": 14,
+          "year": "2021",
+          "plays": 24,
           "top": {
-            "name": "Gui Boratto",
+            "name": "Zola Blood",
             "plays": 1
           }
         },
         {
-          "year": "2018",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2017",
-          "plays": 119,
+          "year": "2020",
+          "plays": 12,
           "top": {
-            "name": "Macy Gray",
-            "plays": 16
+            "name": "Sascha Funke",
+            "plays": 2
           }
         },
         {
-          "year": "2016",
-          "plays": 8,
+          "year": "2019",
+          "plays": 44,
           "top": {
-            "name": "Stephan Bodzin",
-            "plays": 4
-          }
-        },
-        {
-          "year": "2015",
-          "plays": 6,
-          "top": {
-            "name": "Music For Programming",
+            "name": "Howard Shore",
             "plays": 6
           }
         },
         {
-          "year": "2014",
-          "plays": 43,
+          "year": "2018",
+          "plays": 32,
           "top": {
-            "name": "Goldmund",
-            "plays": 15
+            "name": "Ed Sheeran",
+            "plays": 5
           }
         },
         {
-          "year": "2013",
+          "year": "2017",
+          "plays": 86,
+          "top": {
+            "name": "Acda en de Munnik",
+            "plays": 11
+          }
+        },
+        {
+          "year": "2016",
           "plays": 0,
           "top": null
         },
         {
-          "year": "2012",
-          "plays": 63,
+          "year": "2015",
+          "plays": 16,
           "top": {
-            "name": "Adele",
-            "plays": 12
+            "name": "Bryan Zentz",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2014",
+          "plays": 52,
+          "top": {
+            "name": "VOF de Kunst",
+            "plays": 19
+          }
+        },
+        {
+          "year": "2013",
+          "plays": 14,
+          "top": {
+            "name": "Aphex Twin",
+            "plays": 10
+          }
+        },
+        {
+          "year": "2012",
+          "plays": 21,
+          "top": {
+            "name": "Floex",
+            "plays": 11
           }
         },
         {
           "year": "2011",
-          "plays": 43,
+          "plays": 26,
           "top": {
-            "name": "De Jeugd van Tegenwoordig",
-            "plays": 15
+            "name": "ABBA",
+            "plays": 14
           }
         },
         {
           "year": "2010",
-          "plays": 22,
+          "plays": 64,
           "top": {
-            "name": "Andrew Lloyd Webber",
-            "plays": 8
+            "name": "Phil Collins",
+            "plays": 20
           }
         },
         {
           "year": "2009",
-          "plays": 15,
+          "plays": 58,
           "top": {
-            "name": "Izmar",
-            "plays": 9
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 91,
-          "top": {
-            "name": "Coldplay",
+            "name": "System of a Down",
             "plays": 16
           }
         },
         {
-          "year": "2007",
-          "plays": 66,
+          "year": "2008",
+          "plays": 100,
           "top": {
-            "name": "Anouk",
-            "plays": 12
+            "name": "DANGERDOOM",
+            "plays": 14
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 79,
+          "top": {
+            "name": "The Magic Numbers",
+            "plays": 13
           }
         },
         {
           "year": "2006",
-          "plays": 7,
+          "plays": 17,
           "top": {
-            "name": "Afrika Bambaataa and Soulsonic Force",
-            "plays": 1
+            "name": "Thirteen Senses",
+            "plays": 7
           }
         },
         {
           "year": "2005",
-          "plays": 18,
-          "top": {
-            "name": "Natalie Imbruglia",
-            "plays": 5
-          }
+          "plays": 0,
+          "top": null
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Adele",
-      "Anouk",
-      "Coldplay",
-      "Eric Clapton",
-      "Izmar",
-      "Macy Gray",
-      "Metallica",
-      "Natalie Imbruglia",
-      "Röyksopp"
+      "ABBA",
+      "Acda en de Munnik",
+      "Beastie Boys",
+      "Ed Sheeran",
+      "Howard Shore",
+      "Phil Collins",
+      "System Of A Down",
+      "The Magic Numbers"
     ],
     "discogs": []
   }
