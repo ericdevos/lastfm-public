@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T04:46:37+00:00",
+  "generated_at": "2026-12-04T11:31:33+00:00",
   "date": "2026-12-03",
   "date_nl": "donderdag 3 december 2026",
   "mail_date": "2026-12-04",
-  "data_until": "2026-12-03T18:56:56+00:00",
+  "data_until": "2026-12-04T11:01:26+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
@@ -50,7 +50,7 @@
     "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
     "stats": {
       "given": 41,
-      "followed": 15
+      "followed": 16
     }
   },
   "onthisday": {
