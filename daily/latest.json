@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T01:24:42+00:00",
+  "generated_at": "2026-12-04T04:46:37+00:00",
   "date": "2026-12-03",
   "date_nl": "donderdag 3 december 2026",
   "mail_date": "2026-12-04",
   "data_until": "2026-12-03T18:56:56+00:00",
-  "sync_ok": false,
+  "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
     "plays": 82,
@@ -31,7 +31,28 @@
       "text": "Audioslave – Audioslave (CD Album, binnen sinds 7 oktober) wacht nog op zijn eerste draaibeurt."
     }
   ],
-  "tip": null,
+  "tip": {
+    "date": "2026-12-04",
+    "faded_line": "Michael Jackson – Number Ones — 207× gedraaid, piek in 2011, laatst op 4 juni 2025.",
+    "faded": {
+      "type": "album",
+      "artist": "Michael Jackson",
+      "album": "Number Ones",
+      "plays": 207,
+      "peak_year": 2011,
+      "last_played": "2025-06-04",
+      "rank": 249,
+      "in_collection": false,
+      "rolling_stone_rank": null,
+      "in_1001": false
+    },
+    "kast_line": "Pink Floyd – Obscured By Clouds (1972, vinyl), nog nooit gedraaid.",
+    "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
+    "stats": {
+      "given": 41,
+      "followed": 15
+    }
+  },
   "onthisday": {
     "lastfm": {
       "highlights": [
