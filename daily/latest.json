@@ -1,55 +1,55 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T22:43:17+00:00",
-  "date": "2026-12-03",
-  "date_nl": "donderdag 3 december 2026",
-  "mail_date": "2026-12-04",
+  "generated_at": "2026-12-05T04:15:40+00:00",
+  "date": "2026-12-04",
+  "date_nl": "vrijdag 4 december 2026",
+  "mail_date": "2026-12-05",
   "data_until": "2026-12-04T18:56:29+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 82,
+    "plays": 114,
     "avg_year": 77,
     "year": 2026,
-    "verdict": "gelijk",
-    "line": "Gisteren: 82 nummers — ongeveer gelijk aan je daggemiddelde van 2026 (77)."
+    "verdict": "boven",
+    "line": "Gisteren: 114 nummers — boven je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
+      "type": "comeback",
+      "label": "Comeback",
+      "text": "Voor het eerst sinds juni 2020 weer Avril Lavigne (13× gisteren)."
+    },
+    {
+      "type": "discoveries",
+      "label": "Ontdekkingen",
+      "text": "6 artiesten hoorde je gisteren voor het eerst, o.a. The Sound of Nature, Alexander Brandon, Michiel van den Bos."
+    },
+    {
       "type": "shelf",
       "label": "Kast × luisteren",
-      "text": "Olive – Extra Virgin (CD Album) staat al sinds juni 2024 in je kast; gisteren 11 nummers van gedraaid."
-    },
-    {
-      "type": "top",
-      "label": "Topper",
-      "text": "Daft Punk was je topper met 15 nummers (vooral Discovery); in totaal 2.436 plays sinds februari 2005. Van Daft Punk staan 4 platen in je kast, maar Discovery niet."
-    },
-    {
-      "type": "waiting",
-      "label": "Nog op de stapel",
-      "text": "Audioslave – Audioslave (CD Album, binnen sinds 7 oktober) wacht nog op zijn eerste draaibeurt."
+      "text": "Fugees – The Score (CD Album Stereo) staat al sinds minstens 2024 in je kast; gisteren 8 nummers van gedraaid."
     }
   ],
   "tip": {
-    "date": "2026-12-04",
-    "faded_line": "Michael Jackson – Number Ones — 207× gedraaid, piek in 2011, laatst op 4 juni 2025.",
+    "date": "2026-12-05",
+    "faded_line": "Bill Elm & Woody Jackson – Red Dead Redemption Original Soundtrack — 207× gedraaid, piek in 2014, laatst op 1 februari 2022.",
     "faded": {
       "type": "album",
-      "artist": "Michael Jackson",
-      "album": "Number Ones",
+      "artist": "Bill Elm & Woody Jackson",
+      "album": "Red Dead Redemption Original Soundtrack",
       "plays": 207,
-      "peak_year": 2011,
-      "last_played": "2025-06-04",
-      "rank": 249,
+      "peak_year": 2014,
+      "last_played": "2022-02-01",
+      "rank": 251,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Pink Floyd – Obscured By Clouds (1972, vinyl), nog nooit gedraaid.",
+    "kast_line": "Eric Clapton – Big Boss Man (1978, vinyl), nog nooit gedraaid.",
     "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
     "stats": {
-      "given": 41,
+      "given": 42,
       "followed": 16
     }
   },
@@ -58,39 +58,55 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Christina Aguilera",
-          "total": 106,
+          "name": "James Bay",
+          "total": 225,
+          "year": "2014"
+        },
+        {
+          "type": "comeback",
+          "name": "Patrick Watson",
+          "gapDays": 382,
+          "since": "2012-11-18",
+          "plays": 13,
+          "before": 126,
+          "year": "2013"
+        },
+        {
+          "type": "m-album",
+          "artist": "The Magic Numbers",
+          "title": "Those The Brokes",
+          "n": 250,
           "year": "2008"
         },
         {
-          "type": "m-track",
-          "artist": "Anouk",
-          "title": "Good God",
-          "n": 50,
-          "year": "2020"
+          "type": "repeat",
+          "artist": "Måneskin",
+          "title": "ZITTI E BUONI",
+          "n": 3,
+          "year": "2021"
         },
         {
-          "type": "repeat",
-          "artist": "Dans Piet",
-          "title": "De Pietendans",
-          "n": 5,
-          "year": "2020"
+          "type": "first-track",
+          "artist": "James Bay",
+          "title": "Let It Go",
+          "total": 51,
+          "year": "2014"
         },
         {
           "type": "busiest",
-          "year": "2022",
-          "plays": 148,
+          "year": "2014",
+          "plays": 162,
           "top": {
-            "name": "The Beatles",
-            "plays": 135
+            "name": "Jason Mraz",
+            "plays": 18
           }
         },
         {
           "type": "quietest",
-          "year": "2016",
-          "plays": 10,
+          "year": "2005",
+          "plays": 1,
           "top": {
-            "name": "Bob Moses",
+            "name": "Jochem van Gelder",
             "plays": 1
           }
         }
@@ -98,182 +114,174 @@
       "years": [
         {
           "year": "2025",
-          "plays": 130,
+          "plays": 106,
           "top": {
-            "name": "Eric Clapton",
-            "plays": 42
+            "name": "Röyksopp",
+            "plays": 14
           }
         },
         {
           "year": "2024",
-          "plays": 104,
+          "plays": 92,
           "top": {
             "name": "Thievery Corporation",
-            "plays": 20
+            "plays": 21
           }
         },
         {
           "year": "2023",
-          "plays": 143,
+          "plays": 149,
           "top": {
             "name": "Gustavo Santaolalla",
-            "plays": 32
+            "plays": 47
           }
         },
         {
           "year": "2022",
-          "plays": 148,
+          "plays": 76,
           "top": {
-            "name": "The Beatles",
-            "plays": 135
+            "name": "Hans Zimmer",
+            "plays": 30
           }
         },
         {
           "year": "2021",
-          "plays": 56,
+          "plays": 57,
           "top": {
-            "name": "Party Piet Pablo",
-            "plays": 3
+            "name": "Kerst Kids",
+            "plays": 4
           }
         },
         {
           "year": "2020",
-          "plays": 67,
+          "plays": 84,
           "top": {
-            "name": "Placebo",
-            "plays": 7
+            "name": "Kinderkoor, o.l.v. Meindert Bosklopper",
+            "plays": 5
           }
         },
         {
           "year": "2019",
-          "plays": 83,
+          "plays": 64,
           "top": {
             "name": "John Williams",
-            "plays": 33
+            "plays": 44
           }
         },
         {
           "year": "2018",
-          "plays": 31,
+          "plays": 14,
           "top": {
-            "name": "Calvin Harris",
-            "plays": 2
+            "name": "Bicep",
+            "plays": 1
           }
         },
         {
           "year": "2017",
-          "plays": 31,
-          "top": {
-            "name": "Yori Swart",
-            "plays": 13
-          }
-        },
-        {
-          "year": "2016",
-          "plays": 10,
-          "top": {
-            "name": "Bob Moses",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2015",
           "plays": 48,
           "top": {
-            "name": "The Cinematic Orchestra",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2014",
-          "plays": 84,
-          "top": {
-            "name": "Agnes Obel",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2013",
-          "plays": 20,
-          "top": {
-            "name": "Dr. Lektroluv",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 14,
-          "top": {
-            "name": "Simian Mobile Disco",
+            "name": "Yori Swart",
             "plays": 9
           }
         },
         {
+          "year": "2016",
+          "plays": 24,
+          "top": {
+            "name": "Traditional",
+            "plays": 9
+          }
+        },
+        {
+          "year": "2015",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2014",
+          "plays": 162,
+          "top": {
+            "name": "Jason Mraz",
+            "plays": 18
+          }
+        },
+        {
+          "year": "2013",
+          "plays": 45,
+          "top": {
+            "name": "VOF de Kunst",
+            "plays": 19
+          }
+        },
+        {
+          "year": "2012",
+          "plays": 1,
+          "top": {
+            "name": "Simian Mobile Disco",
+            "plays": 1
+          }
+        },
+        {
           "year": "2011",
-          "plays": 58,
+          "plays": 13,
           "top": {
-            "name": "Gorillaz",
-            "plays": 15
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 51,
-          "top": {
-            "name": "Girl Talk",
-            "plays": 13
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 19,
-          "top": {
-            "name": "Legowelt",
-            "plays": 2
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 53,
-          "top": {
-            "name": "Colbie Caillat",
+            "name": "Tipper",
             "plays": 12
           }
         },
         {
-          "year": "2007",
-          "plays": 51,
+          "year": "2010",
+          "plays": 12,
           "top": {
-            "name": "Sticks & Delic",
-            "plays": 17
+            "name": "Seelenluft",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 59,
+          "top": {
+            "name": "The Cinematic Orchestra",
+            "plays": 13
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 102,
+          "top": {
+            "name": "Downset.",
+            "plays": 25
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 12,
+          "top": {
+            "name": "Little Computer People",
+            "plays": 8
           }
         },
         {
           "year": "2006",
-          "plays": 56,
-          "top": {
-            "name": "Razorlight",
-            "plays": 17
-          }
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2005",
-          "plays": 0,
-          "top": null
+          "plays": 1,
+          "top": {
+            "name": "Jochem van Gelder",
+            "plays": 1
+          }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Agnes Obel",
-      "Anouk",
-      "Calvin Harris",
-      "Christina Aguilera",
-      "Colbie Caillat",
-      "Eric Clapton",
-      "Gorillaz",
+      "Hans Zimmer",
+      "Jason Mraz",
       "John Williams",
-      "Placebo",
-      "The Beatles",
+      "Röyksopp",
+      "The Magic Numbers",
       "Thievery Corporation",
       "Yori Swart"
     ],
