@@ -1,55 +1,55 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T18:23:38+00:00",
-  "date": "2026-12-04",
-  "date_nl": "vrijdag 4 december 2026",
-  "mail_date": "2026-12-05",
-  "data_until": "2026-12-05T18:22:23+00:00",
+  "generated_at": "2026-12-06T00:32:21+00:00",
+  "date": "2026-12-05",
+  "date_nl": "zaterdag 5 december 2026",
+  "mail_date": "2026-12-06",
+  "data_until": "2026-12-05T19:18:55+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 114,
+    "plays": 107,
     "avg_year": 77,
     "year": 2026,
     "verdict": "boven",
-    "line": "Gisteren: 114 nummers — boven je daggemiddelde van 2026 (77)."
+    "line": "Gisteren: 107 nummers — boven je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds juni 2020 weer Avril Lavigne (13× gisteren)."
-    },
-    {
-      "type": "discoveries",
-      "label": "Ontdekkingen",
-      "text": "6 artiesten hoorde je gisteren voor het eerst, o.a. The Sound of Nature, Alexander Brandon, Michiel van den Bos."
+      "text": "Voor het eerst sinds november 2014 weer Karl Denson (1× gisteren)."
     },
     {
       "type": "shelf",
       "label": "Kast × luisteren",
-      "text": "Fugees – The Score (CD Album Stereo) staat al sinds minstens 2024 in je kast; gisteren 8 nummers van gedraaid."
+      "text": "India.Arie – Acoustic Soul (CD Album) staat al sinds februari 2025 in je kast; gisteren 16 nummers van gedraaid."
+    },
+    {
+      "type": "waiting",
+      "label": "Nog op de stapel",
+      "text": "Audioslave – Audioslave (CD Album, binnen sinds 7 oktober) wacht nog op zijn eerste draaibeurt."
     }
   ],
   "tip": {
-    "date": "2026-12-05",
-    "faded_line": "Bill Elm & Woody Jackson – Red Dead Redemption Original Soundtrack — 207× gedraaid, piek in 2014, laatst op 1 februari 2022.",
+    "date": "2026-12-06",
+    "faded_line": "Paco de Lucía – La Búsqueda — 207× gedraaid, piek in 2015, laatst op 3 december 2025.",
     "faded": {
       "type": "album",
-      "artist": "Bill Elm & Woody Jackson",
-      "album": "Red Dead Redemption Original Soundtrack",
+      "artist": "Paco de Lucía",
+      "album": "La Búsqueda",
       "plays": 207,
-      "peak_year": 2014,
-      "last_played": "2022-02-01",
-      "rank": 251,
+      "peak_year": 2015,
+      "last_played": "2025-12-03",
+      "rank": 252,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Eric Clapton – Big Boss Man (1978, vinyl), nog nooit gedraaid.",
+    "kast_line": "DJ Muggs – Soul Assassins II (2000, cd), pas 1× gedraaid.",
     "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
     "stats": {
-      "given": 42,
+      "given": 43,
       "followed": 16
     }
   },
@@ -58,232 +58,225 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "James Bay",
-          "total": 225,
-          "year": "2014"
-        },
-        {
-          "type": "comeback",
-          "name": "Patrick Watson",
-          "gapDays": 382,
-          "since": "2012-11-18",
-          "plays": 13,
-          "before": 126,
-          "year": "2013"
+          "name": "Nederlandse Cast Petticoat",
+          "total": 60,
+          "year": "2010"
         },
         {
           "type": "m-album",
-          "artist": "The Magic Numbers",
-          "title": "Those The Brokes",
+          "artist": "$Olal",
+          "title": "The Moonshine Sessions",
           "n": 250,
-          "year": "2008"
-        },
-        {
-          "type": "repeat",
-          "artist": "Måneskin",
-          "title": "ZITTI E BUONI",
-          "n": 3,
-          "year": "2021"
-        },
-        {
-          "type": "first-track",
-          "artist": "James Bay",
-          "title": "Let It Go",
-          "total": 51,
           "year": "2014"
         },
         {
+          "type": "repeat",
+          "artist": "Red&White Crowd",
+          "title": "Overal Waar Jij Gaat (Feyenoord 1 Olé Olé)",
+          "n": 3,
+          "year": "2023"
+        },
+        {
+          "type": "first-track",
+          "artist": "Hans Zimmer",
+          "title": "Cornfield Chase",
+          "total": 37,
+          "year": "2016"
+        },
+        {
           "type": "busiest",
-          "year": "2014",
-          "plays": 162,
+          "year": "2024",
+          "plays": 145,
           "top": {
-            "name": "Jason Mraz",
-            "plays": 18
+            "name": "Johann Sebastian Bach",
+            "plays": 49
           }
         },
         {
           "type": "quietest",
-          "year": "2005",
-          "plays": 1,
+          "year": "2011",
+          "plays": 21,
           "top": {
-            "name": "Jochem van Gelder",
-            "plays": 1
+            "name": "The Cure",
+            "plays": 11
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 106,
+          "plays": 26,
           "top": {
-            "name": "Röyksopp",
-            "plays": 14
+            "name": "Paul Simon",
+            "plays": 1
           }
         },
         {
           "year": "2024",
-          "plays": 92,
+          "plays": 145,
           "top": {
-            "name": "Thievery Corporation",
-            "plays": 21
+            "name": "Johann Sebastian Bach",
+            "plays": 49
           }
         },
         {
           "year": "2023",
-          "plays": 149,
+          "plays": 67,
           "top": {
-            "name": "Gustavo Santaolalla",
-            "plays": 47
+            "name": "Red&White Crowd",
+            "plays": 3
           }
         },
         {
           "year": "2022",
-          "plays": 76,
+          "plays": 59,
           "top": {
-            "name": "Hans Zimmer",
-            "plays": 30
+            "name": "Red Hot Chili Peppers",
+            "plays": 7
           }
         },
         {
           "year": "2021",
-          "plays": 57,
+          "plays": 43,
           "top": {
-            "name": "Kerst Kids",
+            "name": "Metrik",
             "plays": 4
           }
         },
         {
           "year": "2020",
-          "plays": 84,
+          "plays": 24,
           "top": {
-            "name": "Kinderkoor, o.l.v. Meindert Bosklopper",
-            "plays": 5
+            "name": "SEREBRO",
+            "plays": 2
           }
         },
         {
           "year": "2019",
-          "plays": 64,
+          "plays": 62,
           "top": {
-            "name": "John Williams",
-            "plays": 44
+            "name": "Christian Löffler",
+            "plays": 10
           }
         },
         {
           "year": "2018",
-          "plays": 14,
+          "plays": 44,
           "top": {
-            "name": "Bicep",
-            "plays": 1
+            "name": "Mick Gordon",
+            "plays": 11
           }
         },
         {
           "year": "2017",
-          "plays": 48,
+          "plays": 55,
           "top": {
-            "name": "Yori Swart",
-            "plays": 9
+            "name": "Brian Eno",
+            "plays": 11
           }
         },
         {
           "year": "2016",
-          "plays": 24,
+          "plays": 38,
           "top": {
-            "name": "Traditional",
-            "plays": 9
+            "name": "London Metropolitan Orchestra",
+            "plays": 12
           }
         },
         {
           "year": "2015",
-          "plays": 0,
-          "top": null
+          "plays": 26,
+          "top": {
+            "name": "Noisia",
+            "plays": 2
+          }
         },
         {
           "year": "2014",
-          "plays": 162,
+          "plays": 101,
           "top": {
-            "name": "Jason Mraz",
-            "plays": 18
+            "name": "Adele",
+            "plays": 12
           }
         },
         {
           "year": "2013",
-          "plays": 45,
+          "plays": 24,
           "top": {
-            "name": "VOF de Kunst",
-            "plays": 19
+            "name": "Stone Temple Pilots",
+            "plays": 12
           }
         },
         {
           "year": "2012",
-          "plays": 1,
-          "top": {
-            "name": "Simian Mobile Disco",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2011",
-          "plays": 13,
-          "top": {
-            "name": "Tipper",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 12,
-          "top": {
-            "name": "Seelenluft",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 59,
-          "top": {
-            "name": "The Cinematic Orchestra",
-            "plays": 13
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 102,
-          "top": {
-            "name": "Downset.",
-            "plays": 25
-          }
-        },
-        {
-          "year": "2007",
-          "plays": 12,
-          "top": {
-            "name": "Little Computer People",
-            "plays": 8
-          }
-        },
-        {
-          "year": "2006",
           "plays": 0,
           "top": null
         },
         {
-          "year": "2005",
-          "plays": 1,
+          "year": "2011",
+          "plays": 21,
           "top": {
-            "name": "Jochem van Gelder",
-            "plays": 1
+            "name": "The Cure",
+            "plays": 11
           }
+        },
+        {
+          "year": "2010",
+          "plays": 39,
+          "top": {
+            "name": "deadmau5",
+            "plays": 11
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 44,
+          "top": {
+            "name": "Buena Vista Social Club",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 55,
+          "top": {
+            "name": "Santigold",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 34,
+          "top": {
+            "name": "Maria Mena",
+            "plays": 15
+          }
+        },
+        {
+          "year": "2006",
+          "plays": 61,
+          "top": {
+            "name": "Kraak & Smaak",
+            "plays": 13
+          }
+        },
+        {
+          "year": "2005",
+          "plays": 0,
+          "top": null
         }
       ]
     },
     "lastfm_artists_in_collection": [
+      "$olal",
+      "Adele",
+      "Buena Vista Social Club",
       "Hans Zimmer",
-      "Jason Mraz",
-      "John Williams",
-      "Röyksopp",
-      "The Magic Numbers",
-      "Thievery Corporation",
-      "Yori Swart"
+      "Kraak & Smaak",
+      "Maria Mena",
+      "Paul Simon",
+      "Red Hot Chili Peppers",
+      "Stone Temple Pilots"
     ],
     "discogs": []
   }
