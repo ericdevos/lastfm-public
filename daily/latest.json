@@ -1,56 +1,56 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T08:54:20+00:00",
-  "date": "2026-12-06",
-  "date_nl": "zondag 6 december 2026",
-  "mail_date": "2026-12-07",
-  "data_until": "2026-12-07T08:26:28+00:00",
+  "generated_at": "2026-12-07T23:15:30+00:00",
+  "date": "2026-12-07",
+  "date_nl": "maandag 7 december 2026",
+  "mail_date": "2026-12-08",
+  "data_until": "2026-12-07T20:16:52+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 127,
+    "plays": 90,
     "avg_year": 77,
     "year": 2026,
     "verdict": "boven",
-    "line": "Gisteren: 127 nummers — ruim boven je daggemiddelde van 2026 (77; +65%)."
+    "line": "Gisteren: 90 nummers — boven je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds december 2014 weer BZN (1× gisteren)."
+      "text": "Voor het eerst sinds september 2025 weer Bobby Caldwell (1× gisteren)."
     },
     {
-      "type": "discoveries",
-      "label": "Ontdekkingen",
-      "text": "10 artiesten hoorde je gisteren voor het eerst, o.a. New London Choir, Ivan Hartle, Margaret Whiting."
+      "type": "new",
+      "label": "Nieuwe aanwinst",
+      "text": "Je haalde onlangs Air – Premiers Symptômes in huis (28 oktober); gisteren draaide je 1 nummers van Air."
     },
     {
-      "type": "shelf",
-      "label": "Kast × luisteren",
-      "text": "Norah Jones – Feels Like Home (CD Album Copy Protected) staat al sinds minstens 2024 in je kast; gisteren 11 nummers van gedraaid."
+      "type": "top",
+      "label": "Topper",
+      "text": "Johann Sebastian Bach was je topper met 22 nummers (vooral Brandenburg Concertos Nos. 4, 5, 6; Organ Concerto BWV 1059); in totaal 843 plays sinds oktober 2007."
     }
   ],
   "tip": {
-    "date": "2026-12-07",
-    "faded_line": "Baby Mammoth – Best Foot Forward — 205× gedraaid, piek in 2013, laatst op 4 februari 2025.",
+    "date": "2026-12-08",
+    "faded_line": "Pete Philly & Perquisite – Mindstate (2005) — 204× gedraaid, piek in 2007, laatst op 26 november 2025, staat in je kast.",
     "faded": {
       "type": "album",
-      "artist": "Baby Mammoth",
-      "album": "Best Foot Forward",
-      "plays": 205,
-      "peak_year": 2013,
-      "last_played": "2025-02-04",
-      "rank": 255,
-      "in_collection": false,
+      "artist": "Pete Philly & Perquisite",
+      "album": "Mindstate",
+      "plays": 204,
+      "peak_year": 2007,
+      "last_played": "2025-11-26",
+      "rank": 256,
+      "in_collection": true,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Jimi Hendrix – Purple Haze (1987, cassette), nog nooit gedraaid.",
+    "kast_line": "Klaus Schulze – Moondawn (1976, vinyl), pas 2× gedraaid.",
     "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
     "stats": {
-      "given": 44,
-      "followed": 16
+      "given": 45,
+      "followed": 17
     }
   },
   "onthisday": {
@@ -58,237 +58,236 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Bon Iver",
-          "total": 305,
+          "name": "Hans Zimmer",
+          "total": 751,
           "year": "2008"
         },
         {
-          "type": "m-track",
-          "artist": "Röyksopp",
-          "title": "Happy Up Here",
-          "n": 25,
-          "year": "2010"
+          "type": "comeback",
+          "name": "Wagon Christ",
+          "gapDays": 742,
+          "since": "2013-11-26",
+          "plays": 10,
+          "before": 237,
+          "year": "2015"
+        },
+        {
+          "type": "m-artist",
+          "name": "Bonobo",
+          "n": 1500,
+          "year": "2024"
+        },
+        {
+          "type": "repeat",
+          "artist": "Sebastian Mullaert",
+          "title": "Honestly, did you listen to the MP3 player?",
+          "n": 4,
+          "year": "2020"
         },
         {
           "type": "first-track",
-          "artist": "Bicep",
-          "title": "Glue",
-          "total": 73,
-          "year": "2017"
-        },
-        {
-          "type": "kast",
-          "year": "2024",
-          "artist": "Tom Waits",
-          "title": "Used Songs (1973-1980)",
-          "release_id": 854683,
-          "medium": "CD",
-          "plays": 19,
-          "sameDay": 1
+          "artist": "Bloc Party",
+          "title": "Like Eating Glass",
+          "total": 50,
+          "year": "2005"
         },
         {
           "type": "busiest",
-          "year": "2024",
-          "plays": 91,
+          "year": "2023",
+          "plays": 142,
           "top": {
-            "name": "Tom Waits",
-            "plays": 16
+            "name": "Guillaume Ferran",
+            "plays": 28
           }
         },
         {
           "type": "quietest",
-          "year": "2015",
-          "plays": 7,
+          "year": "2006",
+          "plays": 3,
           "top": {
-            "name": "Music For Programming",
-            "plays": 5
+            "name": "OST",
+            "plays": 2
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 70,
+          "plays": 33,
           "top": {
-            "name": "Simon & Garfunkel",
-            "plays": 12
+            "name": "Putumayo",
+            "plays": 10
           }
         },
         {
           "year": "2024",
-          "plays": 91,
+          "plays": 81,
           "top": {
-            "name": "Tom Waits",
-            "plays": 16
+            "name": "Thievery Corporation",
+            "plays": 5
           }
         },
         {
           "year": "2023",
-          "plays": 27,
+          "plays": 142,
           "top": {
-            "name": "J.J. Cale",
-            "plays": 1
+            "name": "Guillaume Ferran",
+            "plays": 28
           }
         },
         {
           "year": "2022",
-          "plays": 42,
+          "plays": 55,
           "top": {
-            "name": "Red Hot Chili Peppers",
-            "plays": 7
+            "name": "Stephan Bodzin",
+            "plays": 4
           }
         },
         {
           "year": "2021",
-          "plays": 13,
+          "plays": 36,
           "top": {
-            "name": "Måneskin",
-            "plays": 1
+            "name": "Tony Anderson",
+            "plays": 5
           }
         },
         {
           "year": "2020",
-          "plays": 59,
+          "plays": 77,
           "top": {
-            "name": "Dario Marianelli",
-            "plays": 15
+            "name": "Yann Tiersen",
+            "plays": 11
           }
         },
         {
           "year": "2019",
-          "plays": 37,
+          "plays": 36,
           "top": {
-            "name": "Procol Harum",
+            "name": "Danny Vera",
             "plays": 2
           }
         },
         {
           "year": "2018",
-          "plays": 21,
+          "plays": 47,
           "top": {
-            "name": "Underworld",
-            "plays": 9
-          }
-        },
-        {
-          "year": "2017",
-          "plays": 35,
-          "top": {
-            "name": "Yori Swart",
-            "plays": 16
-          }
-        },
-        {
-          "year": "2016",
-          "plays": 10,
-          "top": {
-            "name": "Steven Price",
+            "name": "Sum Wave",
             "plays": 2
           }
         },
         {
-          "year": "2015",
-          "plays": 7,
+          "year": "2017",
+          "plays": 60,
           "top": {
-            "name": "Music For Programming",
+            "name": "Burial",
             "plays": 5
           }
         },
         {
-          "year": "2014",
-          "plays": 55,
+          "year": "2016",
+          "plays": 18,
           "top": {
-            "name": "Elvis Presley",
-            "plays": 3
+            "name": "Africaine 808",
+            "plays": 5
           }
         },
         {
-          "year": "2013",
-          "plays": 86,
+          "year": "2015",
+          "plays": 27,
           "top": {
-            "name": "Disclosure",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 34,
-          "top": {
-            "name": "Eric Clapton",
+            "name": "Wagon Christ",
             "plays": 10
           }
         },
         {
-          "year": "2011",
-          "plays": 59,
+          "year": "2014",
+          "plays": 71,
           "top": {
-            "name": "The Cure",
-            "plays": 21
+            "name": "Ludovico Einaudi",
+            "plays": 15
+          }
+        },
+        {
+          "year": "2013",
+          "plays": 29,
+          "top": {
+            "name": "Alicia Keys",
+            "plays": 15
+          }
+        },
+        {
+          "year": "2012",
+          "plays": 28,
+          "top": {
+            "name": "Miss Montreal",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 42,
+          "top": {
+            "name": "Tipper",
+            "plays": 11
           }
         },
         {
           "year": "2010",
-          "plays": 67,
+          "plays": 9,
           "top": {
-            "name": "De Jeugd van Tegenwoordig",
-            "plays": 18
+            "name": "The Jackson 5",
+            "plays": 9
           }
         },
         {
           "year": "2009",
-          "plays": 30,
+          "plays": 67,
           "top": {
-            "name": "DANGERDOOM",
-            "plays": 13
+            "name": "Black Eyed Peas",
+            "plays": 15
           }
         },
         {
           "year": "2008",
-          "plays": 77,
+          "plays": 64,
           "top": {
-            "name": "The Last Shadow Puppets",
-            "plays": 12
+            "name": "Krezip",
+            "plays": 38
           }
         },
         {
           "year": "2007",
-          "plays": 21,
-          "top": {
-            "name": "Typhoon",
-            "plays": 16
-          }
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2006",
-          "plays": 50,
+          "plays": 3,
           "top": {
-            "name": "Beastie Boys",
-            "plays": 17
+            "name": "OST",
+            "plays": 2
           }
         },
         {
           "year": "2005",
-          "plays": 0,
-          "top": null
+          "plays": 67,
+          "top": {
+            "name": "Richard Cheese",
+            "plays": 21
+          }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Beastie Boys",
-      "Elvis Presley",
-      "Eric Clapton",
-      "Red Hot Chili Peppers",
-      "Röyksopp",
-      "Simon & Garfunkel",
-      "Tom Waits",
-      "Underworld",
-      "Yori Swart"
+      "Alicia Keys",
+      "Black Eyed Peas",
+      "Bloc Party",
+      "Bonobo",
+      "Hans Zimmer",
+      "Krezip",
+      "Thievery Corporation",
+      "Yann Tiersen"
     ],
-    "discogs": [
-      {
-        "years_ago": 2,
-        "text": "Vandaag 2 jaar geleden kwam Tom Waits – Used Songs (1973-1980) (2001, CD Compilation Stereo) in je collectie."
-      }
-    ]
+    "discogs": []
   }
 }
