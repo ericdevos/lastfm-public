@@ -1,559 +1,552 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T15:02:30+00:00",
- "data_until": "2026-11-30T13:55:38+00:00",
+ "generated_at": "2026-12-07T00:37:00+00:00",
+ "data_until": "2026-12-06T18:55:18+00:00",
  "sync_ok": true,
  "period": {
-  "from": "2026-11-23",
-  "to": "2026-11-29",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
   "tz": "Europe/Amsterdam"
  },
  "week": {
-  "plays": 635,
-  "unique_artists": 324,
+  "plays": 702,
+  "unique_artists": 298,
   "artists": [
    {
-    "name": "John Mayer",
-    "plays": 26,
-    "total": 1426,
-    "first_played": "2005-04-24",
-    "rank": 15,
-    "previous_rank": 15,
-    "gained": 0
+    "name": "Gustavo Santaolalla",
+    "plays": 30,
+    "total": 655,
+    "first_played": "2009-10-17",
+    "rank": 84,
+    "previous_rank": 90,
+    "gained": 6
    },
    {
-    "name": "Goldmund",
-    "plays": 25,
-    "total": 423,
-    "first_played": "2009-09-10",
-    "rank": 153,
-    "previous_rank": 158,
-    "gained": 5
+    "name": "Mick Gordon",
+    "plays": 29,
+    "total": 376,
+    "first_played": "2016-09-30",
+    "rank": 175,
+    "previous_rank": 191,
+    "gained": 16
    },
    {
-    "name": "De Leeuwerikjes",
+    "name": "Hans Zimmer",
     "plays": 24,
-    "total": 48,
-    "first_played": "2025-12-03",
-    "rank": 1151,
-    "previous_rank": 2012,
-    "gained": 861
-   },
-   {
-    "name": "Howard Shore",
-    "plays": 24,
-    "total": 402,
-    "first_played": "2005-10-10",
-    "rank": 158,
-    "previous_rank": 173,
-    "gained": 15
-   },
-   {
-    "name": "Thomas Newman",
-    "plays": 19,
-    "total": 185,
+    "total": 751,
     "first_played": "2008-12-08",
-    "rank": 395,
-    "previous_rank": 438,
-    "gained": 43
+    "rank": 65,
+    "previous_rank": 67,
+    "gained": 2
    },
    {
-    "name": "Michael Andrews",
+    "name": "Koji Kondo",
     "plays": 18,
-    "total": 86,
-    "first_played": "2007-08-30",
-    "rank": 725,
-    "previous_rank": 877,
-    "gained": 152
+    "total": 149,
+    "first_played": "2014-03-19",
+    "rank": 475,
+    "previous_rank": 527,
+    "gained": 52
    },
    {
-    "name": "The Band",
+    "name": "Trentemøller",
     "plays": 17,
-    "total": 74,
-    "first_played": "2010-05-06",
-    "rank": 810,
-    "previous_rank": 993,
-    "gained": 183
+    "total": 754,
+    "first_played": "2007-09-25",
+    "rank": 63,
+    "previous_rank": 64,
+    "gained": 1
    },
    {
     "name": "Daft Punk",
     "plays": 16,
-    "total": 2420,
+    "total": 2436,
     "first_played": "2005-02-16",
     "rank": 3,
-    "previous_rank": 4,
-    "gained": 1
-   },
-   {
-    "name": "Katie Melua",
-    "plays": 15,
-    "total": 57,
-    "first_played": "2009-03-31",
-    "rank": 1004,
-    "previous_rank": 1281,
-    "gained": 277
-   },
-   {
-    "name": "Ferr",
-    "plays": 14,
-    "total": 599,
-    "first_played": "2020-04-05",
-    "rank": 93,
-    "previous_rank": 94,
-    "gained": 1
-   },
-   {
-    "name": "Bonobo",
-    "plays": 13,
-    "total": 1721,
-    "first_played": "2008-05-07",
-    "rank": 8,
-    "previous_rank": 8,
+    "previous_rank": 3,
     "gained": 0
    },
    {
-    "name": "Orbital",
-    "plays": 11,
-    "total": 328,
-    "first_played": "2007-09-10",
-    "rank": 207,
-    "previous_rank": 210,
-    "gained": 3
+    "name": "India.Arie",
+    "plays": 16,
+    "total": 520,
+    "first_played": "2009-05-16",
+    "rank": 114,
+    "previous_rank": 118,
+    "gained": 4
    },
    {
-    "name": "The Whitest Boy Alive",
-    "plays": 10,
-    "total": 374,
-    "first_played": "2009-05-13",
-    "rank": 176,
-    "previous_rank": 181,
-    "gained": 5
+    "name": "Gareth Coker",
+    "plays": 14,
+    "total": 212,
+    "first_played": "2017-04-05",
+    "rank": 341,
+    "previous_rank": 367,
+    "gained": 26
    },
    {
-    "name": "coulou's cafe",
-    "plays": 8,
-    "total": 24,
-    "first_played": "2026-02-12",
-    "rank": 2012,
-    "previous_rank": 2735,
-    "gained": 723
+    "name": "Avril Lavigne",
+    "plays": 13,
+    "total": 31,
+    "first_played": "2007-11-15",
+    "rank": 1634,
+    "previous_rank": 2470,
+    "gained": 836
    },
    {
-    "name": "The Allman Brothers Band",
-    "plays": 7,
-    "total": 194,
-    "first_played": "2020-02-16",
-    "rank": 379,
-    "previous_rank": 386,
-    "gained": 7
-   },
-   {
-    "name": "America",
-    "plays": 7,
-    "total": 140,
-    "first_played": "2016-08-05",
-    "rank": 494,
-    "previous_rank": 514,
-    "gained": 20
-   },
-   {
-    "name": "CoLD SToRAGE",
-    "plays": 7,
-    "total": 7,
-    "first_played": "2026-11-25",
-    "rank": 5050,
-    "previous_rank": null,
-    "gained": null
+    "name": "The Blue Aeroplanes",
+    "plays": 13,
+    "total": 220,
+    "first_played": "2006-06-26",
+    "rank": 327,
+    "previous_rank": 349,
+    "gained": 22
    },
    {
     "name": "Stan Getz",
-    "plays": 7,
-    "total": 236,
+    "plays": 13,
+    "total": 249,
     "first_played": "2014-01-24",
-    "rank": 308,
-    "previous_rank": 313,
-    "gained": 5
+    "rank": 290,
+    "previous_rank": 308,
+    "gained": 18
    },
    {
-    "name": "Fat Freddy's Drop",
-    "plays": 6,
-    "total": 968,
-    "first_played": "2010-01-06",
-    "rank": 33,
-    "previous_rank": 33,
-    "gained": 0
+    "name": "Kate Nash",
+    "plays": 12,
+    "total": 291,
+    "first_played": "2007-09-20",
+    "rank": 233,
+    "previous_rank": 249,
+    "gained": 16
    },
    {
-    "name": "Sigur Rós",
-    "plays": 4,
-    "total": 270,
-    "first_played": "2008-07-15",
-    "rank": 262,
-    "previous_rank": 265,
-    "gained": 3
+    "name": "Mayer Hawthorne",
+    "plays": 11,
+    "total": 546,
+    "first_played": "2010-04-19",
+    "rank": 103,
+    "previous_rank": 107,
+    "gained": 4
    },
    {
-    "name": "St Germain",
-    "plays": 4,
-    "total": 694,
-    "first_played": "2005-03-07",
-    "rank": 75,
-    "previous_rank": 75,
-    "gained": 0
-   },
-   {
-    "name": "The Beatles",
-    "plays": 3,
-    "total": 3230,
+    "name": "Norah Jones",
+    "plays": 11,
+    "total": 851,
     "first_played": "2005-03-02",
-    "rank": 1,
-    "previous_rank": 1,
+    "rank": 49,
+    "previous_rank": 49,
     "gained": 0
    },
    {
-    "name": "The Cinematic Orchestra",
-    "plays": 3,
-    "total": 1255,
-    "first_played": "2008-01-08",
-    "rank": 20,
-    "previous_rank": 20,
-    "gained": 0
+    "name": "Olive",
+    "plays": 11,
+    "total": 117,
+    "first_played": "2009-06-13",
+    "rank": 579,
+    "previous_rank": 614,
+    "gained": 35
    },
    {
-    "name": "Coldplay",
-    "plays": 3,
-    "total": 1040,
-    "first_played": "2005-02-14",
-    "rank": 28,
-    "previous_rank": 28,
-    "gained": 0
-   },
-   {
-    "name": "Ed Sheeran",
-    "plays": 3,
-    "total": 220,
-    "first_played": "2011-09-26",
-    "rank": 327,
-    "previous_rank": 333,
+    "name": "MF DOOM",
+    "plays": 10,
+    "total": 238,
+    "first_played": "2007-10-06",
+    "rank": 309,
+    "previous_rank": 315,
     "gained": 6
+   },
+   {
+    "name": "Placebo",
+    "plays": 10,
+    "total": 1786,
+    "first_played": "2005-03-08",
+    "rank": 7,
+    "previous_rank": 7,
+    "gained": 0
+   },
+   {
+    "name": "Cris Velasco & Sascha Dikiciyan",
+    "plays": 9,
+    "total": 24,
+    "first_played": "2018-03-23",
+    "rank": 2016,
+    "previous_rank": 2882,
+    "gained": 866
+   },
+   {
+    "name": "Groove Armada",
+    "plays": 9,
+    "total": 782,
+    "first_played": "2005-04-19",
+    "rank": 57,
+    "previous_rank": 59,
+    "gained": 2
+   },
+   {
+    "name": "Opgeduveld",
+    "plays": 9,
+    "total": 150,
+    "first_played": "2007-10-21",
+    "rank": 474,
+    "previous_rank": 492,
+    "gained": 18
+   },
+   {
+    "name": "Fugees",
+    "plays": 8,
+    "total": 135,
+    "first_played": "2005-03-16",
+    "rank": 514,
+    "previous_rank": 541,
+    "gained": 27
+   },
+   {
+    "name": "Helios",
+    "plays": 8,
+    "total": 183,
+    "first_played": "2015-09-02",
+    "rank": 398,
+    "previous_rank": 416,
+    "gained": 18
+   },
+   {
+    "name": "Trijntje Oosterhuis",
+    "plays": 8,
+    "total": 490,
+    "first_played": "2005-07-06",
+    "rank": 126,
+    "previous_rank": 130,
+    "gained": 4
+   },
+   {
+    "name": "Fred again..",
+    "plays": 7,
+    "total": 1214,
+    "first_played": "2021-07-27",
+    "rank": 22,
+    "previous_rank": 22,
+    "gained": 0
+   },
+   {
+    "name": "Sam Hulick",
+    "plays": 7,
+    "total": 165,
+    "first_played": "2014-03-19",
+    "rank": 439,
+    "previous_rank": 454,
+    "gained": 15
    }
   ],
   "albums": [
    {
-    "artist": "De Leeuwerikjes",
-    "album": "Sinterklaas Is Jarig",
+    "artist": "Gustavo Santaolalla",
+    "album": "The Last of Us",
+    "plays": 30,
+    "total": 373,
+    "first_played": "2013-06-20",
+    "rank": 54,
+    "previous_rank": 68,
+    "gained": 14
+   },
+   {
+    "artist": "Mick Gordon",
+    "album": "Doom: Original Game Soundtrack",
+    "plays": 29,
+    "total": 374,
+    "first_played": "2016-09-30",
+    "rank": 52,
+    "previous_rank": 66,
+    "gained": 14
+   },
+   {
+    "artist": "Hans Zimmer",
+    "album": "Interstellar (Original Motion Picture Soundtrack)",
     "plays": 24,
-    "total": 48,
-    "first_played": "2025-12-03",
-    "rank": 1216,
-    "previous_rank": 2331,
-    "gained": 1115
+    "total": 315,
+    "first_played": "2016-12-06",
+    "rank": 87,
+    "previous_rank": 104,
+    "gained": 17
    },
    {
-    "artist": "Thomas Newman",
-    "album": "American Beauty (Original Motion Picture Score)",
-    "plays": 19,
-    "total": 52,
-    "first_played": "2019-09-09",
-    "rank": 1130,
-    "previous_rank": 1788,
-    "gained": 658
-   },
-   {
-    "artist": "Howard Shore",
-    "album": "The Lord of the Rings: The Two Towers",
+    "artist": "Koji Kondo",
+    "album": "The Legend of Zelda: Ocarina of Time: Original Sound Track",
     "plays": 18,
-    "total": 28,
-    "first_played": "2007-10-02",
-    "rank": 2017,
-    "previous_rank": 5080,
-    "gained": 3063
-   },
-   {
-    "artist": "Michael Andrews",
-    "album": "Donnie Darko (Original Motion Picture Soundtrack)",
-    "plays": 18,
-    "total": 19,
-    "first_played": "2008-12-08",
-    "rank": 2943,
-    "previous_rank": 45089,
-    "gained": 42146
-   },
-   {
-    "artist": "The Band",
-    "album": "The Last Waltz",
-    "plays": 17,
-    "total": 32,
-    "first_played": "2018-11-15",
-    "rank": 1799,
-    "previous_rank": 3527,
-    "gained": 1728
-   },
-   {
-    "artist": "Katie Melua",
-    "album": "Piece by Piece",
-    "plays": 15,
-    "total": 27,
-    "first_played": "2018-11-29",
-    "rank": 2100,
-    "previous_rank": 4383,
-    "gained": 2283
-   },
-   {
-    "artist": "Daft Punk",
-    "album": "Random Access Memories",
-    "plays": 14,
-    "total": 347,
-    "first_played": "2013-05-17",
-    "rank": 63,
-    "previous_rank": 70,
-    "gained": 7
-   },
-   {
-    "artist": "Ferr",
-    "album": "As Above So Below",
-    "plays": 14,
-    "total": 571,
-    "first_played": "2020-04-05",
-    "rank": 14,
-    "previous_rank": 14,
-    "gained": 0
-   },
-   {
-    "artist": "Bonobo",
-    "album": "The North Borders",
-    "plays": 13,
-    "total": 418,
-    "first_played": "2013-05-17",
-    "rank": 36,
-    "previous_rank": 41,
-    "gained": 5
-   },
-   {
-    "artist": "Goldmund",
-    "album": "Corduroy Road",
-    "plays": 13,
-    "total": 88,
-    "first_played": "2009-09-10",
-    "rank": 675,
-    "previous_rank": 808,
-    "gained": 133
-   },
-   {
-    "artist": "Goldmund",
-    "album": "Two Point Discrimination",
-    "plays": 11,
-    "total": 73,
-    "first_played": "2009-10-19",
-    "rank": 839,
-    "previous_rank": 961,
-    "gained": 122
-   },
-   {
-    "artist": "Orbital",
-    "album": "Orbital 2",
-    "plays": 11,
-    "total": 85,
-    "first_played": "2012-03-30",
-    "rank": 698,
-    "previous_rank": 826,
-    "gained": 128
-   },
-   {
-    "artist": "John Mayer",
-    "album": "Continuum",
-    "plays": 10,
-    "total": 501,
-    "first_played": "2007-07-23",
-    "rank": 20,
-    "previous_rank": 22,
-    "gained": 2
-   },
-   {
-    "artist": "The Whitest Boy Alive",
-    "album": "Dreams",
-    "plays": 10,
-    "total": 104,
-    "first_played": "2009-05-13",
-    "rank": 549,
-    "previous_rank": 626,
-    "gained": 77
-   },
-   {
-    "artist": "coulou's cafe",
-    "album": "a good place to be",
-    "plays": 8,
     "total": 18,
-    "first_played": "2026-02-12",
-    "rank": 3038,
-    "previous_rank": 4998,
-    "gained": 1960
-   },
-   {
-    "artist": "John Mayer",
-    "album": "Inside Wants Out",
-    "plays": 8,
-    "total": 14,
-    "first_played": "2023-08-19",
-    "rank": 3827,
-    "previous_rank": 7750,
-    "gained": 3923
-   },
-   {
-    "artist": "John Mayer",
-    "album": "Room for Squares",
-    "plays": 8,
-    "total": 85,
-    "first_played": "2007-01-24",
-    "rank": 696,
-    "previous_rank": 782,
-    "gained": 86
-   },
-   {
-    "artist": "The Allman Brothers Band",
-    "album": "At Fillmore East",
-    "plays": 7,
-    "total": 127,
-    "first_played": "2023-01-04",
-    "rank": 436,
-    "previous_rank": 465,
-    "gained": 29
-   },
-   {
-    "artist": "America",
-    "album": "America",
-    "plays": 7,
-    "total": 63,
-    "first_played": "2016-08-05",
-    "rank": 942,
-    "previous_rank": 1039,
-    "gained": 97
-   },
-   {
-    "artist": "CoLD SToRAGE",
-    "album": "WipeOut",
-    "plays": 7,
-    "total": 7,
-    "first_played": "2026-11-25",
-    "rank": 6590,
+    "first_played": "2026-12-04",
+    "rank": 3086,
     "previous_rank": null,
     "gained": null
    },
    {
-    "artist": "Fat Freddy's Drop",
-    "album": "Dr. Boondigga & The Big Bw",
-    "plays": 6,
-    "total": 298,
-    "first_played": "2010-01-06",
-    "rank": 97,
-    "previous_rank": 103,
+    "artist": "India.Arie",
+    "album": "Acoustic Soul",
+    "plays": 16,
+    "total": 348,
+    "first_played": "2010-01-13",
+    "rank": 66,
+    "previous_rank": 72,
     "gained": 6
    },
    {
-    "artist": "Howard Shore",
-    "album": "The Lord of the Rings: The Return of the King",
-    "plays": 6,
-    "total": 16,
-    "first_played": "2015-05-04",
-    "rank": 3403,
-    "previous_rank": 5079,
-    "gained": 1676
+    "artist": "Daft Punk",
+    "album": "Discovery",
+    "plays": 15,
+    "total": 271,
+    "first_played": "2009-09-04",
+    "rolling_stone_rank": 236,
+    "rank": 124,
+    "previous_rank": 134,
+    "gained": 10
    },
    {
-    "artist": "Sigur Rós",
-    "album": "Ágætis byrjun",
-    "plays": 4,
-    "total": 59,
-    "first_played": "2017-03-04",
-    "rank": 1013,
-    "previous_rank": 1069,
-    "gained": 56
+    "artist": "Avril Lavigne",
+    "album": "Let Go",
+    "plays": 13,
+    "total": 19,
+    "first_played": "2017-02-25",
+    "rank": 2875,
+    "previous_rank": 7303,
+    "gained": 4428
    },
    {
-    "artist": "John Coltrane Quartet",
-    "album": "Ballads (Deluxe Edition - Rudy Van Gelder Remaster)",
-    "plays": 3,
-    "total": 6,
-    "first_played": "2024-05-22",
-    "rank": 7759,
-    "previous_rank": 14392,
-    "gained": 6633
+    "artist": "The Blue Aeroplanes",
+    "album": "Beatsongs",
+    "plays": 13,
+    "total": 163,
+    "first_played": "2006-06-26",
+    "rank": 302,
+    "previous_rank": 343,
+    "gained": 41
+   },
+   {
+    "artist": "Gareth Coker",
+    "album": "Ori and the Blind Forest (Original Soundtrack)",
+    "plays": 13,
+    "total": 161,
+    "first_played": "2017-04-05",
+    "rank": 311,
+    "previous_rank": 355,
+    "gained": 44
+   },
+   {
+    "artist": "Kate Nash",
+    "album": "Made of Bricks",
+    "plays": 12,
+    "total": 151,
+    "first_played": "2008-02-08",
+    "rank": 345,
+    "previous_rank": 389,
+    "gained": 44
    },
    {
     "artist": "Stan Getz",
-    "album": "Getz/Gilberto",
-    "plays": 3,
-    "total": 92,
-    "first_played": "2021-05-10",
-    "rank": 645,
-    "previous_rank": 670,
-    "gained": 25
+    "album": "Compact Jazz: Stan Getz",
+    "plays": 12,
+    "total": 69,
+    "first_played": "2024-11-11",
+    "rank": 890,
+    "previous_rank": 1040,
+    "gained": 150
+   },
+   {
+    "artist": "Trentemøller",
+    "album": "The Trentemøller Chronicles",
+    "plays": 12,
+    "total": 141,
+    "first_played": "2009-01-11",
+    "rank": 385,
+    "previous_rank": 432,
+    "gained": 47
+   },
+   {
+    "artist": "Mayer Hawthorne",
+    "album": "A Strange Arrangement",
+    "plays": 11,
+    "total": 226,
+    "first_played": "2010-04-19",
+    "rank": 176,
+    "previous_rank": 194,
+    "gained": 18
+   },
+   {
+    "artist": "Norah Jones",
+    "album": "Feels Like Home",
+    "plays": 11,
+    "total": 136,
+    "first_played": "2008-06-25",
+    "rank": 407,
+    "previous_rank": 449,
+    "gained": 42
+   },
+   {
+    "artist": "Olive",
+    "album": "Extra Virgin",
+    "plays": 11,
+    "total": 101,
+    "first_played": "2011-02-23",
+    "rank": 576,
+    "previous_rank": 663,
+    "gained": 87
+   },
+   {
+    "artist": "Cris Velasco & Sascha Dikiciyan",
+    "album": "Mass Effect 3: N7 Collector's Edition Soundtrack",
+    "plays": 9,
+    "total": 9,
+    "first_played": "2026-11-30",
+    "rank": 5466,
+    "previous_rank": null,
+    "gained": null
+   },
+   {
+    "artist": "Groove Armada",
+    "album": "Goodbye Country (Hello Nightclub)",
+    "plays": 9,
+    "total": 181,
+    "first_played": "2007-09-16",
+    "rank": 258,
+    "previous_rank": 287,
+    "gained": 29
+   },
+   {
+    "artist": "Opgeduveld",
+    "album": "Opgeduveld",
+    "plays": 9,
+    "total": 150,
+    "first_played": "2007-10-21",
+    "rank": 349,
+    "previous_rank": 381,
+    "gained": 32
+   },
+   {
+    "artist": "Fugees",
+    "album": "The Score",
+    "plays": 8,
+    "total": 70,
+    "first_played": "2008-12-31",
+    "rolling_stone_rank": 134,
+    "in_1001": true,
+    "rank": 873,
+    "previous_rank": 962,
+    "gained": 89
+   },
+   {
+    "artist": "Helios",
+    "album": "Eingya",
+    "plays": 8,
+    "total": 107,
+    "first_played": "2015-09-24",
+    "rank": 534,
+    "previous_rank": 586,
+    "gained": 52
+   },
+   {
+    "artist": "Fred again..",
+    "album": "Actual Life 3 (January 1 - September 9 2022)",
+    "plays": 7,
+    "total": 422,
+    "first_played": "2022-10-31",
+    "rank": 34,
+    "previous_rank": 38,
+    "gained": 4
+   },
+   {
+    "artist": "MF DOOM",
+    "album": "MM..FOOD",
+    "plays": 7,
+    "total": 88,
+    "first_played": "2007-10-06",
+    "rank": 678,
+    "previous_rank": 748,
+    "gained": 70
+   },
+   {
+    "artist": "Sam Hulick",
+    "album": "Mass Effect 3: N7 Collector's Edition Soundtrack",
+    "plays": 7,
+    "total": 7,
+    "first_played": "2026-11-30",
+    "rank": 7105,
+    "previous_rank": null,
+    "gained": null
+   },
+   {
+    "artist": "Christopher Lennertz",
+    "album": "Mass Effect 3: N7 Collector's Edition Soundtrack",
+    "plays": 6,
+    "total": 6,
+    "first_played": "2026-11-30",
+    "rank": 7435,
+    "previous_rank": null,
+    "gained": null
+   },
+   {
+    "artist": "Black Pumas",
+    "album": "Black Pumas",
+    "plays": 5,
+    "total": 48,
+    "first_played": "2019-08-17",
+    "rank": 1217,
+    "previous_rank": 1343,
+    "gained": 126
    }
   ],
   "tracks": [
    {
-    "artist": "The Band",
-    "track": "Caravan",
+    "artist": "The Roots",
+    "track": "The Seed (2.0)",
+    "plays": 3
+   },
+   {
+    "artist": "The Blue Aeroplanes",
+    "track": "Fun",
     "plays": 2
    },
    {
-    "artist": "Coldplay",
-    "track": "Trouble",
+    "artist": "Daft Punk",
+    "track": "Veridis Quo",
     "plays": 2
    },
    {
-    "artist": "Crystal Waters",
-    "track": "Gypsy Woman",
+    "artist": "Dire Straits",
+    "track": "Brothers In Arms - Remastered 1996",
     "plays": 2
    },
    {
-    "artist": "Ed Sheeran",
-    "track": "Photograph",
+    "artist": "Gary Moore",
+    "track": "Still Got the Blues",
     "plays": 2
    },
    {
-    "artist": "Gareth Coker",
-    "track": "Ori, Lost In the Storm (feat. Aeralie Brighton)",
+    "artist": "Hans Zimmer",
+    "track": "First Step",
     "plays": 2
    },
    {
-    "artist": "Howard Shore",
-    "track": "A Storm Is Coming",
+    "artist": "Joe Bonamassa",
+    "track": "Blues Deluxe",
     "plays": 2
    },
    {
-    "artist": "Howard Shore",
-    "track": "Foundations of Stone",
+    "artist": "Juice WRLD",
+    "track": "Come & Go (with Marshmello)",
     "plays": 2
    },
    {
-    "artist": "John Mayer",
-    "track": "My Stupid Mouth",
+    "artist": "M|O|O|N",
+    "track": "Release",
     "plays": 2
    },
    {
-    "artist": "John Mayer",
-    "track": "Neon",
+    "artist": "MF DOOM",
+    "track": "One Beer",
     "plays": 2
    },
    {
-    "artist": "John Mayer",
-    "track": "No Such Thing",
-    "plays": 2
-   },
-   {
-    "artist": "Nothing But Thieves",
-    "track": "Amsterdam",
-    "plays": 2
-   },
-   {
-    "artist": "Orbital",
-    "track": "Planet of the Shapes",
-    "plays": 2
-   },
-   {
-    "artist": "St Germain",
-    "track": "Dub Experience II",
+    "artist": "Simon & Garfunkel",
+    "track": "Mrs. Robinson - From \"The Graduate\" Soundtrack",
     "plays": 2
    },
    {
@@ -562,685 +555,689 @@
     "plays": 2
    },
    {
-    "artist": "4 Non Blondes",
-    "track": "What's Up?",
-    "plays": 1
-   },
-   {
-    "artist": "808 State",
-    "track": "Pacific State",
-    "plays": 1
-   },
-   {
-    "artist": "A Man Called Adam",
-    "track": "Barefoot In The Head",
-    "plays": 1
-   },
-   {
     "artist": "ABBA",
-    "track": "The Name of the Game",
+    "track": "Lay All Your Love on Me",
     "plays": 1
    },
    {
-    "artist": "Aim",
-    "track": "Cold Water Music",
+    "artist": "Acda en de Munnik",
+    "track": "Het regent zonnestralen",
     "plays": 1
    },
    {
-    "artist": "Air",
-    "track": "All I Need",
+    "artist": "Alexander Brandon & Michiel Van Den Bos",
+    "track": "Unreal Tournament Title",
     "plays": 1
    },
    {
-    "artist": "Alain Clark",
-    "track": "Father & Friend",
+    "artist": "Alexander Brandon",
+    "track": "Into the darkness",
     "plays": 1
    },
    {
-    "artist": "Alan Braxe & Fred Falke",
-    "track": "Chrystal City",
+    "artist": "Alexander Brandon",
+    "track": "Organic",
     "plays": 1
    },
    {
-    "artist": "Alanis Morissette",
-    "track": "Ironic",
+    "artist": "Alexander Brandon",
+    "track": "Save Me",
     "plays": 1
    },
    {
-    "artist": "Alice Coltrane",
-    "track": "Turiya & Ramakrishna",
+    "artist": "Alexander Brandon",
+    "track": "Unreal Tournament Menu",
     "plays": 1
    },
    {
-    "artist": "All India Radio",
-    "track": "The Slow Light",
+    "artist": "The Allman Brothers Band",
+    "track": "In Memory Of Elizabeth Reed - Live At Fillmore East, March 12, 1971",
+    "plays": 1
+   },
+   {
+    "artist": "Amy Winehouse",
+    "track": "Just Friends",
+    "plays": 1
+   },
+   {
+    "artist": "Amy Winehouse",
+    "track": "Me & Mr Jones",
+    "plays": 1
+   },
+   {
+    "artist": "Amy Winehouse",
+    "track": "Rehab",
+    "plays": 1
+   },
+   {
+    "artist": "Amy Winehouse",
+    "track": "You Know I'm No Good",
+    "plays": 1
+   },
+   {
+    "artist": "Angus & Julia Stone",
+    "track": "Apologize",
     "plays": 1
    }
   ],
   "new_artists": [
    {
-    "name": "CoLD SToRAGE",
-    "plays": 7
+    "name": "The Sound of Nature",
+    "plays": 5
    },
    {
-    "name": "Andrii Pokaz",
+    "name": "Alexander Brandon",
+    "plays": 4
+   },
+   {
+    "name": "Michael Land/Patric Mundy/Barney Jones/Andy Newell",
+    "plays": 3
+   },
+   {
+    "name": "Michiel van den Bos",
+    "plays": 3
+   },
+   {
+    "name": "Brandon, van den Bos",
+    "plays": 2
+   },
+   {
+    "name": "Ivan Hartle",
+    "plays": 2
+   },
+   {
+    "name": "Martín Lima",
+    "plays": 2
+   },
+   {
+    "name": "New London Choir",
+    "plays": 2
+   },
+   {
+    "name": "Alexander Brandon & Michiel Van Den Bos",
     "plays": 1
    },
    {
-    "name": "The Buoys",
+    "name": "Ann Wilson & Nancy Wilson",
     "plays": 1
    },
    {
-    "name": "Chris André Lee",
+    "name": "Brandon, Hajba, Sega, van den",
     "plays": 1
    },
    {
-    "name": "Coleman Hawkins Quartet",
+    "name": "Cissy Houston",
     "plays": 1
    },
    {
-    "name": "Derya Yıldırım & Grup Şimşek",
+    "name": "Deux Yan",
     "plays": 1
    },
    {
-    "name": "Domenico Rizzuto",
+    "name": "El Stefanato",
     "plays": 1
    },
    {
-    "name": "Don Glori",
+    "name": "Glenn Miller and his Orchestra",
     "plays": 1
    },
    {
-    "name": "Duo Stiehler/Lucaciu",
+    "name": "John Lennon & Yoko Ono/Plastic Ono Band",
     "plays": 1
    },
    {
-    "name": "Fernando Perdomo",
+    "name": "Jose e los Reyes",
     "plays": 1
    },
    {
-    "name": "Hayden Pedigo",
+    "name": "K3",
     "plays": 1
    },
    {
-    "name": "Howard Shore feat. Ben Del Maestro",
+    "name": "Kuusi",
     "plays": 1
    },
    {
-    "name": "Howard Shore feat. Isabel Bayrakdarian",
+    "name": "Margaret Whiting",
     "plays": 1
    },
    {
-    "name": "Howard Shore Feat. Sheila Chandra",
+    "name": "Mick Gordon & Chad Mossholder",
     "plays": 1
    },
    {
-    "name": "IDK",
+    "name": "Mick Gordon & Chris Hite",
     "plays": 1
    },
    {
-    "name": "Jaja",
+    "name": "Moon Soul",
     "plays": 1
    },
    {
-    "name": "Jakob Bro",
+    "name": "Phoebe Killdeer",
     "plays": 1
    },
    {
-    "name": "Jakub Dubik",
+    "name": "Sainkho Namtchylak",
     "plays": 1
    },
    {
-    "name": "KatzPascale",
+    "name": "Sims, Marvin L.",
     "plays": 1
    },
    {
-    "name": "La Rumeur",
+    "name": "Terin Ector",
     "plays": 1
    },
    {
-    "name": "Lesfm",
+    "name": "thanda choir",
     "plays": 1
    },
    {
-    "name": "Mist",
+    "name": "Tomorrow Comes The Harvest",
     "plays": 1
    },
    {
-    "name": "Purelink",
+    "name": "Toots Thielemans",
     "plays": 1
    },
    {
-    "name": "Raisa K",
+    "name": "van den Bos",
     "plays": 1
    },
    {
-    "name": "Sandy Lobban",
+    "name": "Vijay Iyer Sextet",
     "plays": 1
    },
    {
-    "name": "Spector",
+    "name": "Viktor Vaughn",
     "plays": 1
    },
    {
-    "name": "Split Enz",
-    "plays": 1
-   },
-   {
-    "name": "Steam phunk",
-    "plays": 1
-   },
-   {
-    "name": "Stephan Micus",
-    "plays": 1
-   },
-   {
-    "name": "Steve Lavers",
-    "plays": 1
-   },
-   {
-    "name": "Switchshift",
-    "plays": 1
-   },
-   {
-    "name": "Unessential Oils",
+    "name": "Øyvind Gravdal",
     "plays": 1
    }
   ],
   "new_albums": [
    {
-    "artist": "CoLD SToRAGE",
-    "album": "WipeOut",
+    "artist": "Koji Kondo",
+    "album": "The Legend of Zelda: Ocarina of Time: Original Sound Track",
+    "plays": 18
+   },
+   {
+    "artist": "Cris Velasco & Sascha Dikiciyan",
+    "album": "Mass Effect 3: N7 Collector's Edition Soundtrack",
+    "plays": 9
+   },
+   {
+    "artist": "Sam Hulick",
+    "album": "Mass Effect 3: N7 Collector's Edition Soundtrack",
     "plays": 7
    },
    {
-    "artist": "The Chemical Brothers",
-    "album": "Wipeout 2097",
+    "artist": "Christopher Lennertz",
+    "album": "Mass Effect 3: N7 Collector's Edition Soundtrack",
+    "plays": 6
+   },
+   {
+    "artist": "The Sound of Nature",
+    "album": "The Sound of Nature: Mysterious Rainforest",
+    "plays": 5
+   },
+   {
+    "artist": "Alexander Brandon",
+    "album": "Unreal Tournament",
+    "plays": 4
+   },
+   {
+    "artist": "Michael Land/Patric Mundy/Barney Jones/Andy Newell",
+    "album": "The Secret of Monkey Island",
+    "plays": 3
+   },
+   {
+    "artist": "Michiel van den Bos",
+    "album": "Unreal Tournament",
+    "plays": 3
+   },
+   {
+    "artist": "Brandon, van den Bos",
+    "album": "Unreal Tournament OST",
     "plays": 2
    },
    {
-    "artist": "Crystal Waters",
-    "album": "100 no.1 Hits vol.1",
+    "artist": "Ivan Hartle",
+    "album": "A Place to Stay",
     "plays": 2
    },
    {
-    "artist": "Fluke",
-    "album": "Wipeout 2097",
+    "artist": "New London Choir",
+    "album": "Douwe Egberts Wenst u een vrolijk Kerstfeest",
     "plays": 2
    },
    {
-    "artist": "The Future Sound of London",
-    "album": "Wipeout 2097",
-    "plays": 2
-   },
-   {
-    "artist": "Noisia",
-    "album": "WipEout HD: Fury",
-    "plays": 2
-   },
-   {
-    "artist": "Alanis Morissette",
-    "album": "The Collection (Standard Edition)",
+    "artist": "Alexander Brandon & Michiel Van Den Bos",
+    "album": "Unreal Tournament",
     "plays": 1
    },
    {
-    "artist": "All India Radio",
-    "album": "The Slow Light",
+    "artist": "Angus & Julia Stone",
+    "album": "Apologize",
     "plays": 1
    },
    {
-    "artist": "Andrii Pokaz",
-    "album": "Chornobryvtsi (Marigolds)",
+    "artist": "Ann Wilson & Nancy Wilson",
+    "album": "KnuffelKerst",
     "plays": 1
    },
    {
-    "artist": "Aukai",
-    "album": "Flight Of Time",
+    "artist": "Aretha Franklin",
+    "album": "Perfect Kerstkippenvel (by St. Paul) - hetzesdevlak.blogspot.com - eerstehulpbijplaatopnamen",
     "plays": 1
    },
    {
-    "artist": "Bill Evans Trio",
-    "album": "Waltz For Debby (Original Jazz Classics Remaster 2010)",
+    "artist": "Art Blakey & The Jazz Messengers",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "Billy Joel",
-    "album": "The Nylon Curtain",
+    "artist": "Bill Laurance",
+    "album": "Close to Home",
     "plays": 1
    },
    {
-    "artist": "Booka Shade",
-    "album": "WipEout HD: Fury",
+    "artist": "Billy Larkin & The Delegates",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "The Buoys",
-    "album": "Timothy",
+    "artist": "Bobby Hutcherson",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "Carbon Based Lifeforms",
-    "album": "Minor Majority (Dadamnphreaknoizphunk Remix Edit)",
+    "artist": "Boudewijn de Groot",
+    "album": "Picknick",
     "plays": 1
    },
    {
-    "artist": "Chris André Lee",
-    "album": "Under a Midnight Sun",
+    "artist": "Brandon, Hajba, Sega, van den",
+    "album": "Unreal Tournament OST",
     "plays": 1
    },
    {
-    "artist": "Cicada",
-    "album": "Chilled: Acoustic",
+    "artist": "Brian Eno",
+    "album": "Intenser",
     "plays": 1
    },
    {
-    "artist": "Coleman Hawkins Quartet",
-    "album": "Today And Now",
+    "artist": "BZN",
+    "album": "Foute Kerst-CD van Q-Music 2008",
     "plays": 1
    },
    {
-    "artist": "Craig Armstrong",
-    "album": "Chilled: Acoustic",
+    "artist": "Chris Stapleton",
+    "album": "Cold",
     "plays": 1
    },
    {
-    "artist": "Creedence Clearwater Revival",
-    "album": "Bayou Country (Expanded Edition)",
+    "artist": "Cissy Houston",
+    "album": "Douwe Egberts Wenst u een vrolijk Kerstfeest",
     "plays": 1
    },
    {
-    "artist": "The Crystal Method",
-    "album": "WipEout HD: Fury",
+    "artist": "Clint Mansell & Sam Hulick",
+    "album": "Mass Effect 3: N7 Collector's Edition Soundtrack",
     "plays": 1
    },
    {
-    "artist": "Daoud",
-    "album": "lifesaver",
+    "artist": "Clint Mansell",
+    "album": "Mass Effect 3: N7 Collector's Edition Soundtrack",
     "plays": 1
    },
    {
-    "artist": "Dekker",
-    "album": "I Won't Be Your Foe",
+    "artist": "Cock Robin",
+    "album": "KnuffelKerst",
     "plays": 1
    },
    {
-    "artist": "Dirty Vegas",
-    "album": "Chilled: Acoustic",
+    "artist": "CORDEONE",
+    "album": "Haute tension",
     "plays": 1
    },
    {
-    "artist": "DJ Fresh",
-    "album": "WipEout HD: Fury",
+    "artist": "Crazy Frog",
+    "album": "Foute Kerst-CD van Deckers en Ornelis",
     "plays": 1
    },
    {
-    "artist": "Domenico Rizzuto",
-    "album": "Disastri quotidiani",
+    "artist": "David Pomeranz",
+    "album": "Rock Christmas: The Very Best Of",
     "plays": 1
    },
    {
-    "artist": "Dominic Miller",
-    "album": "Diana",
+    "artist": "Del Shannon",
+    "album": "Perfect Kerstkippenvel (by St. Paul) - hetzesdevlak.blogspot.com - eerstehulpbijplaatopnamen",
     "plays": 1
    },
    {
-    "artist": "Doves",
-    "album": "Chilled: Acoustic",
+    "artist": "Deux Yan",
+    "album": "Yours Truly",
     "plays": 1
    },
    {
-    "artist": "Dua Lipa",
-    "album": "Go Easy (from GTAVI: The Album)",
+    "artist": "Di-rect",
+    "album": "Daydreams In a Blackout",
     "plays": 1
    },
    {
-    "artist": "Duo Stiehler/Lucaciu",
-    "album": "The London Sessions",
+    "artist": "Doug Ashdown",
+    "album": "KnuffelKerst",
     "plays": 1
    },
    {
-    "artist": "Earth & Fire",
-    "album": "100 no.1 hits",
+    "artist": "Eddie Henderson",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "Ed Rush & Optical",
-    "album": "WipEout HD: Fury",
+    "artist": "El Stefanato",
+    "album": "A Thousand Suns",
     "plays": 1
    },
    {
-    "artist": "Everything But the Girl",
-    "album": "Chilled: Acoustic",
+    "artist": "Elton John",
+    "album": "Rock Christmas: The Very Best Of",
     "plays": 1
    },
    {
-    "artist": "Eydís Evensen",
-    "album": "some kind of peace — piano reworks",
+    "artist": "Faunts",
+    "album": "Mass Effect 3: N7 Collector's Edition Soundtrack",
     "plays": 1
    },
    {
-    "artist": "Fernando Perdomo",
-    "album": "Heart O' Chicago Motel",
+    "artist": "Frankie Goes to Hollywood",
+    "album": "Foute Kerst-CD van Deckers en Ornelis",
     "plays": 1
    },
    {
-    "artist": "Field",
-    "album": "Chilled: Acoustic",
+    "artist": "Gareth Coker",
+    "album": "Ori and the Will of the Wisps (Original Soundtrack)",
     "plays": 1
    },
    {
-    "artist": "Foo Fighters",
-    "album": "00070725 Live At Studio 606",
+    "artist": "George Laffitte",
+    "album": "Ne partez pas",
     "plays": 1
    },
    {
-    "artist": "Frans Halsema",
-    "album": "Favorieten Expres",
+    "artist": "Glenn Miller and his Orchestra",
+    "album": "The Best Of Christmas: 75 Original Recordings",
     "plays": 1
    },
    {
-    "artist": "Freemasons feat. Bailey Tzuke",
-    "album": "Chilled: Acoustic",
+    "artist": "Goblin Quartet",
+    "album": "L´amour est bleu",
     "plays": 1
    },
    {
-    "artist": "Froukje",
-    "album": "Niets Tussen",
+    "artist": "GoldFord",
+    "album": "Dreams of Summertime",
     "plays": 1
    },
    {
-    "artist": "Gianni Brezzo",
-    "album": "Somewhere Soul Rituals, Vol. 02",
+    "artist": "GoldFord",
+    "album": "Ride the Storm",
     "plays": 1
    },
    {
-    "artist": "Gingy",
-    "album": "WipEout HD: Fury",
+    "artist": "Jimmy McGriff",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "Gloria Gaynor",
-    "album": "Love Tracks",
+    "artist": "John Lennon & Yoko Ono/Plastic Ono Band",
+    "album": "Rock Christmas: The Very Best Of",
     "plays": 1
    },
    {
-    "artist": "Gustavo Santaolalla",
-    "album": "The Last of Us Original Score",
+    "artist": "Jose e los Reyes",
+    "album": "Putumayo Presents: Christmas Around the World",
     "plays": 1
    },
    {
-    "artist": "Howard Shore feat. Ben Del Maestro",
-    "album": "The Lord of the Rings: The Two Towers",
+    "artist": "Jungle by Night",
+    "album": "My Remedy",
     "plays": 1
    },
    {
-    "artist": "Howard Shore feat. Isabel Bayrakdarian",
-    "album": "The Lord of the Rings: The Two Towers",
+    "artist": "K3",
+    "album": "Parels",
     "plays": 1
    },
    {
-    "artist": "Howard Shore Feat. Sheila Chandra",
-    "album": "The Lord of the Rings: The Two Towers",
+    "artist": "Karl Denson",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "Hug",
-    "album": "Hug",
+    "artist": "Kenny Burrell",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "Hvalfugl",
-    "album": "Øjeblikke Vi Husker",
+    "artist": "Kuusi",
+    "album": "Skaftafell",
     "plays": 1
    },
    {
-    "artist": "IDK",
-    "album": "WELCOME (feat. Eminem)",
-    "plays": 1
-   },
-   {
-    "artist": "Jaja",
-    "album": "Polvo de Grana (Lejania)",
-    "plays": 1
-   },
-   {
-    "artist": "Jakob Bro",
-    "album": "Bjerge, Strand",
-    "plays": 1
-   },
-   {
-    "artist": "Jakub Dubik",
-    "album": "L'Eau",
-    "plays": 1
-   },
-   {
-    "artist": "Joe Cocker",
-    "album": "Unchain My Heart (Edit)",
-    "plays": 1
-   },
-   {
-    "artist": "José González",
-    "album": "Chilled: Acoustic",
-    "plays": 1
-   },
-   {
-    "artist": "KatzPascale",
-    "album": "HERE NOW / FRANK",
-    "plays": 1
-   },
-   {
-    "artist": "Kings of Convenience",
-    "album": "Chilled: Acoustic",
-    "plays": 1
-   },
-   {
-    "artist": "Kraftwerk",
-    "album": "WipEout HD: Fury",
-    "plays": 1
-   },
-   {
-    "artist": "La Rumeur",
-    "album": "90 JOURS...",
+    "artist": "Led Zeppelin",
+    "album": "Mothership (Remastered)",
     "plays": 1
    },
    {
     "artist": "Lee Morgan",
-    "album": "Candy (Remastered)",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "Lee Morgan",
-    "album": "Volume 3",
+    "artist": "Lords of Lounge",
+    "album": "The Dadrock EP",
     "plays": 1
    },
    {
-    "artist": "Leonard Cohen",
-    "album": "You Want It Darker",
+    "artist": "Margaret Whiting",
+    "album": "The Best of Christmas: 75 Original Recordings",
     "plays": 1
    },
    {
-    "artist": "Lesfm",
-    "album": "Rainy Season",
+    "artist": "Marshmello",
+    "album": "Alone",
     "plays": 1
    },
    {
-    "artist": "Live",
-    "album": "V",
+    "artist": "Marshmello",
+    "album": "Better Man Than Me",
     "plays": 1
    },
    {
-    "artist": "Martin Kohlstedt",
-    "album": "Agnes & Amir (Original Score)",
+    "artist": "Martín Lima",
+    "album": "La Voie Du Soleil",
     "plays": 1
    },
    {
-    "artist": "Mason",
-    "album": "WipEout HD: Fury",
+    "artist": "Martín Lima",
+    "album": "Oiseau En Cage",
     "plays": 1
    },
    {
-    "artist": "Matthias Reim",
-    "album": "Déjà Vu - Das Beste von Matthias Reim",
+    "artist": "Mick Gordon & Chad Mossholder",
+    "album": "Doom: Original Game Soundtrack",
     "plays": 1
    },
    {
-    "artist": "MC Miker G & DJ Sven",
-    "album": "100 No. 1 Hits, Volume 2",
+    "artist": "Mick Gordon & Chris Hite",
+    "album": "Doom: Original Game Soundtrack",
     "plays": 1
    },
    {
-    "artist": "Metallica",
-    "album": "Master of Puppets (Remastered Deluxe Box Set)",
+    "artist": "Moby",
+    "album": "I Want A Rocket (From \"Club Kid\")",
     "plays": 1
    },
    {
-    "artist": "Mist",
-    "album": "WipEout HD: Fury",
+    "artist": "Molly Johnson",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "NATUREBOY FLAKO",
-    "album": "Natureboy",
+    "artist": "Moon Soul",
+    "album": "Call",
     "plays": 1
    },
    {
-    "artist": "Nicolas Godin",
-    "album": "Concrete And Glass",
+    "artist": "Mud",
+    "album": "Foute Kerst-CD van Deckers en Ornelis",
     "plays": 1
    },
    {
-    "artist": "Oso Leone",
-    "album": "Gallery Love",
+    "artist": "Nat King Cole",
+    "album": "The Best Of Christmas: 75 Original Recordings",
     "plays": 1
    },
    {
-    "artist": "Pat Metheny",
-    "album": "Dream Box",
+    "artist": "Nocturne des îles",
+    "album": "Amis, Simplement",
     "plays": 1
    },
    {
-    "artist": "Photek",
-    "album": "Wipeout 2097",
+    "artist": "Octave Lissner",
+    "album": "Silver Rain",
     "plays": 1
    },
    {
-    "artist": "Rachel Kitchlew",
-    "album": "Somewhere Soul Rituals, Vol. 02",
+    "artist": "Ólafur Arnalds",
+    "album": "Time Flies",
     "plays": 1
    },
    {
-    "artist": "Ramones",
-    "album": "Hey Ho Let's Go",
+    "artist": "Phoebe Killdeer",
+    "album": "innerquake",
     "plays": 1
    },
    {
-    "artist": "Richard Houghten",
-    "album": "Blue Light",
+    "artist": "Prince & The Revolution",
+    "album": "Rock Christmas: The Very Best Of",
     "plays": 1
    },
    {
-    "artist": "Sandy Lobban",
-    "album": "WipEout HD: Fury",
+    "artist": "Reuben Wilson",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "Slowly Rolling Camera",
-    "album": "Flow",
+    "artist": "Ronnie Laws",
+    "album": "Blue Note Trip, Volume 3: Goin' Down / Gettin' Up",
     "plays": 1
    },
    {
-    "artist": "Spector",
-    "album": "WipEout HD: Fury",
+    "artist": "Roxette",
+    "album": "Look Sharp! 30th Anniversary Edition",
     "plays": 1
    },
    {
-    "artist": "Split Enz",
-    "album": "Conflicting Emotions",
+    "artist": "Sainkho Namtchylak",
+    "album": "Cyberia Reimagined",
     "plays": 1
    },
    {
-    "artist": "Stan Getz",
-    "album": "Reflections",
+    "artist": "Shakin' Stevens",
+    "album": "Rock Christmas: The Very Best Of",
     "plays": 1
    },
    {
-    "artist": "Stan Getz",
-    "album": "Sony Jazz Portrait",
+    "artist": "Shawn Colvin",
+    "album": "The All Time Greatest Christmas Songs",
     "plays": 1
    },
    {
-    "artist": "Stanton Warriors",
-    "album": "WipEout HD: Fury",
+    "artist": "Sims, Marvin L.",
+    "album": "Perfect Kerstkippenvel (by St. Paul) - hetzesdevlak.blogspot.com - eerstehulpbijplaatopnamen",
     "plays": 1
    },
    {
-    "artist": "Steam phunk",
-    "album": "Deja Vu",
+    "artist": "Spice Girls",
+    "album": "knuffelkerst",
     "plays": 1
    },
    {
-    "artist": "Stephan Micus",
-    "album": "Traces in the Sand",
+    "artist": "Talking Heads",
+    "album": "Talking Heads '77",
+    "plays": 1,
+    "in_1001": true
+   },
+   {
+    "artist": "Terin Ector",
+    "album": "All the Freedom You Need",
     "plays": 1
    },
    {
-    "artist": "Steve Lavers",
-    "album": "WipEout HD: Fury",
+    "artist": "thanda choir",
+    "album": "A Place We Call Home",
     "plays": 1
    },
    {
-    "artist": "The Stranglers",
-    "album": "The Collection 1977-1982",
+    "artist": "Tomorrow Comes The Harvest",
+    "album": "The Forbidden Planet",
     "plays": 1
    },
    {
-    "artist": "Switchshift",
-    "album": "WipEout HD: Fury",
+    "artist": "Tony Bennett",
+    "album": "The All Time Greatest Christmas Songs",
     "plays": 1
    },
    {
-    "artist": "Télépopmusik",
-    "album": "Chilled: Acoustic",
+    "artist": "Toots Thielemans",
+    "album": "Douwe Egberts wenst U een vrolijk Kerstfeest",
     "plays": 1
    },
    {
-    "artist": "The Touch",
-    "album": "WipEout HD: Fury",
+    "artist": "Tracy Chapman",
+    "album": "Let It Rain",
     "plays": 1
    },
    {
-    "artist": "Two Fingers",
-    "album": "WipEout HD: Fury",
+    "artist": "Two Another",
+    "album": "Two Sides",
     "plays": 1
    },
    {
-    "artist": "TWO LANES",
-    "album": "A Part of Us",
+    "artist": "U2",
+    "album": "Songs of Experience (Deluxe Edition)",
     "plays": 1
    },
    {
-    "artist": "Underworld",
-    "album": "Wipeout 2097",
+    "artist": "van den Bos",
+    "album": "Unreal Tournament OST",
     "plays": 1
    },
    {
-    "artist": "Unessential Oils",
-    "album": "Unessential Oils",
+    "artist": "Vijay Iyer Sextet",
+    "album": "Far From Over",
     "plays": 1
    },
    {
-    "artist": "Wayne Shorter",
-    "album": "Night Dreamer",
+    "artist": "Viktor Vaughn",
+    "album": "Vaudeville Villain",
     "plays": 1
    },
    {
-    "artist": "Willie Nelson",
-    "album": "Always On My Mind",
+    "artist": "Xscape",
+    "album": "KnuffelKerst",
     "plays": 1
    },
    {
-    "artist": "Zero 7",
-    "album": "EP3",
+    "artist": "Øyvind Gravdal",
+    "album": "Eit pust",
     "plays": 1
    }
   ],
@@ -1248,239 +1245,231 @@
    "rule": "plek aller tijden na deze week tegenover ervoor; alleen wie nu in de top 1000 staat en deze week gedraaid is; previous_rank null = nieuw in de ranglijst",
    "artists": [
     {
-     "name": "The Band",
-     "rank": 810,
-     "previous_rank": 993,
-     "gained": 183,
-     "plays_week": 17,
-     "total": 74
-    },
-    {
-     "name": "Michael Andrews",
-     "rank": 725,
-     "previous_rank": 877,
-     "gained": 152,
+     "name": "Koji Kondo",
+     "rank": 475,
+     "previous_rank": 527,
+     "gained": 52,
      "plays_week": 18,
-     "total": 86
+     "total": 149
     },
     {
-     "name": "Thomas Newman",
-     "rank": 395,
-     "previous_rank": 438,
-     "gained": 43,
-     "plays_week": 19,
-     "total": 185
+     "name": "Olive",
+     "rank": 579,
+     "previous_rank": 614,
+     "gained": 35,
+     "plays_week": 11,
+     "total": 117
     },
     {
-     "name": "John Coltrane",
-     "rank": 956,
-     "previous_rank": 985,
+     "name": "Thelonious Monk",
+     "rank": 836,
+     "previous_rank": 865,
      "gained": 29,
-     "plays_week": 2,
-     "total": 60
+     "plays_week": 3,
+     "total": 73
     },
     {
-     "name": "America",
-     "rank": 494,
-     "previous_rank": 514,
-     "gained": 20,
-     "plays_week": 7,
-     "total": 140
+     "name": "Fugees",
+     "rank": 514,
+     "previous_rank": 541,
+     "gained": 27,
+     "plays_week": 8,
+     "total": 135
     },
     {
-     "name": "Howard Shore",
-     "rank": 158,
-     "previous_rank": 173,
-     "gained": 15,
-     "plays_week": 24,
-     "total": 402
+     "name": "Gareth Coker",
+     "rank": 341,
+     "previous_rank": 367,
+     "gained": 26,
+     "plays_week": 14,
+     "total": 212
     },
     {
-     "name": "zwangere guy",
-     "rank": 808,
-     "previous_rank": 822,
-     "gained": 14,
-     "plays_week": 1,
-     "total": 75
+     "name": "The Blue Aeroplanes",
+     "rank": 327,
+     "previous_rank": 349,
+     "gained": 22,
+     "plays_week": 13,
+     "total": 220
     },
     {
-     "name": "Fluke",
-     "rank": 881,
-     "previous_rank": 894,
-     "gained": 13,
-     "plays_week": 2,
-     "total": 67
+     "name": "Christina Aguilera",
+     "rank": 611,
+     "previous_rank": 630,
+     "gained": 19,
+     "plays_week": 4,
+     "total": 107
     },
     {
-     "name": "Photek",
-     "rank": 914,
-     "previous_rank": 927,
-     "gained": 13,
-     "plays_week": 1,
-     "total": 64
+     "name": "Stan Getz",
+     "rank": 290,
+     "previous_rank": 308,
+     "gained": 18,
+     "plays_week": 13,
+     "total": 249
     },
     {
-     "name": "Nouvelle Vague",
-     "rank": 726,
-     "previous_rank": 737,
-     "gained": 11,
-     "plays_week": 2,
-     "total": 86
+     "name": "Opgeduveld",
+     "rank": 474,
+     "previous_rank": 492,
+     "gained": 18,
+     "plays_week": 9,
+     "total": 150
+    },
+    {
+     "name": "Helios",
+     "rank": 398,
+     "previous_rank": 416,
+     "gained": 18,
+     "plays_week": 8,
+     "total": 183
     }
    ],
    "albums": [
     {
-     "artist": "Goldmund",
-     "album": "Corduroy Road",
-     "rank": 675,
-     "previous_rank": 808,
-     "gained": 133,
-     "plays_week": 13,
+     "artist": "Stan Getz",
+     "album": "Compact Jazz: Stan Getz",
+     "rank": 890,
+     "previous_rank": 1040,
+     "gained": 150,
+     "plays_week": 12,
+     "total": 69
+    },
+    {
+     "artist": "Fugees",
+     "album": "The Score",
+     "rank": 873,
+     "previous_rank": 962,
+     "gained": 89,
+     "plays_week": 8,
+     "total": 70
+    },
+    {
+     "artist": "Olive",
+     "album": "Extra Virgin",
+     "rank": 576,
+     "previous_rank": 663,
+     "gained": 87,
+     "plays_week": 11,
+     "total": 101
+    },
+    {
+     "artist": "MF DOOM",
+     "album": "MM..FOOD",
+     "rank": 678,
+     "previous_rank": 748,
+     "gained": 70,
+     "plays_week": 7,
      "total": 88
     },
     {
-     "artist": "Orbital",
-     "album": "Orbital 2",
-     "rank": 698,
-     "previous_rank": 826,
-     "gained": 128,
-     "plays_week": 11,
-     "total": 85
+     "artist": "M|O|O|N",
+     "album": "Hotline Miami - Official Soundtrack",
+     "rank": 861,
+     "previous_rank": 920,
+     "gained": 59,
+     "plays_week": 5,
+     "total": 71
     },
     {
-     "artist": "Goldmund",
-     "album": "Two Point Discrimination",
-     "rank": 839,
-     "previous_rank": 961,
-     "gained": 122,
-     "plays_week": 11,
-     "total": 73
+     "artist": "Sufjan Stevens",
+     "album": "Songs For Christmas",
+     "rank": 829,
+     "previous_rank": 887,
+     "gained": 58,
+     "plays_week": 5,
+     "total": 74
     },
     {
-     "artist": "America",
-     "album": "America",
-     "rank": 942,
-     "previous_rank": 1039,
-     "gained": 97,
-     "plays_week": 7,
-     "total": 63
-    },
-    {
-     "artist": "John Mayer",
-     "album": "Room for Squares",
-     "rank": 696,
-     "previous_rank": 782,
-     "gained": 86,
+     "artist": "Helios",
+     "album": "Eingya",
+     "rank": 534,
+     "previous_rank": 586,
+     "gained": 52,
      "plays_week": 8,
-     "total": 85
+     "total": 107
     },
     {
-     "artist": "The Whitest Boy Alive",
-     "album": "Dreams",
-     "rank": 549,
-     "previous_rank": 626,
-     "gained": 77,
-     "plays_week": 10,
-     "total": 104
-    },
-    {
-     "artist": "The Allman Brothers Band",
-     "album": "At Fillmore East",
-     "rank": 436,
-     "previous_rank": 465,
-     "gained": 29,
-     "plays_week": 7,
-     "total": 127
-    },
-    {
-     "artist": "Stan Getz",
-     "album": "Getz/Gilberto",
-     "rank": 645,
-     "previous_rank": 670,
-     "gained": 25,
-     "plays_week": 3,
-     "total": 92
-    },
-    {
-     "artist": "Daft Punk",
-     "album": "Random Access Memories",
-     "rank": 63,
-     "previous_rank": 70,
-     "gained": 7,
-     "plays_week": 14,
-     "total": 347
+     "artist": "Trentemøller",
+     "album": "The Trentemøller Chronicles",
+     "rank": 385,
+     "previous_rank": 432,
+     "gained": 47,
+     "plays_week": 12,
+     "total": 141
     },
     {
      "artist": "Gareth Coker",
      "album": "Ori and the Blind Forest (Original Soundtrack)",
-     "rank": 354,
-     "previous_rank": 361,
-     "gained": 7,
-     "plays_week": 2,
-     "total": 148
+     "rank": 311,
+     "previous_rank": 355,
+     "gained": 44,
+     "plays_week": 13,
+     "total": 161
+    },
+    {
+     "artist": "Kate Nash",
+     "album": "Made of Bricks",
+     "rank": 345,
+     "previous_rank": 389,
+     "gained": 44,
+     "plays_week": 12,
+     "total": 151
     }
    ]
   }
  },
  "month": {
-  "from": "2026-10-31",
-  "to": "2026-11-29",
+  "from": "2026-11-07",
+  "to": "2026-12-06",
   "artists": [
    {
+    "name": "Daft Punk",
+    "plays": 71,
+    "total": 2436,
+    "rank": 3,
+    "previous_rank": 3,
+    "gained": 0
+   },
+   {
+    "name": "Koji Kondo",
+    "plays": 71,
+    "total": 149,
+    "rank": 475,
+    "previous_rank": 527,
+    "gained": 52
+   },
+   {
+    "name": "Justin Hurwitz",
+    "plays": 59,
+    "total": 508,
+    "rank": 118,
+    "previous_rank": 117,
+    "gained": -1
+   },
+   {
     "name": "Air",
-    "plays": 80,
+    "plays": 55,
     "total": 1353,
     "rank": 16,
     "previous_rank": 16,
     "gained": 0
    },
    {
-    "name": "Röyksopp",
-    "plays": 62,
-    "total": 3113,
-    "rank": 2,
-    "previous_rank": 2,
-    "gained": 0
-   },
-   {
-    "name": "Justin Hurwitz",
-    "plays": 59,
-    "total": 508,
-    "rank": 117,
-    "previous_rank": 116,
-    "gained": -1
-   },
-   {
-    "name": "Daft Punk",
-    "plays": 55,
-    "total": 2420,
-    "rank": 3,
-    "previous_rank": 4,
-    "gained": 1
-   },
-   {
-    "name": "Koji Kondo",
-    "plays": 53,
-    "total": 131,
-    "rank": 527,
-    "previous_rank": 527,
-    "gained": 0
-   },
-   {
     "name": "Michiel Borstlap",
     "plays": 46,
     "total": 208,
-    "rank": 348,
+    "rank": 350,
     "previous_rank": 348,
-    "gained": 0
+    "gained": -2
    },
    {
-    "name": "Thievery Corporation",
-    "plays": 35,
-    "total": 1638,
-    "rank": 10,
-    "previous_rank": 10,
-    "gained": 0
+    "name": "Gareth Coker",
+    "plays": 39,
+    "total": 212,
+    "rank": 341,
+    "previous_rank": 367,
+    "gained": 26
    },
    {
     "name": "Max Richter",
@@ -1491,59 +1480,67 @@
     "gained": 0
    },
    {
-    "name": "Putumayo",
+    "name": "Gustavo Santaolalla",
     "plays": 33,
-    "total": 429,
-    "rank": 150,
-    "previous_rank": 150,
-    "gained": 0
+    "total": 655,
+    "rank": 84,
+    "previous_rank": 90,
+    "gained": 6
    },
    {
-    "name": "The Band",
-    "plays": 31,
-    "total": 74,
-    "rank": 810,
-    "previous_rank": 993,
-    "gained": 183
+    "name": "Thievery Corporation",
+    "plays": 32,
+    "total": 1638,
+    "rank": 10,
+    "previous_rank": 10,
+    "gained": 0
    },
    {
     "name": "Joris de Man",
     "plays": 31,
     "total": 189,
-    "rank": 386,
-    "previous_rank": 385,
+    "rank": 387,
+    "previous_rank": 386,
     "gained": -1
    },
    {
-    "name": "John Mayer",
+    "name": "Mick Gordon",
     "plays": 29,
+    "total": 376,
+    "rank": 175,
+    "previous_rank": 191,
+    "gained": 16
+   },
+   {
+    "name": "John Mayer",
+    "plays": 28,
     "total": 1426,
     "rank": 15,
     "previous_rank": 15,
     "gained": 0
    },
    {
-    "name": "Kylie Minogue",
-    "plays": 29,
-    "total": 250,
-    "rank": 289,
-    "previous_rank": 289,
+    "name": "Norah Jones",
+    "plays": 28,
+    "total": 851,
+    "rank": 49,
+    "previous_rank": 49,
     "gained": 0
    },
    {
-    "name": "MF DOOM",
-    "plays": 27,
-    "total": 228,
-    "rank": 315,
-    "previous_rank": 314,
-    "gained": -1
+    "name": "Putumayo",
+    "plays": 26,
+    "total": 429,
+    "rank": 150,
+    "previous_rank": 150,
+    "gained": 0
    },
    {
-    "name": "The Roots",
-    "plays": 26,
-    "total": 970,
-    "rank": 32,
-    "previous_rank": 32,
+    "name": "Goldmund",
+    "plays": 25,
+    "total": 423,
+    "rank": 153,
+    "previous_rank": 153,
     "gained": 0
    }
   ],
@@ -1552,25 +1549,33 @@
     "artist": "Justin Hurwitz",
     "album": "La La Land: Original Motion Picture Score",
     "plays": 40,
-    "rank": 322,
+    "rank": 325,
     "previous_rank": 322,
-    "gained": 0
+    "gained": -3
    },
    {
-    "artist": "The Band",
-    "album": "The Last Waltz",
-    "plays": 31,
-    "rank": 1799,
-    "previous_rank": 3527,
-    "gained": 1728
+    "artist": "Gareth Coker",
+    "album": "Ori and the Blind Forest (Original Soundtrack)",
+    "plays": 38,
+    "rank": 311,
+    "previous_rank": 355,
+    "gained": 44
+   },
+   {
+    "artist": "Gustavo Santaolalla",
+    "album": "The Last of Us",
+    "plays": 32,
+    "rank": 54,
+    "previous_rank": 68,
+    "gained": 14
    },
    {
     "artist": "Joris de Man",
     "album": "Horizon Zero Dawn (Original Soundtrack)",
     "plays": 31,
-    "rank": 281,
+    "rank": 282,
     "previous_rank": 281,
-    "gained": 0
+    "gained": -1
    },
    {
     "artist": "Thievery Corporation",
@@ -1581,20 +1586,12 @@
     "gained": 0
    },
    {
-    "artist": "Röyksopp",
-    "album": "Nebulous Nights (An Ambient Excursion into Profound Mysteries)",
-    "plays": 27,
-    "rank": 23,
-    "previous_rank": 23,
-    "gained": 0
-   },
-   {
-    "artist": "Gareth Coker",
-    "album": "Ori and the Blind Forest (Original Soundtrack)",
-    "plays": 25,
-    "rank": 354,
-    "previous_rank": 361,
-    "gained": 7
+    "artist": "Mick Gordon",
+    "album": "Doom: Original Game Soundtrack",
+    "plays": 29,
+    "rank": 52,
+    "previous_rank": 66,
+    "gained": 14
    },
    {
     "artist": "Kettel",
@@ -1608,17 +1605,25 @@
     "artist": "Koji Kondo",
     "album": "A Link to the Past",
     "plays": 25,
-    "rank": 2265,
-    "previous_rank": 2261,
-    "gained": -4
+    "rank": 2267,
+    "previous_rank": 2264,
+    "gained": -3
    },
    {
     "artist": "De Leeuwerikjes",
     "album": "Sinterklaas Is Jarig",
     "plays": 24,
-    "rank": 1216,
-    "previous_rank": 2331,
-    "gained": 1115
+    "rank": 1219,
+    "previous_rank": 1217,
+    "gained": -2
+   },
+   {
+    "artist": "Hans Zimmer",
+    "album": "Interstellar (Original Motion Picture Soundtrack)",
+    "plays": 24,
+    "rank": 87,
+    "previous_rank": 104,
+    "gained": 17
    },
    {
     "artist": "Max Richter",
@@ -1632,25 +1637,17 @@
     "artist": "Koji Kondo",
     "album": "Ocarina of Time",
     "plays": 23,
-    "rank": 2458,
-    "previous_rank": 2453,
-    "gained": -5
-   },
-   {
-    "artist": "MF DOOM",
-    "album": "Operation: Doomsday",
-    "plays": 23,
-    "rank": 709,
-    "previous_rank": 706,
+    "rank": 2460,
+    "previous_rank": 2457,
     "gained": -3
    },
    {
     "artist": "Yann Tiersen",
     "album": "Good Bye Lenin!",
     "plays": 23,
-    "rank": 627,
+    "rank": 628,
     "previous_rank": 627,
-    "gained": 0
+    "gained": -1
    },
    {
     "artist": "Ennio Morricone",
@@ -1662,207 +1659,200 @@
    },
    {
     "artist": "Daft Punk",
-    "album": "Tron: Legacy: Original Motion Picture Soundtrack",
+    "album": "Discovery",
     "plays": 19,
-    "rank": 2,
-    "previous_rank": 2,
-    "gained": 0
+    "rolling_stone_rank": 236,
+    "rank": 124,
+    "previous_rank": 134,
+    "gained": 10
    }
   ]
  },
  "recent": [
   {
-   "ts": "2026-11-30T14:55:38+01:00",
-   "artist": "Gareth Coker",
-   "track": "The Ancestral Trees",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:55:18+01:00",
+   "artist": "Phoebe Killdeer",
+   "track": "The Fade Out Line",
+   "album": "innerquake"
   },
   {
-   "ts": "2026-11-30T14:53:49+01:00",
-   "artist": "Gareth Coker",
-   "track": "Down the Moon Grotto",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:51:28+01:00",
+   "artist": "The Meltdown",
+   "track": "Side By Side",
+   "album": "It's A Long Road"
   },
   {
-   "ts": "2026-11-30T14:49:54+01:00",
-   "artist": "Gareth Coker",
-   "track": "Thornfelt Swamp (feat. Tom Boyd)",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:46:58+01:00",
+   "artist": "The Roots",
+   "track": "The Seed (2.0)",
+   "album": "Phrenology"
   },
   {
-   "ts": "2026-11-30T14:45:47+01:00",
-   "artist": "Gareth Coker",
-   "track": "Kuro's Tale I - Her Rage",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:42:38+01:00",
+   "artist": "Fleetwood Mac",
+   "track": "Dreams",
+   "album": "Rumours"
   },
   {
-   "ts": "2026-11-30T14:44:31+01:00",
-   "artist": "Gareth Coker",
-   "track": "The Spirit Tree (feat. Aeralie Brighton)",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:38:28+01:00",
+   "artist": "Two Another",
+   "track": "Another Night",
+   "album": "Two Sides"
   },
   {
-   "ts": "2026-11-30T14:42:42+01:00",
-   "artist": "Gareth Coker",
-   "track": "Up the Spirit Caverns Walls (feat. Tom Boyd)",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:34:38+01:00",
+   "artist": "Frazey Ford",
+   "track": "September Fields",
+   "album": "Indian Ocean"
   },
   {
-   "ts": "2026-11-30T13:59:45+01:00",
-   "artist": "Gareth Coker",
-   "track": "Finding Sein",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:30:48+01:00",
+   "artist": "Black Pumas",
+   "track": "Know You Better",
+   "album": "Black Pumas"
   },
   {
-   "ts": "2026-11-30T13:57:59+01:00",
-   "artist": "Gareth Coker",
-   "track": "First Steps Into Sunken Glades",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:27:08+01:00",
+   "artist": "Terin Ector",
+   "track": "All the Freedom You Need",
+   "album": "All the Freedom You Need"
   },
   {
-   "ts": "2026-11-30T13:53:25+01:00",
-   "artist": "Gareth Coker",
-   "track": "Inspiriting",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:24:08+01:00",
+   "artist": "Tracy Chapman",
+   "track": "You're the One",
+   "album": "Let It Rain"
   },
   {
-   "ts": "2026-11-30T13:52:02+01:00",
-   "artist": "Gareth Coker",
-   "track": "The Blinded Forest",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:20:37+01:00",
+   "artist": "Maribou State",
+   "track": "Steal",
+   "album": "Portraits"
   },
   {
-   "ts": "2026-11-30T13:48:34+01:00",
-   "artist": "Gareth Coker",
-   "track": "Calling Out",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:17:07+01:00",
+   "artist": "Leisure",
+   "track": "Got It Bad",
+   "album": "Leisure"
   },
   {
-   "ts": "2026-11-30T13:47:06+01:00",
-   "artist": "Gareth Coker",
-   "track": "Naru, Embracing the Light (feat. Rachel Mellis)",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:13:17+01:00",
+   "artist": "Black Pumas",
+   "track": "Ain't No Love in the Heart of the City",
+   "album": "Black Pumas (Deluxe Edition)"
   },
   {
-   "ts": "2026-11-30T13:45:42+01:00",
-   "artist": "Gareth Coker",
-   "track": "Ori, Lost In the Storm (feat. Aeralie Brighton)",
-   "album": "Ori and the Blind Forest (Original Soundtrack)"
+   "ts": "2026-12-06T19:09:27+01:00",
+   "artist": "Michael Kiwanuka",
+   "track": "Cold Little Heart - Radio Edit",
+   "album": "Cold Little Heart (Radio Edit)"
   },
   {
-   "ts": "2026-11-30T13:44:17+01:00",
-   "artist": "Gareth Coker",
-   "track": "Main Theme",
-   "album": "Ori and the Will of the Wisps (Original Soundtrack)"
+   "ts": "2026-12-06T19:05:57+01:00",
+   "artist": "Ivan Hartle",
+   "track": "Feelin' Like",
+   "album": "A Place to Stay"
   },
   {
-   "ts": "2026-11-30T13:42:29+01:00",
-   "artist": "Extrawelt",
-   "track": "Error Medley",
-   "album": "Error Medley EP"
+   "ts": "2026-12-06T19:02:37+01:00",
+   "artist": "GoldFord",
+   "track": "Orange Blossoms",
+   "album": "Orange Blossoms"
   },
   {
-   "ts": "2026-11-30T13:39:20+01:00",
-   "artist": "Extrawelt",
-   "track": "Der Dicke Mann Von Nebenan",
-   "album": "Error Medley EP"
+   "ts": "2026-12-06T18:59:27+01:00",
+   "artist": "Arc De Soleil",
+   "track": "Mumbo Sugar",
+   "album": "Libertalia"
   },
   {
-   "ts": "2026-11-30T13:31:43+01:00",
-   "artist": "Extrawelt",
-   "track": "Unter Tage",
-   "album": "Error Medley EP"
+   "ts": "2026-12-06T18:55:47+01:00",
+   "artist": "Black Pumas",
+   "track": "Fire",
+   "album": "Black Pumas"
   },
   {
-   "ts": "2026-11-30T12:24:00+01:00",
-   "artist": "Cris Velasco & Sascha Dikiciyan",
-   "track": "Creation",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:51:37+01:00",
+   "artist": "Guts",
+   "track": "Peaceful Life",
+   "album": "Eternal"
   },
   {
-   "ts": "2026-11-30T12:21:40+01:00",
-   "artist": "Christopher Lennertz",
-   "track": "Betrayal",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:48:16+01:00",
+   "artist": "Citizen Cope",
+   "track": "DFW",
+   "album": "One Lovely Day"
   },
   {
-   "ts": "2026-11-30T12:18:48+01:00",
-   "artist": "Faunts",
-   "track": "Das Malefitz",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:45:16+01:00",
+   "artist": "The Teskey Brothers",
+   "track": "Hold Me",
+   "album": "Run Home Slow"
   },
   {
-   "ts": "2026-11-30T12:14:42+01:00",
-   "artist": "Clint Mansell & Sam Hulick",
-   "track": "An End, Once and for All",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:41:56+01:00",
+   "artist": "Jungle",
+   "track": "Back on 74",
+   "album": "Volcano"
   },
   {
-   "ts": "2026-11-30T12:11:50+01:00",
-   "artist": "Sam Hulick",
-   "track": "I'm Proud Of You",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:37:46+01:00",
+   "artist": "Black Pumas",
+   "track": "More Than A Love Song",
+   "album": "Chronicles of a Diamond"
   },
   {
-   "ts": "2026-11-30T12:10:34+01:00",
-   "artist": "Sam Hulick",
-   "track": "We Face Our Enemy Together",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:33:56+01:00",
+   "artist": "Pale Jay",
+   "track": "Under The Magnolia Tree",
+   "album": "The Celestial Suite"
   },
   {
-   "ts": "2026-11-30T12:08:55+01:00",
-   "artist": "Sam Hulick",
-   "track": "The Fleets Arrive",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:30:56+01:00",
+   "artist": "Khruangbin",
+   "track": "People Everywhere (Still Alive)",
+   "album": "The Universe Smiles Upon You"
   },
   {
-   "ts": "2026-11-30T12:07:14+01:00",
-   "artist": "Sam Hulick",
-   "track": "I Was Lost Without You",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:27:36+01:00",
+   "artist": "Poldoore",
+   "track": "But I Do",
+   "album": "Street Bangerz Volume 6: Playhouse"
   },
   {
-   "ts": "2026-11-30T11:59:24+01:00",
-   "artist": "Christopher Lennertz",
-   "track": "Stand Strong, Stand Together",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:23:36+01:00",
+   "artist": "GoldFord",
+   "track": "Ride the Storm",
+   "album": "Ride the Storm"
   },
   {
-   "ts": "2026-11-30T11:57:31+01:00",
-   "artist": "Cris Velasco & Sascha Dikiciyan",
-   "track": "Reaper Chase",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:19:36+01:00",
+   "artist": "Black Pumas",
+   "track": "Black Moon Rising",
+   "album": "Black Pumas"
   },
   {
-   "ts": "2026-11-30T11:55:29+01:00",
-   "artist": "Cris Velasco & Sascha Dikiciyan",
-   "track": "Defeat",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:15:36+01:00",
+   "artist": "Angus & Julia Stone",
+   "track": "Grizzly Bear",
+   "album": "Angus & Julia Stone"
   },
   {
-   "ts": "2026-11-30T11:52:11+01:00",
-   "artist": "Cris Velasco & Sascha Dikiciyan",
-   "track": "Prothean Beacon",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:11:16+01:00",
+   "artist": "Tracy Chapman",
+   "track": "Give Me One Reason",
+   "album": "New Beginning"
   },
   {
-   "ts": "2026-11-30T11:48:52+01:00",
-   "artist": "Cris Velasco & Sascha Dikiciyan",
-   "track": "Aralakh Company",
-   "album": "Mass Effect 3: N7 Collector's Edition Soundtrack"
+   "ts": "2026-12-06T18:07:46+01:00",
+   "artist": "Michael Nau",
+   "track": "Love Survive",
+   "album": "Mowing"
   }
  ],
  "kast": {
   "new_this_week": [],
-  "first_played_this_week": [
-   {
-    "release_id": 403822,
-    "artist": "Live",
-    "title": "V",
-    "date_added": "2026-02-26",
-    "first_played": "2026-11-28"
-   }
-  ],
+  "first_played_this_week": [],
   "recent_additions": [
    {
     "release_id": 27914796,
@@ -1871,7 +1861,7 @@
     "year": 1999,
     "format": "CD",
     "date_added": "2026-11-05",
-    "plays_total": 85
+    "plays_total": 86
    },
    {
     "release_id": 1608112,
@@ -1961,7 +1951,7 @@
     "year": 2004,
     "format": "CD",
     "date_added": "2026-10-28",
-    "plays_total": 81
+    "plays_total": 88
    },
    {
     "release_id": 223628,
@@ -2043,96 +2033,18 @@
     "format": "CD",
     "date_added": "2026-10-21",
     "plays_total": 62
-   },
-   {
-    "release_id": 35096396,
-    "artist": "AIR",
-    "title": "The Virgin Suicides Redux",
-    "year": 2000,
-    "format": "CD",
-    "date_added": "2026-10-07",
-    "plays_total": 78
-   },
-   {
-    "release_id": 3004639,
-    "artist": "Pearl Jam",
-    "title": "Binaural",
-    "year": 2000,
-    "format": "CD",
-    "date_added": "2026-10-07",
-    "plays_total": 0
-   },
-   {
-    "release_id": 1417782,
-    "artist": "Rage Against The Machine",
-    "title": "Live & Alive",
-    "year": 1994,
-    "format": "CD",
-    "date_added": "2026-10-07",
-    "plays_total": 0
-   },
-   {
-    "release_id": 1310539,
-    "artist": "Rage Against The Machine",
-    "title": "Justify Those That Die",
-    "year": 1993,
-    "format": "CD",
-    "date_added": "2026-10-07",
-    "plays_total": 6
-   },
-   {
-    "release_id": 469724,
-    "artist": "Audioslave",
-    "title": "Out Of Exile",
-    "year": 2005,
-    "format": "CD",
-    "date_added": "2026-10-07",
-    "plays_total": 0
-   },
-   {
-    "release_id": 403095,
-    "artist": "Audioslave",
-    "title": "Audioslave",
-    "year": 2002,
-    "format": "CD",
-    "date_added": "2026-10-07",
-    "plays_total": 54
-   },
-   {
-    "release_id": 320098,
-    "artist": "Postmen",
-    "title": "Revival",
-    "year": 2001,
-    "format": "CD",
-    "date_added": "2026-10-07",
-    "plays_total": 17
-   },
-   {
-    "release_id": 33942180,
-    "artist": "Eric Clapton",
-    "title": "Unplugged - Enhanced Edition",
-    "year": 1992,
-    "format": "CD",
-    "date_added": "2026-10-01",
-    "plays_total": 60
    }
   ]
  },
  "faded": {
   "rule": "minstens 100 plays, al ongeveer 18 maanden niet gedraaid",
-  "total": 40,
+  "total": 39,
   "artists": [
    {
     "name": "Kyteman",
     "plays": 376,
     "peakYear": "2009",
     "lastPlayed": "2025-05-24"
-   },
-   {
-    "name": "Mick Gordon",
-    "plays": 347,
-    "peakYear": "2016",
-    "lastPlayed": "2023-10-06"
    },
    {
     "name": "Henry Jackman",
@@ -2368,6 +2280,7 @@
   "artists_file": "stats/artists.json",
   "albums_file": "stats/albums.json",
   "overview_file": "stats/overview.json",
+  "album_lists": "Bij albums: rolling_stone_rank = plek in Rolling Stone’s 500 Greatest Albums of All Time (editie 2023); in_1001 = staat in 1001 Albums You Must Hear Before You Die (edities t/m 2026). Ontbreekt het veld, dan staat het album er niet in of werd het niet herkend.",
   "key_rules": "Sleutels: Unicode NFKD, accenten weg, kleine letters, & wordt and, alle leestekens worden spatie, spaties samengevoegd, \"the \" vooraan weg. Albums: artiestsleutel|albumsleutel; bij de albumsleutel vallen haakjes met alleen editie-info of een jaartal weg (deluxe, remaster(ed), expanded, anniversary, edition, bonus, reissue) en ook \"35th Anniversary\" en \"20 Year\". Een soundtrack-toevoeging achteraan valt weg (\"(Original Motion Picture Soundtrack)\", \": Original Soundtrack\", \"OST\"); een score-toevoeging wordt het vaste woord \"score\" (\"La La Land (Original Motion Picture Score)\" wordt \"la la land score\"), zodat score en soundtrack van dezelfde film aparte albums blijven. Staan soundtrack én score in de titel (\"Original Soundtrack and Score\"), dan blijft die zoals hij is. Andere schrijfwijzen van een artiest staan in stats/artists.json onder \"aliases\"."
  }
 }

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T15:02:30+00:00",
- "data_until": "2026-11-30T13:55:38+00:00",
- "asof": "2026-11-30",
+ "generated_at": "2026-12-07T00:37:00+00:00",
+ "data_until": "2026-12-06T18:55:18+00:00",
+ "asof": "2026-12-07",
  "months": [
   {
    "m": "2005-02",
@@ -1046,12 +1046,16 @@
   {
    "m": "2026-10",
    "n": 2386
+  },
+  {
+   "m": "2026-11",
+   "n": 2881
   }
  ],
  "top20": [
   {
    "name": "The Beatles",
-   "n": 3230
+   "n": 3232
   },
   {
    "name": "Röyksopp",
@@ -1059,11 +1063,11 @@
   },
   {
    "name": "Daft Punk",
-   "n": 2420
+   "n": 2436
   },
   {
    "name": "Beastie Boys",
-   "n": 2415
+   "n": 2417
   },
   {
    "name": "Jason Mraz",
@@ -1075,7 +1079,7 @@
   },
   {
    "name": "Placebo",
-   "n": 1776
+   "n": 1786
   },
   {
    "name": "Bonobo",
@@ -1119,7 +1123,7 @@
   },
   {
    "name": "Acda en de Munnik",
-   "n": 1334
+   "n": 1335
   },
   {
    "name": "DJ Shadow",
@@ -1132,48 +1136,48 @@
  ],
  "top30d": [
   {
-   "name": "Air",
-   "n": 80
+   "name": "Daft Punk",
+   "n": 71
   },
   {
-   "name": "Röyksopp",
-   "n": 62
+   "name": "Koji Kondo",
+   "n": 71
   },
   {
    "name": "Justin Hurwitz",
    "n": 59
   },
   {
-   "name": "Daft Punk",
+   "name": "Air",
    "n": 55
-  },
-  {
-   "name": "Koji Kondo",
-   "n": 53
   },
   {
    "name": "Michiel Borstlap",
    "n": 46
   },
   {
-   "name": "Thievery Corporation",
-   "n": 35
+   "name": "Gareth Coker",
+   "n": 39
   },
   {
    "name": "Max Richter",
    "n": 34
   },
   {
-   "name": "Putumayo",
+   "name": "Gustavo Santaolalla",
    "n": 33
   },
   {
-   "name": "The Band",
+   "name": "Thievery Corporation",
+   "n": 32
+  },
+  {
+   "name": "Joris de Man",
    "n": 31
   }
  ],
  "top30d_period": {
-  "from": "2026-10-31",
-  "to": "2026-11-29"
+  "from": "2026-11-07",
+  "to": "2026-12-06"
  }
 }
