@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T08:50:15+00:00",
+  "generated_at": "2026-12-07T08:54:20+00:00",
   "date": "2026-12-06",
   "date_nl": "zondag 6 december 2026",
   "mail_date": "2026-12-07",
-  "data_until": "2026-12-06T18:55:18+00:00",
+  "data_until": "2026-12-07T08:26:28+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
