@@ -1,55 +1,55 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T18:12:32+00:00",
-  "date": "2026-12-05",
-  "date_nl": "zaterdag 5 december 2026",
-  "mail_date": "2026-12-06",
-  "data_until": "2026-12-06T18:09:27+00:00",
+  "generated_at": "2026-12-07T00:36:53+00:00",
+  "date": "2026-12-06",
+  "date_nl": "zondag 6 december 2026",
+  "mail_date": "2026-12-07",
+  "data_until": "2026-12-06T18:55:18+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 107,
+    "plays": 127,
     "avg_year": 77,
     "year": 2026,
     "verdict": "boven",
-    "line": "Gisteren: 107 nummers — boven je daggemiddelde van 2026 (77)."
+    "line": "Gisteren: 127 nummers — ruim boven je daggemiddelde van 2026 (77; +65%)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds november 2014 weer Karl Denson (1× gisteren)."
+      "text": "Voor het eerst sinds december 2014 weer BZN (1× gisteren)."
+    },
+    {
+      "type": "discoveries",
+      "label": "Ontdekkingen",
+      "text": "10 artiesten hoorde je gisteren voor het eerst, o.a. New London Choir, Ivan Hartle, Margaret Whiting."
     },
     {
       "type": "shelf",
       "label": "Kast × luisteren",
-      "text": "India.Arie – Acoustic Soul (CD Album) staat al sinds februari 2025 in je kast; gisteren 16 nummers van gedraaid."
-    },
-    {
-      "type": "waiting",
-      "label": "Nog op de stapel",
-      "text": "Audioslave – Audioslave (CD Album, binnen sinds 7 oktober) wacht nog op zijn eerste draaibeurt."
+      "text": "Norah Jones – Feels Like Home (CD Album Copy Protected) staat al sinds minstens 2024 in je kast; gisteren 11 nummers van gedraaid."
     }
   ],
   "tip": {
-    "date": "2026-12-06",
-    "faded_line": "Paco de Lucía – La Búsqueda — 207× gedraaid, piek in 2015, laatst op 3 december 2025.",
+    "date": "2026-12-07",
+    "faded_line": "Baby Mammoth – Best Foot Forward — 205× gedraaid, piek in 2013, laatst op 4 februari 2025.",
     "faded": {
       "type": "album",
-      "artist": "Paco de Lucía",
-      "album": "La Búsqueda",
-      "plays": 207,
-      "peak_year": 2015,
-      "last_played": "2025-12-03",
-      "rank": 252,
+      "artist": "Baby Mammoth",
+      "album": "Best Foot Forward",
+      "plays": 205,
+      "peak_year": 2013,
+      "last_played": "2025-02-04",
+      "rank": 255,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "DJ Muggs – Soul Assassins II (2000, cd), pas 1× gedraaid.",
+    "kast_line": "Jimi Hendrix – Purple Haze (1987, cassette), nog nooit gedraaid.",
     "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
     "stats": {
-      "given": 43,
+      "given": 44,
       "followed": 16
     }
   },
@@ -58,78 +58,81 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Nederlandse Cast Petticoat",
-          "total": 60,
+          "name": "Bon Iver",
+          "total": 305,
+          "year": "2008"
+        },
+        {
+          "type": "m-track",
+          "artist": "Röyksopp",
+          "title": "Happy Up Here",
+          "n": 25,
           "year": "2010"
         },
         {
-          "type": "m-album",
-          "artist": "$Olal",
-          "title": "The Moonshine Sessions",
-          "n": 250,
-          "year": "2014"
-        },
-        {
-          "type": "repeat",
-          "artist": "Red&White Crowd",
-          "title": "Overal Waar Jij Gaat (Feyenoord 1 Olé Olé)",
-          "n": 3,
-          "year": "2023"
-        },
-        {
           "type": "first-track",
-          "artist": "Hans Zimmer",
-          "title": "Cornfield Chase",
-          "total": 37,
-          "year": "2016"
+          "artist": "Bicep",
+          "title": "Glue",
+          "total": 73,
+          "year": "2017"
+        },
+        {
+          "type": "kast",
+          "year": "2024",
+          "artist": "Tom Waits",
+          "title": "Used Songs (1973-1980)",
+          "release_id": 854683,
+          "medium": "CD",
+          "plays": 19,
+          "sameDay": 1
         },
         {
           "type": "busiest",
           "year": "2024",
-          "plays": 145,
+          "plays": 91,
           "top": {
-            "name": "Johann Sebastian Bach",
-            "plays": 49
+            "name": "Tom Waits",
+            "plays": 16
           }
         },
         {
           "type": "quietest",
-          "year": "2011",
-          "plays": 21,
+          "year": "2015",
+          "plays": 7,
           "top": {
-            "name": "The Cure",
-            "plays": 11
+            "name": "Music For Programming",
+            "plays": 5
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 26,
+          "plays": 70,
           "top": {
-            "name": "Paul Simon",
-            "plays": 1
+            "name": "Simon & Garfunkel",
+            "plays": 12
           }
         },
         {
           "year": "2024",
-          "plays": 145,
+          "plays": 91,
           "top": {
-            "name": "Johann Sebastian Bach",
-            "plays": 49
+            "name": "Tom Waits",
+            "plays": 16
           }
         },
         {
           "year": "2023",
-          "plays": 67,
+          "plays": 27,
           "top": {
-            "name": "Red&White Crowd",
-            "plays": 3
+            "name": "J.J. Cale",
+            "plays": 1
           }
         },
         {
           "year": "2022",
-          "plays": 59,
+          "plays": 42,
           "top": {
             "name": "Red Hot Chili Peppers",
             "plays": 7
@@ -137,127 +140,130 @@
         },
         {
           "year": "2021",
-          "plays": 43,
+          "plays": 13,
           "top": {
-            "name": "Metrik",
-            "plays": 4
+            "name": "Måneskin",
+            "plays": 1
           }
         },
         {
           "year": "2020",
-          "plays": 24,
+          "plays": 59,
           "top": {
-            "name": "SEREBRO",
-            "plays": 2
+            "name": "Dario Marianelli",
+            "plays": 15
           }
         },
         {
           "year": "2019",
-          "plays": 62,
+          "plays": 37,
           "top": {
-            "name": "Christian Löffler",
-            "plays": 10
-          }
-        },
-        {
-          "year": "2018",
-          "plays": 44,
-          "top": {
-            "name": "Mick Gordon",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2017",
-          "plays": 55,
-          "top": {
-            "name": "Brian Eno",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2016",
-          "plays": 38,
-          "top": {
-            "name": "London Metropolitan Orchestra",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2015",
-          "plays": 26,
-          "top": {
-            "name": "Noisia",
+            "name": "Procol Harum",
             "plays": 2
           }
         },
         {
-          "year": "2014",
-          "plays": 101,
+          "year": "2018",
+          "plays": 21,
           "top": {
-            "name": "Adele",
-            "plays": 12
+            "name": "Underworld",
+            "plays": 9
+          }
+        },
+        {
+          "year": "2017",
+          "plays": 35,
+          "top": {
+            "name": "Yori Swart",
+            "plays": 16
+          }
+        },
+        {
+          "year": "2016",
+          "plays": 10,
+          "top": {
+            "name": "Steven Price",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2015",
+          "plays": 7,
+          "top": {
+            "name": "Music For Programming",
+            "plays": 5
+          }
+        },
+        {
+          "year": "2014",
+          "plays": 55,
+          "top": {
+            "name": "Elvis Presley",
+            "plays": 3
           }
         },
         {
           "year": "2013",
-          "plays": 24,
+          "plays": 86,
           "top": {
-            "name": "Stone Temple Pilots",
-            "plays": 12
+            "name": "Disclosure",
+            "plays": 14
           }
         },
         {
           "year": "2012",
-          "plays": 0,
-          "top": null
+          "plays": 34,
+          "top": {
+            "name": "Eric Clapton",
+            "plays": 10
+          }
         },
         {
           "year": "2011",
-          "plays": 21,
+          "plays": 59,
           "top": {
             "name": "The Cure",
-            "plays": 11
+            "plays": 21
           }
         },
         {
           "year": "2010",
-          "plays": 39,
+          "plays": 67,
           "top": {
-            "name": "deadmau5",
-            "plays": 11
+            "name": "De Jeugd van Tegenwoordig",
+            "plays": 18
           }
         },
         {
           "year": "2009",
-          "plays": 44,
+          "plays": 30,
           "top": {
-            "name": "Buena Vista Social Club",
-            "plays": 12
+            "name": "DANGERDOOM",
+            "plays": 13
           }
         },
         {
           "year": "2008",
-          "plays": 55,
+          "plays": 77,
           "top": {
-            "name": "Santigold",
+            "name": "The Last Shadow Puppets",
             "plays": 12
           }
         },
         {
           "year": "2007",
-          "plays": 34,
+          "plays": 21,
           "top": {
-            "name": "Maria Mena",
-            "plays": 15
+            "name": "Typhoon",
+            "plays": 16
           }
         },
         {
           "year": "2006",
-          "plays": 61,
+          "plays": 50,
           "top": {
-            "name": "Kraak & Smaak",
-            "plays": 13
+            "name": "Beastie Boys",
+            "plays": 17
           }
         },
         {
@@ -268,16 +274,21 @@
       ]
     },
     "lastfm_artists_in_collection": [
-      "$olal",
-      "Adele",
-      "Buena Vista Social Club",
-      "Hans Zimmer",
-      "Kraak & Smaak",
-      "Maria Mena",
-      "Paul Simon",
+      "Beastie Boys",
+      "Elvis Presley",
+      "Eric Clapton",
       "Red Hot Chili Peppers",
-      "Stone Temple Pilots"
+      "Röyksopp",
+      "Simon & Garfunkel",
+      "Tom Waits",
+      "Underworld",
+      "Yori Swart"
     ],
-    "discogs": []
+    "discogs": [
+      {
+        "years_ago": 2,
+        "text": "Vandaag 2 jaar geleden kwam Tom Waits – Used Songs (1973-1980) (2001, CD Compilation Stereo) in je collectie."
+      }
+    ]
   }
 }
