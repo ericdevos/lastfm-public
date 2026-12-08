@@ -1,55 +1,55 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T11:15:22+00:00",
-  "date": "2026-12-07",
-  "date_nl": "maandag 7 december 2026",
-  "mail_date": "2026-12-08",
-  "data_until": "2026-12-08T09:13:18+00:00",
+  "generated_at": "2026-12-08T23:46:06+00:00",
+  "date": "2026-12-08",
+  "date_nl": "dinsdag 8 december 2026",
+  "mail_date": "2026-12-09",
+  "data_until": "2026-12-08T22:01:16+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 90,
+    "plays": 84,
     "avg_year": 77,
     "year": 2026,
-    "verdict": "boven",
-    "line": "Gisteren: 90 nummers — boven je daggemiddelde van 2026 (77)."
+    "verdict": "gelijk",
+    "line": "Gisteren: 84 nummers — ongeveer gelijk aan je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds september 2025 weer Bobby Caldwell (1× gisteren)."
+      "text": "Voor het eerst sinds februari 2009 weer PF Project (1× gisteren)."
     },
     {
       "type": "new",
       "label": "Nieuwe aanwinst",
-      "text": "Je haalde onlangs Air – Premiers Symptômes in huis (28 oktober); gisteren draaide je 1 nummers van Air."
+      "text": "Je nieuwe aanwinst Nirvana – In Utero (CD Album Reissue Stereo, binnen sinds 5 november) draaide je gisteren 1×."
     },
     {
-      "type": "top",
-      "label": "Topper",
-      "text": "Johann Sebastian Bach was je topper met 22 nummers (vooral Brandenburg Concertos Nos. 4, 5, 6; Organ Concerto BWV 1059); in totaal 843 plays sinds oktober 2007."
+      "type": "discoveries",
+      "label": "Ontdekkingen",
+      "text": "5 artiesten hoorde je gisteren voor het eerst, o.a. Stezo, Masters Of Ceremony, Divine Sounds."
     }
   ],
   "tip": {
-    "date": "2026-12-08",
-    "faded_line": "Pete Philly & Perquisite – Mindstate (2005) — 204× gedraaid, piek in 2007, laatst op 26 november 2025, staat in je kast.",
+    "date": "2026-12-09",
+    "faded_line": "The Cure – Greatest Hits (bonus disc: Acoustic Hits) — 201× gedraaid, piek in 2009, laatst op 18 december 2023.",
     "faded": {
       "type": "album",
-      "artist": "Pete Philly & Perquisite",
-      "album": "Mindstate",
-      "plays": 204,
-      "peak_year": 2007,
-      "last_played": "2025-11-26",
-      "rank": 256,
-      "in_collection": true,
+      "artist": "The Cure",
+      "album": "Greatest Hits (bonus disc: Acoustic Hits)",
+      "plays": 201,
+      "peak_year": 2009,
+      "last_played": "2023-12-18",
+      "rank": 258,
+      "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Klaus Schulze – Moondawn (1976, vinyl), pas 2× gedraaid.",
+    "kast_line": "Pearl Jam – Binaural (2000, cd), nog nooit gedraaid.",
     "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
     "stats": {
-      "given": 45,
+      "given": 46,
       "followed": 18
     }
   },
@@ -58,236 +58,269 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Hans Zimmer",
-          "total": 751,
-          "year": "2008"
+          "name": "Ben’s Brother",
+          "total": 301,
+          "year": "2007"
         },
         {
           "type": "comeback",
-          "name": "Wagon Christ",
-          "gapDays": 742,
-          "since": "2013-11-26",
-          "plays": 10,
-          "before": 237,
-          "year": "2015"
+          "name": "System of a Down",
+          "gapDays": 426,
+          "since": "2024-10-09",
+          "plays": 6,
+          "before": 1101,
+          "year": "2025"
         },
         {
-          "type": "m-artist",
-          "name": "Bonobo",
-          "n": 1500,
-          "year": "2024"
+          "type": "m-track",
+          "artist": "Austin Wintory",
+          "title": "Apotheosis",
+          "n": 50,
+          "year": "2021"
         },
         {
           "type": "repeat",
-          "artist": "Sebastian Mullaert",
-          "title": "Honestly, did you listen to the MP3 player?",
-          "n": 4,
-          "year": "2020"
+          "artist": "Charlie Dée",
+          "title": "I Need A Hand",
+          "n": 3,
+          "year": "2007"
         },
         {
-          "type": "first-track",
-          "artist": "Bloc Party",
-          "title": "Like Eating Glass",
-          "total": 50,
-          "year": "2005"
+          "type": "kast",
+          "year": "2024",
+          "artist": "Thievery Corporation",
+          "title": "The Cosmic Game",
+          "release_id": 406178,
+          "medium": "CD",
+          "plays": 634,
+          "sameDay": 8
         },
         {
           "type": "busiest",
           "year": "2023",
-          "plays": 142,
+          "plays": 150,
           "top": {
-            "name": "Guillaume Ferran",
-            "plays": 28
+            "name": "Thievery Corporation",
+            "plays": 49
           }
         },
         {
           "type": "quietest",
-          "year": "2006",
+          "year": "2018",
           "plays": 3,
           "top": {
-            "name": "OST",
-            "plays": 2
+            "name": "Soul To Speak",
+            "plays": 1
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 33,
+          "plays": 65,
           "top": {
-            "name": "Putumayo",
+            "name": "The Postal Service",
             "plays": 10
           }
         },
         {
           "year": "2024",
-          "plays": 81,
+          "plays": 49,
           "top": {
-            "name": "Thievery Corporation",
-            "plays": 5
+            "name": "Camel",
+            "plays": 21
           }
         },
         {
           "year": "2023",
-          "plays": 142,
+          "plays": 150,
           "top": {
-            "name": "Guillaume Ferran",
-            "plays": 28
+            "name": "Thievery Corporation",
+            "plays": 49
           }
         },
         {
           "year": "2022",
-          "plays": 55,
+          "plays": 53,
           "top": {
-            "name": "Stephan Bodzin",
-            "plays": 4
+            "name": "Modeselektor",
+            "plays": 19
           }
         },
         {
           "year": "2021",
-          "plays": 36,
+          "plays": 77,
           "top": {
-            "name": "Tony Anderson",
-            "plays": 5
+            "name": "Metrik",
+            "plays": 3
           }
         },
         {
           "year": "2020",
-          "plays": 77,
+          "plays": 31,
           "top": {
-            "name": "Yann Tiersen",
+            "name": "System of a Down",
             "plays": 11
           }
         },
         {
           "year": "2019",
-          "plays": 36,
+          "plays": 18,
           "top": {
-            "name": "Danny Vera",
-            "plays": 2
+            "name": "Mees Salomé",
+            "plays": 3
           }
         },
         {
           "year": "2018",
-          "plays": 47,
+          "plays": 3,
           "top": {
-            "name": "Sum Wave",
-            "plays": 2
+            "name": "Soul To Speak",
+            "plays": 1
           }
         },
         {
           "year": "2017",
-          "plays": 60,
+          "plays": 86,
           "top": {
-            "name": "Burial",
-            "plays": 5
+            "name": "Gwen Stefani",
+            "plays": 3
           }
         },
         {
           "year": "2016",
-          "plays": 18,
+          "plays": 49,
           "top": {
-            "name": "Africaine 808",
-            "plays": 5
+            "name": "Daft Punk",
+            "plays": 14
           }
         },
         {
           "year": "2015",
-          "plays": 27,
+          "plays": 21,
           "top": {
-            "name": "Wagon Christ",
-            "plays": 10
+            "name": "Audion",
+            "plays": 6
           }
         },
         {
           "year": "2014",
-          "plays": 71,
+          "plays": 28,
           "top": {
-            "name": "Ludovico Einaudi",
-            "plays": 15
+            "name": "Étienne de Crécy",
+            "plays": 6
           }
         },
         {
           "year": "2013",
-          "plays": 29,
+          "plays": 38,
           "top": {
-            "name": "Alicia Keys",
-            "plays": 15
+            "name": "Kettel",
+            "plays": 26
           }
         },
         {
           "year": "2012",
-          "plays": 28,
+          "plays": 89,
           "top": {
-            "name": "Miss Montreal",
-            "plays": 2
+            "name": "Sufjan Stevens",
+            "plays": 16
           }
         },
         {
           "year": "2011",
-          "plays": 42,
+          "plays": 48,
           "top": {
-            "name": "Tipper",
-            "plays": 11
+            "name": "Sabrepulse",
+            "plays": 16
           }
         },
         {
           "year": "2010",
-          "plays": 9,
+          "plays": 13,
           "top": {
-            "name": "The Jackson 5",
-            "plays": 9
+            "name": "Michael Jackson",
+            "plays": 5
           }
         },
         {
           "year": "2009",
-          "plays": 67,
+          "plays": 43,
           "top": {
-            "name": "Black Eyed Peas",
-            "plays": 15
+            "name": "Céline Dion",
+            "plays": 1
           }
         },
         {
           "year": "2008",
-          "plays": 64,
+          "plays": 75,
           "top": {
-            "name": "Krezip",
-            "plays": 38
+            "name": "Acda en de Munnik",
+            "plays": 13
           }
         },
         {
           "year": "2007",
+          "plays": 26,
+          "top": {
+            "name": "Charlie Dée",
+            "plays": 13
+          }
+        },
+        {
+          "year": "2006",
           "plays": 0,
           "top": null
         },
         {
-          "year": "2006",
-          "plays": 3,
-          "top": {
-            "name": "OST",
-            "plays": 2
-          }
-        },
-        {
           "year": "2005",
-          "plays": 67,
-          "top": {
-            "name": "Richard Cheese",
-            "plays": 21
-          }
+          "plays": 0,
+          "top": null
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Alicia Keys",
-      "Black Eyed Peas",
-      "Bloc Party",
-      "Bonobo",
-      "Hans Zimmer",
-      "Krezip",
-      "Thievery Corporation",
-      "Yann Tiersen"
+      "Acda en de Munnik",
+      "Austin Wintory",
+      "Camel",
+      "Daft Punk",
+      "Michael Jackson",
+      "System Of A Down",
+      "Thievery Corporation"
     ],
-    "discogs": []
+    "discogs": [
+      {
+        "years_ago": 2,
+        "text": "Vandaag 2 jaar geleden kwam Franz Ferdinand – Franz Ferdinand (2004, CD Album Stereo) in je collectie."
+      },
+      {
+        "years_ago": 2,
+        "text": "Vandaag 2 jaar geleden kwam The Offspring – Smash (1994, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 2,
+        "text": "Vandaag 2 jaar geleden kwam Thievery Corporation – The Cosmic Game (2005, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 2,
+        "text": "Vandaag 2 jaar geleden kwam The Wiseguys – The Antidote (1998, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 2,
+        "text": "Vandaag 2 jaar geleden kwam Bonobo – Black Sands (2010, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 2,
+        "text": "Vandaag 2 jaar geleden kwam Voodoo Child – Baby Monkey (2004, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 2,
+        "text": "Vandaag 2 jaar geleden kwam DJ Muggs – Soul Assassins II (2000, CD Album Limited Edition) in je collectie."
+      },
+      {
+        "years_ago": 2,
+        "text": "Vandaag 2 jaar geleden kwam Eric Vloeimans – Pinkie Binkie (2024, Vinyl LP Album Stereo) in je collectie."
+      }
+    ]
   }
 }
