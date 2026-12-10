@@ -1,55 +1,50 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T11:57:57+00:00",
-  "date": "2026-12-08",
-  "date_nl": "dinsdag 8 december 2026",
-  "mail_date": "2026-12-09",
-  "data_until": "2026-12-09T11:44:38+00:00",
+  "generated_at": "2026-12-10T03:35:21+00:00",
+  "date": "2026-12-09",
+  "date_nl": "woensdag 9 december 2026",
+  "mail_date": "2026-12-10",
+  "data_until": "2026-12-09T21:50:39+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 84,
+    "plays": 130,
     "avg_year": 77,
     "year": 2026,
-    "verdict": "gelijk",
-    "line": "Gisteren: 84 nummers — ongeveer gelijk aan je daggemiddelde van 2026 (77)."
+    "verdict": "boven",
+    "line": "Gisteren: 130 nummers — ruim boven je daggemiddelde van 2026 (77; +69%)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds februari 2009 weer PF Project (1× gisteren)."
+      "text": "Voor het eerst sinds februari 2009 weer Fun Boy Three (1× gisteren)."
     },
     {
-      "type": "new",
-      "label": "Nieuwe aanwinst",
-      "text": "Je nieuwe aanwinst Nirvana – In Utero (CD Album Reissue Stereo, binnen sinds 5 november) draaide je gisteren 1×."
-    },
-    {
-      "type": "discoveries",
-      "label": "Ontdekkingen",
-      "text": "5 artiesten hoorde je gisteren voor het eerst, o.a. Stezo, Masters Of Ceremony, Divine Sounds."
+      "type": "top",
+      "label": "Topper",
+      "text": "Underworld was je topper met 14 nummers (vooral Dubnobasswithmyheadman); in totaal 718 plays sinds maart 2005. Van Underworld staan 6 platen in je kast, maar Dubnobasswithmyheadman niet."
     }
   ],
   "tip": {
-    "date": "2026-12-09",
-    "faded_line": "The Cure – Greatest Hits (bonus disc: Acoustic Hits) — 201× gedraaid, piek in 2009, laatst op 18 december 2023.",
+    "date": "2026-12-10",
+    "faded_line": "Ludwig Göransson – TENET (Original Motion Picture Soundtrack) — 196× gedraaid, piek in 2021, laatst op 7 november 2025.",
     "faded": {
       "type": "album",
-      "artist": "The Cure",
-      "album": "Greatest Hits (bonus disc: Acoustic Hits)",
-      "plays": 201,
-      "peak_year": 2009,
-      "last_played": "2023-12-18",
-      "rank": 258,
+      "artist": "Ludwig Göransson",
+      "album": "TENET (Original Motion Picture Soundtrack)",
+      "plays": 196,
+      "peak_year": 2021,
+      "last_played": "2025-11-07",
+      "rank": 266,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Pearl Jam – Binaural (2000, cd), nog nooit gedraaid.",
+    "kast_line": "Carlos Santana – Love Devotion Surrender (1973, vinyl), nog nooit gedraaid.",
     "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
     "stats": {
-      "given": 46,
+      "given": 47,
       "followed": 18
     }
   },
@@ -58,213 +53,201 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Ben’s Brother",
-          "total": 301,
-          "year": "2007"
+          "name": "John Lennon",
+          "total": 71,
+          "year": "2005"
         },
         {
-          "type": "comeback",
-          "name": "System of a Down",
-          "gapDays": 426,
-          "since": "2024-10-09",
-          "plays": 6,
-          "before": 1101,
+          "type": "m-album",
+          "artist": "Fleet Foxes",
+          "title": "Fleet Foxes",
+          "n": 250,
           "year": "2025"
         },
         {
-          "type": "m-track",
-          "artist": "Austin Wintory",
-          "title": "Apotheosis",
-          "n": 50,
-          "year": "2021"
-        },
-        {
-          "type": "repeat",
-          "artist": "Charlie Dée",
-          "title": "I Need A Hand",
-          "n": 3,
-          "year": "2007"
+          "type": "first-track",
+          "artist": "Metallica",
+          "title": "Master of Puppets",
+          "total": 85,
+          "year": "2008"
         },
         {
           "type": "kast",
           "year": "2024",
-          "artist": "Thievery Corporation",
-          "title": "The Cosmic Game",
-          "release_id": 406178,
+          "artist": "Jay-Z",
+          "title": "The Blueprint",
+          "release_id": 4604184,
           "medium": "CD",
-          "plays": 634,
-          "sameDay": 8
+          "plays": 36,
+          "sameDay": 1
         },
         {
           "type": "busiest",
-          "year": "2023",
-          "plays": 150,
+          "year": "2024",
+          "plays": 111,
           "top": {
-            "name": "Thievery Corporation",
-            "plays": 49
+            "name": "Bonobo",
+            "plays": 12
           }
         },
         {
           "type": "quietest",
-          "year": "2018",
-          "plays": 3,
+          "year": "2005",
+          "plays": 4,
           "top": {
-            "name": "Soul To Speak",
-            "plays": 1
+            "name": "John Lennon",
+            "plays": 2
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 65,
+          "plays": 80,
           "top": {
-            "name": "The Postal Service",
-            "plays": 10
+            "name": "Fleet Foxes",
+            "plays": 12
           }
         },
         {
           "year": "2024",
-          "plays": 49,
+          "plays": 111,
           "top": {
-            "name": "Camel",
-            "plays": 21
+            "name": "Bonobo",
+            "plays": 12
           }
         },
         {
           "year": "2023",
-          "plays": 150,
+          "plays": 90,
           "top": {
-            "name": "Thievery Corporation",
-            "plays": 49
-          }
-        },
-        {
-          "year": "2022",
-          "plays": 53,
-          "top": {
-            "name": "Modeselektor",
-            "plays": 19
-          }
-        },
-        {
-          "year": "2021",
-          "plays": 77,
-          "top": {
-            "name": "Metrik",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2020",
-          "plays": 31,
-          "top": {
-            "name": "System of a Down",
+            "name": "Eric Clapton",
             "plays": 11
           }
         },
         {
-          "year": "2019",
-          "plays": 18,
+          "year": "2022",
+          "plays": 56,
           "top": {
-            "name": "Mees Salomé",
-            "plays": 3
+            "name": "The Analogues",
+            "plays": 18
+          }
+        },
+        {
+          "year": "2021",
+          "plays": 51,
+          "top": {
+            "name": "65daysofstatic",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2020",
+          "plays": 99,
+          "top": {
+            "name": "System of a Down",
+            "plays": 17
+          }
+        },
+        {
+          "year": "2019",
+          "plays": 35,
+          "top": {
+            "name": "Relax",
+            "plays": 7
           }
         },
         {
           "year": "2018",
-          "plays": 3,
+          "plays": 29,
           "top": {
-            "name": "Soul To Speak",
+            "name": "The Chemical Brothers",
             "plays": 1
           }
         },
         {
           "year": "2017",
-          "plays": 86,
+          "plays": 71,
           "top": {
-            "name": "Gwen Stefani",
-            "plays": 3
+            "name": "Bing Crosby",
+            "plays": 9
           }
         },
         {
           "year": "2016",
-          "plays": 49,
-          "top": {
-            "name": "Daft Punk",
-            "plays": 14
-          }
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2015",
-          "plays": 21,
+          "plays": 12,
           "top": {
-            "name": "Audion",
-            "plays": 6
+            "name": "Pink Bomb",
+            "plays": 2
           }
         },
         {
           "year": "2014",
-          "plays": 28,
+          "plays": 21,
           "top": {
-            "name": "Étienne de Crécy",
-            "plays": 6
+            "name": "Placebo",
+            "plays": 9
           }
         },
         {
           "year": "2013",
-          "plays": 38,
+          "plays": 28,
           "top": {
-            "name": "Kettel",
-            "plays": 26
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 89,
-          "top": {
-            "name": "Sufjan Stevens",
-            "plays": 16
-          }
-        },
-        {
-          "year": "2011",
-          "plays": 48,
-          "top": {
-            "name": "Sabrepulse",
-            "plays": 16
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 13,
-          "top": {
-            "name": "Michael Jackson",
-            "plays": 5
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 43,
-          "top": {
-            "name": "Céline Dion",
+            "name": "Pete Philly & Perquisite",
             "plays": 1
           }
         },
         {
-          "year": "2008",
-          "plays": 75,
+          "year": "2012",
+          "plays": 5,
           "top": {
-            "name": "Acda en de Munnik",
-            "plays": 13
+            "name": "M83",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 47,
+          "top": {
+            "name": "Adele",
+            "plays": 11
+          }
+        },
+        {
+          "year": "2010",
+          "plays": 72,
+          "top": {
+            "name": "Nederlandse Cast Petticoat",
+            "plays": 33
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 67,
+          "top": {
+            "name": "Carolina Liar",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 109,
+          "top": {
+            "name": "The Smashing Pumpkins",
+            "plays": 18
           }
         },
         {
           "year": "2007",
-          "plays": 26,
+          "plays": 32,
           "top": {
-            "name": "Charlie Dée",
-            "plays": 13
+            "name": "Typhoon",
+            "plays": 15
           }
         },
         {
@@ -274,52 +257,31 @@
         },
         {
           "year": "2005",
-          "plays": 0,
-          "top": null
+          "plays": 4,
+          "top": {
+            "name": "John Lennon",
+            "plays": 2
+          }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Acda en de Munnik",
-      "Austin Wintory",
-      "Camel",
-      "Daft Punk",
-      "Michael Jackson",
+      "Adele",
+      "Bonobo",
+      "Eric Clapton",
+      "Fleet Foxes",
+      "Jay-Z",
+      "Metallica",
+      "Pete Philly & Perquisite",
+      "Placebo",
+      "Relax",
       "System Of A Down",
-      "Thievery Corporation"
+      "The Chemical Brothers"
     ],
     "discogs": [
       {
         "years_ago": 2,
-        "text": "Vandaag 2 jaar geleden kwam Franz Ferdinand – Franz Ferdinand (2004, CD Album Stereo) in je collectie."
-      },
-      {
-        "years_ago": 2,
-        "text": "Vandaag 2 jaar geleden kwam The Offspring – Smash (1994, CD Album) in je collectie."
-      },
-      {
-        "years_ago": 2,
-        "text": "Vandaag 2 jaar geleden kwam Thievery Corporation – The Cosmic Game (2005, CD Album) in je collectie."
-      },
-      {
-        "years_ago": 2,
-        "text": "Vandaag 2 jaar geleden kwam The Wiseguys – The Antidote (1998, CD Album) in je collectie."
-      },
-      {
-        "years_ago": 2,
-        "text": "Vandaag 2 jaar geleden kwam Bonobo – Black Sands (2010, CD Album) in je collectie."
-      },
-      {
-        "years_ago": 2,
-        "text": "Vandaag 2 jaar geleden kwam Voodoo Child – Baby Monkey (2004, CD Album) in je collectie."
-      },
-      {
-        "years_ago": 2,
-        "text": "Vandaag 2 jaar geleden kwam DJ Muggs – Soul Assassins II (2000, CD Album Limited Edition) in je collectie."
-      },
-      {
-        "years_ago": 2,
-        "text": "Vandaag 2 jaar geleden kwam Eric Vloeimans – Pinkie Binkie (2024, Vinyl LP Album Stereo) in je collectie."
+        "text": "Vandaag 2 jaar geleden kwam Jay-Z – The Blueprint (2001, CD Album Enhanced Repress) in je collectie."
       }
     ]
   }
