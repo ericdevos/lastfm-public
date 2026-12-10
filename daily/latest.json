@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T03:35:21+00:00",
+  "generated_at": "2026-12-10T11:15:19+00:00",
   "date": "2026-12-09",
   "date_nl": "woensdag 9 december 2026",
   "mail_date": "2026-12-10",
-  "data_until": "2026-12-09T21:50:39+00:00",
+  "data_until": "2026-12-10T11:09:21+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
@@ -42,10 +42,10 @@
       "in_1001": false
     },
     "kast_line": "Carlos Santana – Love Devotion Surrender (1973, vinyl), nog nooit gedraaid.",
-    "followup_line": "De tip van 1 december heb je opgevolgd: Mick Gordon – DOOM (Original Game Soundtrack) (29×).",
+    "followup_line": "De tip van 6 december heb je opgevolgd: Paco de Lucía – La Búsqueda (1×).",
     "stats": {
       "given": 47,
-      "followed": 18
+      "followed": 19
     }
   },
   "onthisday": {
