@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T14:48:15+00:00",
+  "generated_at": "2026-12-10T18:53:35+00:00",
   "date": "2026-12-09",
   "date_nl": "woensdag 9 december 2026",
   "mail_date": "2026-12-10",
-  "data_until": "2026-12-10T11:09:21+00:00",
+  "data_until": "2026-12-10T18:33:39+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
@@ -45,7 +45,7 @@
     "followup_line": "De tip van 6 december heb je opgevolgd: Paco de Lucía – La Búsqueda (1×).",
     "stats": {
       "given": 47,
-      "followed": 19
+      "followed": 20
     }
   },
   "onthisday": {
