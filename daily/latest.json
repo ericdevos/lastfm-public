@@ -1,55 +1,50 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T15:39:25+00:00",
-  "date": "2026-12-10",
-  "date_nl": "donderdag 10 december 2026",
-  "mail_date": "2026-12-11",
-  "data_until": "2026-12-11T11:54:08+00:00",
+  "generated_at": "2026-12-12T06:07:33+00:00",
+  "date": "2026-12-11",
+  "date_nl": "vrijdag 11 december 2026",
+  "mail_date": "2026-12-12",
+  "data_until": "2026-12-11T20:26:53+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 69,
+    "plays": 96,
     "avg_year": 77,
     "year": 2026,
-    "verdict": "onder",
-    "line": "Gisteren: 69 nummers — onder je daggemiddelde van 2026 (77)."
+    "verdict": "boven",
+    "line": "Gisteren: 96 nummers — boven je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds december 2023 weer Luke Combs (1× gisteren)."
+      "text": "Voor het eerst sinds augustus 2022 weer The Proclaimers (1× gisteren)."
     },
     {
       "type": "new",
       "label": "Nieuwe aanwinst",
-      "text": "Je nieuwe aanwinst The Rolling Stones – Sticky Fingers (Vinyl LP Album Reissue Stereo, binnen sinds 30 oktober) draaide je gisteren 1×."
-    },
-    {
-      "type": "top",
-      "label": "Topper",
-      "text": "Taylor Swift was je topper met 3 nummers; in totaal 45 plays sinds november 2010."
+      "text": "Je nieuwe aanwinst Air – Premiers Symptômes (CD Compilation Reissue, binnen sinds 28 oktober) draaide je gisteren 6×."
     }
   ],
   "tip": {
-    "date": "2026-12-11",
-    "faded_line": "The Script – The Script (2008) — 193× gedraaid, piek in 2009, laatst op 22 juli 2025, staat in je kast.",
+    "date": "2026-12-12",
+    "faded_line": "Max Richter – Recomposed by Max Richter: Vivaldi, The Four Seasons — 191× gedraaid, piek in 2021, laatst op 18 oktober 2025.",
     "faded": {
       "type": "album",
-      "artist": "The Script",
-      "album": "The Script",
-      "plays": 193,
-      "peak_year": 2009,
-      "last_played": "2025-07-22",
-      "rank": 272,
-      "in_collection": true,
+      "artist": "Max Richter",
+      "album": "Recomposed by Max Richter: Vivaldi, The Four Seasons",
+      "plays": 191,
+      "peak_year": 2021,
+      "last_played": "2025-10-18",
+      "rank": 278,
+      "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Eric Clapton – Edge Of Darkness (1985, vinyl), nog nooit gedraaid.",
+    "kast_line": "Ludwig van Beethoven – Klavierkonzert Nr. 5 Es-dur (1962, vinyl), nog nooit gedraaid.",
     "followup_line": "De tip van 6 december heb je opgevolgd: Paco de Lucía – La Búsqueda (1×).",
     "stats": {
-      "given": 48,
+      "given": 49,
       "followed": 20
     }
   },
@@ -58,213 +53,248 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Jack Johnson",
-          "total": 1452,
-          "year": "2006"
+          "name": "Life of Agony",
+          "total": 433,
+          "year": "2008"
         },
         {
           "type": "m-album",
-          "artist": "Gustavo Santaolalla",
-          "title": "The Last of Us",
+          "artist": "M83",
+          "title": "Hurry Up, We're Dreaming",
           "n": 250,
-          "year": "2018"
+          "year": "2014"
+        },
+        {
+          "type": "repeat",
+          "artist": "The Preatures",
+          "title": "Is This How You Feel?",
+          "n": 4,
+          "year": "2017"
         },
         {
           "type": "first-track",
-          "artist": "Jack Johnson",
-          "title": "Better Together",
-          "total": 101,
-          "year": "2006"
+          "artist": "Life of Agony",
+          "title": "Through and Through",
+          "total": 67,
+          "year": "2008"
+        },
+        {
+          "type": "kast",
+          "year": "2025",
+          "artist": "Röyksopp",
+          "title": "Nebulous Nights (An Ambient Excursion Into Profound Mysteries)",
+          "release_id": 32554248,
+          "medium": "File",
+          "plays": 561,
+          "sameDay": 2
         },
         {
           "type": "busiest",
           "year": "2020",
-          "plays": 177,
+          "plays": 115,
           "top": {
-            "name": "Armin van Buuren",
-            "plays": 15
+            "name": "Gavin James",
+            "plays": 3
           }
         },
         {
           "type": "quietest",
-          "year": "2013",
-          "plays": 7,
+          "year": "2021",
+          "plays": 3,
           "top": {
-            "name": "Kettel",
-            "plays": 5
+            "name": "Arctic Monkeys",
+            "plays": 1
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 59,
+          "plays": 80,
           "top": {
-            "name": "Brussels Philharmonic",
-            "plays": 11
+            "name": "The Pharcyde",
+            "plays": 17
           }
         },
         {
           "year": "2024",
-          "plays": 30,
+          "plays": 55,
           "top": {
-            "name": "DJ Tiësto",
-            "plays": 2
+            "name": "Aphex Twin",
+            "plays": 23
           }
         },
         {
           "year": "2023",
-          "plays": 84,
+          "plays": 34,
           "top": {
-            "name": "UNGLUED",
-            "plays": 4
+            "name": "Acda en de Munnik",
+            "plays": 24
           }
         },
         {
           "year": "2022",
-          "plays": 83,
+          "plays": 91,
           "top": {
-            "name": "Tricky",
-            "plays": 12
+            "name": "Thomas Newman",
+            "plays": 6
           }
         },
         {
           "year": "2021",
-          "plays": 0,
-          "top": null
+          "plays": 3,
+          "top": {
+            "name": "Arctic Monkeys",
+            "plays": 1
+          }
         },
         {
           "year": "2020",
-          "plays": 177,
+          "plays": 115,
           "top": {
-            "name": "Armin van Buuren",
-            "plays": 15
+            "name": "Gavin James",
+            "plays": 3
           }
         },
         {
           "year": "2019",
-          "plays": 95,
+          "plays": 55,
           "top": {
-            "name": "Christophe Héral",
-            "plays": 38
+            "name": "Solar Fields",
+            "plays": 10
           }
         },
         {
           "year": "2018",
-          "plays": 23,
+          "plays": 22,
           "top": {
-            "name": "Danny Byrd",
+            "name": "Michael McCann",
             "plays": 1
           }
         },
         {
           "year": "2017",
-          "plays": 138,
+          "plays": 59,
           "top": {
-            "name": "LRKR",
-            "plays": 4
+            "name": "Mayer Hawthorne",
+            "plays": 9
           }
         },
         {
           "year": "2016",
-          "plays": 0,
-          "top": null
+          "plays": 48,
+          "top": {
+            "name": "Peals",
+            "plays": 17
+          }
         },
         {
           "year": "2015",
-          "plays": 58,
+          "plays": 18,
           "top": {
-            "name": "John Williams",
-            "plays": 22
+            "name": "Austin Wintory",
+            "plays": 18
           }
         },
         {
           "year": "2014",
-          "plays": 67,
+          "plays": 105,
           "top": {
-            "name": "Ennio Morricone",
-            "plays": 20
+            "name": "M83",
+            "plays": 22
           }
         },
         {
           "year": "2013",
-          "plays": 7,
+          "plays": 27,
           "top": {
-            "name": "Kettel",
-            "plays": 5
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 61,
-          "top": {
-            "name": "M83",
-            "plays": 20
-          }
-        },
-        {
-          "year": "2011",
-          "plays": 64,
-          "top": {
-            "name": "Buena Vista Social Club",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 47,
-          "top": {
-            "name": "John Kander",
-            "plays": 21
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 29,
-          "top": {
-            "name": "Them Crooked Vultures",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 41,
-          "top": {
-            "name": "The Beatles",
-            "plays": 13
-          }
-        },
-        {
-          "year": "2007",
-          "plays": 47,
-          "top": {
-            "name": "Beck",
+            "name": "Netsky",
             "plays": 15
           }
         },
         {
-          "year": "2006",
-          "plays": 61,
+          "year": "2012",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2011",
+          "plays": 29,
           "top": {
-            "name": "Lily Allen",
+            "name": "Skrillex",
+            "plays": 7
+          }
+        },
+        {
+          "year": "2010",
+          "plays": 52,
+          "top": {
+            "name": "Norah Jones",
+            "plays": 8
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 99,
+          "top": {
+            "name": "Relax",
+            "plays": 14
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 53,
+          "top": {
+            "name": "Krezip",
+            "plays": 28
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 20,
+          "top": {
+            "name": "Ben’s Brother",
             "plays": 12
           }
         },
         {
+          "year": "2006",
+          "plays": 5,
+          "top": {
+            "name": "OST",
+            "plays": 1
+          }
+        },
+        {
           "year": "2005",
-          "plays": 0,
-          "top": null
+          "plays": 5,
+          "top": {
+            "name": "John Lennon",
+            "plays": 1
+          }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Beck",
-      "Buena Vista Social Club",
-      "Ennio Morricone",
-      "Jack Johnson",
-      "John Williams",
-      "The Beatles"
+      "Acda en de Munnik",
+      "Arctic Monkeys",
+      "Austin Wintory",
+      "Krezip",
+      "Mayer Hawthorne",
+      "Norah Jones",
+      "Relax",
+      "Röyksopp",
+      "The Pharcyde"
     ],
-    "discogs": []
+    "discogs": [
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Röyksopp – Nebulous Nights (An Ambient Excursion Into Profound Mysteries) (2024, File WAV) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Röyksopp – True Electric (2025, File WAV Mixed / File WAV / All Media Album) in je collectie."
+      }
+    ]
   }
 }
