@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T14:54:02+00:00",
- "data_until": "2026-12-07T08:26:28+00:00",
- "asof": "2026-12-07",
+ "generated_at": "2026-12-14T08:13:20+00:00",
+ "data_until": "2026-12-13T21:52:27+00:00",
+ "asof": "2026-12-14",
  "months": [
   {
    "m": "2005-02",
@@ -1055,11 +1055,11 @@
  "top20": [
   {
    "name": "The Beatles",
-   "n": 3232
+   "n": 3234
   },
   {
    "name": "Röyksopp",
-   "n": 3113
+   "n": 3128
   },
   {
    "name": "Daft Punk",
@@ -1071,19 +1071,19 @@
   },
   {
    "name": "Jason Mraz",
-   "n": 2153
+   "n": 2154
   },
   {
    "name": "Max Richter",
-   "n": 2028
+   "n": 2034
   },
   {
    "name": "Placebo",
-   "n": 1786
+   "n": 1787
   },
   {
    "name": "Bonobo",
-   "n": 1722
+   "n": 1723
   },
   {
    "name": "The xx",
@@ -1103,19 +1103,19 @@
   },
   {
    "name": "Jack Johnson",
-   "n": 1449
+   "n": 1452
   },
   {
    "name": "The Prodigy",
-   "n": 1428
+   "n": 1434
   },
   {
    "name": "John Mayer",
-   "n": 1426
+   "n": 1429
   },
   {
    "name": "Air",
-   "n": 1354
+   "n": 1383
   },
   {
    "name": "Tosca",
@@ -1123,11 +1123,11 @@
   },
   {
    "name": "Acda en de Munnik",
-   "n": 1335
+   "n": 1336
   },
   {
    "name": "DJ Shadow",
-   "n": 1289
+   "n": 1293
   },
   {
    "name": "The Cinematic Orchestra",
@@ -1136,48 +1136,48 @@
  ],
  "top30d": [
   {
-   "name": "Daft Punk",
-   "n": 71
-  },
-  {
-   "name": "Koji Kondo",
-   "n": 71
-  },
-  {
    "name": "Justin Hurwitz",
    "n": 59
   },
   {
-   "name": "Air",
-   "n": 55
+   "name": "Enya",
+   "n": 53
   },
   {
-   "name": "Michiel Borstlap",
-   "n": 46
+   "name": "Koji Kondo",
+   "n": 47
   },
   {
-   "name": "Gareth Coker",
-   "n": 39
-  },
-  {
-   "name": "Max Richter",
-   "n": 34
+   "name": "Daft Punk",
+   "n": 36
   },
   {
    "name": "Gustavo Santaolalla",
    "n": 33
   },
   {
-   "name": "Thievery Corporation",
+   "name": "MF DOOM",
    "n": 32
+  },
+  {
+   "name": "Air",
+   "n": 31
+  },
+  {
+   "name": "John Mayer",
+   "n": 31
   },
   {
    "name": "Joris de Man",
    "n": 31
+  },
+  {
+   "name": "Michiel Borstlap",
+   "n": 30
   }
  ],
  "top30d_period": {
-  "from": "2026-11-07",
-  "to": "2026-12-06"
+  "from": "2026-11-14",
+  "to": "2026-12-13"
  }
 }
