@@ -1,50 +1,55 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T14:30:41+00:00",
-  "date": "2026-12-12",
-  "date_nl": "zaterdag 12 december 2026",
-  "mail_date": "2026-12-13",
-  "data_until": "2026-12-13T12:46:59+00:00",
+  "generated_at": "2026-12-14T05:53:30+00:00",
+  "date": "2026-12-13",
+  "date_nl": "zondag 13 december 2026",
+  "mail_date": "2026-12-14",
+  "data_until": "2026-12-13T21:52:27+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 28,
+    "plays": 122,
     "avg_year": 77,
     "year": 2026,
-    "verdict": "onder",
-    "line": "Gisteren: 28 nummers — flink onder je daggemiddelde van 2026 (77; −64%)."
+    "verdict": "boven",
+    "line": "Gisteren: 122 nummers — ruim boven je daggemiddelde van 2026 (77; +58%)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds april 2025 weer Joost (2× gisteren)."
+      "text": "Voor het eerst sinds januari 2022 weer Ani (2× gisteren)."
     },
     {
       "type": "new",
       "label": "Nieuwe aanwinst",
-      "text": "Je nieuwe aanwinst MF DOOM – Operation: Doomsday (CD Album Reissue, binnen sinds 5 november) draaide je gisteren 10×."
+      "text": "Je nieuwe aanwinst Enya – The Celts (CD Album Reissue Remastered, binnen sinds 13 december) draaide je gisteren 15×."
+    },
+    {
+      "type": "discoveries",
+      "label": "Ontdekkingen",
+      "text": "23 artiesten hoorde je gisteren voor het eerst, o.a. kev sheridan, Sleep Advisor, The Nature Within."
     }
   ],
   "tip": {
-    "date": "2026-12-13",
-    "faded_line": "CHVRCHES – The Bones of What You Believe — 184× gedraaid, piek in 2013, laatst op 3 september 2025, staat in 1001 Albums You Must Hear Before You Die.",
+    "date": "2026-12-14",
+    "faded_line": "Pennywise – About Time — 194× gedraaid, piek in 2019, laatst op 5 april 2025.",
     "faded": {
       "type": "album",
-      "artist": "CHVRCHES",
-      "album": "The Bones of What You Believe",
-      "plays": 184,
-      "peak_year": 2013,
-      "last_played": "2025-09-03",
-      "rank": 288,
+      "artist": "Pennywise",
+      "album": "About Time",
+      "plays": 194,
+      "peak_year": 2019,
+      "last_played": "2025-04-05",
+      "rank": 271,
       "in_collection": false,
       "rolling_stone_rank": null,
-      "in_1001": true
+      "in_1001": false
     },
-    "kast_line": "Pink Floyd – Atom Heart Mother (1970, vinyl), nog nooit gedraaid.",
+    "kast_line": "Acda en de Munnik – Trilogie (2002, cd), nog nooit gedraaid.",
     "followup_line": "De tip van 6 december heb je opgevolgd: Paco de Lucía – La Búsqueda (1×).",
     "stats": {
-      "given": 50,
+      "given": 51,
       "followed": 20
     }
   },
@@ -53,253 +58,243 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "The Paper Kites",
-          "total": 122,
+          "name": "The Cool Quest",
+          "total": 166,
           "year": "2014"
         },
         {
           "type": "comeback",
-          "name": "The Temper Trap",
-          "gapDays": 446,
-          "since": "2010-09-23",
-          "plays": 6,
-          "before": 70,
-          "year": "2011"
-        },
-        {
-          "type": "m-album",
-          "artist": "Acda en de Munnik",
-          "title": "Hier zijn",
-          "n": 250,
+          "name": "Beef",
+          "gapDays": 566,
+          "since": "2023-05-28",
+          "plays": 10,
+          "before": 558,
           "year": "2024"
         },
         {
+          "type": "m-track",
+          "artist": "The Police",
+          "title": "Message in a Bottle",
+          "n": 50,
+          "year": "2025"
+        },
+        {
           "type": "repeat",
-          "artist": "Darlene Love",
-          "title": "White Christmas",
-          "n": 5,
-          "year": "2014"
+          "artist": "Ezra Collective",
+          "title": "The Herald",
+          "n": 3,
+          "year": "2024"
         },
         {
           "type": "first-track",
-          "artist": "Daft Punk",
-          "title": "Derezzed",
-          "total": 78,
-          "year": "2010"
-        },
-        {
-          "type": "kast",
-          "year": "2024",
-          "artist": "The xx",
-          "title": "I See You",
-          "release_id": 9595898,
-          "medium": "CD",
-          "plays": 232,
-          "sameDay": 1
+          "artist": "Pearl Jam",
+          "title": "Porch",
+          "total": 64,
+          "year": "2005"
         },
         {
           "type": "busiest",
-          "year": "2014",
-          "plays": 173,
+          "year": "2024",
+          "plays": 163,
           "top": {
-            "name": "Gregory Porter",
-            "plays": 17
+            "name": "Beastie Boys",
+            "plays": 14
           }
         },
         {
           "type": "quietest",
-          "year": "2008",
-          "plays": 7,
+          "year": "2016",
+          "plays": 3,
           "top": {
-            "name": "Audio Bullys",
-            "plays": 3
+            "name": "Muse",
+            "plays": 1
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 75,
-          "top": {
-            "name": "Röyksopp",
-            "plays": 30
-          }
-        },
-        {
-          "year": "2024",
-          "plays": 92,
-          "top": {
-            "name": "Agnes Obel",
-            "plays": 25
-          }
-        },
-        {
-          "year": "2023",
-          "plays": 82,
-          "top": {
-            "name": "Big L",
-            "plays": 9
-          }
-        },
-        {
-          "year": "2022",
-          "plays": 101,
-          "top": {
-            "name": "Wu-Tang Clan",
-            "plays": 10
-          }
-        },
-        {
-          "year": "2021",
-          "plays": 90,
-          "top": {
-            "name": "Red Hot Chili Peppers",
-            "plays": 34
-          }
-        },
-        {
-          "year": "2020",
-          "plays": 43,
-          "top": {
-            "name": "Ruben Hein",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2019",
           "plays": 51,
           "top": {
-            "name": "Placebo",
-            "plays": 6
-          }
-        },
-        {
-          "year": "2018",
-          "plays": 22,
-          "top": {
-            "name": "Noisia",
-            "plays": 2
-          }
-        },
-        {
-          "year": "2017",
-          "plays": 66,
-          "top": {
-            "name": "Ramin Djawadi",
-            "plays": 2
-          }
-        },
-        {
-          "year": "2016",
-          "plays": 16,
-          "top": {
-            "name": "Gustavo Santaolalla",
-            "plays": 2
-          }
-        },
-        {
-          "year": "2015",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2014",
-          "plays": 173,
-          "top": {
-            "name": "Gregory Porter",
+            "name": "Simon & Garfunkel",
             "plays": 17
           }
         },
         {
-          "year": "2013",
-          "plays": 36,
+          "year": "2024",
+          "plays": 163,
           "top": {
-            "name": "Netsky",
+            "name": "Beastie Boys",
             "plays": 14
           }
         },
         {
-          "year": "2012",
-          "plays": 38,
+          "year": "2023",
+          "plays": 62,
           "top": {
-            "name": "London Philharmonic Orchestra",
-            "plays": 7
+            "name": "Acda en de Munnik",
+            "plays": 18
           }
         },
         {
-          "year": "2011",
-          "plays": 11,
+          "year": "2022",
+          "plays": 121,
           "top": {
-            "name": "The Temper Trap",
-            "plays": 6
+            "name": "The Midnight",
+            "plays": 12
           }
         },
         {
-          "year": "2010",
-          "plays": 83,
+          "year": "2021",
+          "plays": 21,
           "top": {
-            "name": "Daft Punk",
-            "plays": 22
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 14,
-          "top": {
-            "name": "Arovane",
-            "plays": 8
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 7,
-          "top": {
-            "name": "Audio Bullys",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2007",
-          "plays": 28,
-          "top": {
-            "name": "Justin Nozuka",
+            "name": "Blood Red Shoes",
             "plays": 11
           }
         },
         {
-          "year": "2006",
-          "plays": 66,
+          "year": "2020",
+          "plays": 72,
           "top": {
-            "name": "Fleetwood Mac",
-            "plays": 16
+            "name": "Kyle Dixon & Michael Stein",
+            "plays": 38
+          }
+        },
+        {
+          "year": "2019",
+          "plays": 46,
+          "top": {
+            "name": "Spinvis",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2018",
+          "plays": 6,
+          "top": {
+            "name": "Netsky",
+            "plays": 1
+          }
+        },
+        {
+          "year": "2017",
+          "plays": 55,
+          "top": {
+            "name": "Austin Wintory",
+            "plays": 18
+          }
+        },
+        {
+          "year": "2016",
+          "plays": 3,
+          "top": {
+            "name": "Muse",
+            "plays": 1
+          }
+        },
+        {
+          "year": "2015",
+          "plays": 12,
+          "top": {
+            "name": "Trentemøller",
+            "plays": 6
+          }
+        },
+        {
+          "year": "2014",
+          "plays": 99,
+          "top": {
+            "name": "The Cool Quest",
+            "plays": 13
+          }
+        },
+        {
+          "year": "2013",
+          "plays": 111,
+          "top": {
+            "name": "AlunaGeorge",
+            "plays": 19
+          }
+        },
+        {
+          "year": "2012",
+          "plays": 12,
+          "top": {
+            "name": "Supperclub",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 56,
+          "top": {
+            "name": "The Beatles",
+            "plays": 18
+          }
+        },
+        {
+          "year": "2010",
+          "plays": 72,
+          "top": {
+            "name": "Daft Punk",
+            "plays": 20
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 101,
+          "top": {
+            "name": "Daniel Ward-Murphy",
+            "plays": 15
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 111,
+          "top": {
+            "name": "Simon & Garfunkel",
+            "plays": 23
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 52,
+          "top": {
+            "name": "Digitalism",
+            "plays": 15
+          }
+        },
+        {
+          "year": "2006",
+          "plays": 58,
+          "top": {
+            "name": "The Police",
+            "plays": 18
           }
         },
         {
           "year": "2005",
-          "plays": 0,
-          "top": null
+          "plays": 36,
+          "top": {
+            "name": "Pearl Jam",
+            "plays": 11
+          }
         }
       ]
     },
     "lastfm_artists_in_collection": [
       "Acda en de Munnik",
-      "Agnes Obel",
-      "Audio Bullys",
+      "Austin Wintory",
+      "Beastie Boys",
+      "Beef",
       "Daft Punk",
-      "Fleetwood Mac",
-      "London Philharmonic Orchestra",
-      "Placebo",
-      "Red Hot Chili Peppers",
-      "Ruben Hein",
-      "Röyksopp",
-      "The xx",
-      "Wu-Tang Clan"
+      "Daniel Ward-Murphy",
+      "Pearl Jam",
+      "Simon & Garfunkel",
+      "Spinvis",
+      "The Beatles",
+      "The Police"
     ],
-    "discogs": [
-      {
-        "years_ago": 2,
-        "text": "Vandaag 2 jaar geleden kwam The xx – I See You (2017, CD Album) in je collectie."
-      }
-    ]
+    "discogs": []
   }
 }
