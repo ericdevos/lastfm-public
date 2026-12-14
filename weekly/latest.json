@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T08:13:20+00:00",
- "data_until": "2026-12-13T21:52:27+00:00",
+ "generated_at": "2026-12-14T20:34:27+00:00",
+ "data_until": "2026-12-14T09:28:08+00:00",
  "sync_ok": true,
  "period": {
   "from": "2026-12-07",
@@ -9,18 +9,9 @@
   "tz": "Europe/Amsterdam"
  },
  "week": {
-  "plays": 619,
-  "unique_artists": 287,
+  "plays": 603,
+  "unique_artists": 289,
   "artists": [
-   {
-    "name": "Enya",
-    "plays": 52,
-    "total": 237,
-    "first_played": "2005-12-18",
-    "rank": 311,
-    "previous_rank": 393,
-    "gained": 82
-   },
    {
     "name": "Air",
     "plays": 30,
@@ -31,9 +22,18 @@
     "gained": 0
    },
    {
+    "name": "Enya",
+    "plays": 27,
+    "total": 212,
+    "first_played": "2005-12-18",
+    "rank": 343,
+    "previous_rank": 393,
+    "gained": 50
+   },
+   {
     "name": "Johann Sebastian Bach",
-    "plays": 22,
-    "total": 843,
+    "plays": 23,
+    "total": 844,
     "first_played": "2007-10-02",
     "rank": 50,
     "previous_rank": 50,
@@ -44,9 +44,9 @@
     "plays": 19,
     "total": 220,
     "first_played": "2017-06-13",
-    "rank": 330,
+    "rank": 329,
     "previous_rank": 362,
-    "gained": 32
+    "gained": 33
    },
    {
     "name": "MF DOOM",
@@ -59,17 +59,17 @@
    },
    {
     "name": "OutKast",
-    "plays": 15,
-    "total": 201,
+    "plays": 16,
+    "total": 202,
     "first_played": "2005-03-02",
-    "rank": 365,
+    "rank": 362,
     "previous_rank": 391,
-    "gained": 26
+    "gained": 29
    },
    {
     "name": "Röyksopp",
-    "plays": 15,
-    "total": 3128,
+    "plays": 16,
+    "total": 3129,
     "first_played": "2005-03-07",
     "rank": 2,
     "previous_rank": 2,
@@ -116,8 +116,8 @@
     "plays": 10,
     "total": 439,
     "first_played": "2023-12-16",
-    "rank": 144,
-    "previous_rank": 150,
+    "rank": 145,
+    "previous_rank": 151,
     "gained": 6
    },
    {
@@ -211,6 +211,15 @@
     "gained": 0
    },
    {
+    "name": "Extince",
+    "plays": 4,
+    "total": 178,
+    "first_played": "2007-06-01",
+    "rank": 409,
+    "previous_rank": 419,
+    "gained": 10
+   },
+   {
     "name": "Iggy Pop",
     "plays": 4,
     "total": 28,
@@ -220,35 +229,16 @@
     "gained": 249
    },
    {
-    "name": "Agnes Obel",
-    "plays": 3,
-    "total": 1101,
-    "first_played": "2011-05-01",
-    "rank": 26,
-    "previous_rank": 26,
-    "gained": 0
-   },
-   {
-    "name": "Angus & Julia Stone",
-    "plays": 3,
-    "total": 705,
-    "first_played": "2010-08-18",
-    "rank": 72,
-    "previous_rank": 72,
-    "gained": 0
+    "name": "Red Hot Chili Peppers",
+    "plays": 4,
+    "total": 915,
+    "first_played": "2005-02-16",
+    "rank": 36,
+    "previous_rank": 37,
+    "gained": 1
    }
   ],
   "albums": [
-   {
-    "artist": "Enya",
-    "album": "A Box of Dreams",
-    "plays": 25,
-    "total": 34,
-    "first_played": "2025-07-13",
-    "rank": 1713,
-    "previous_rank": 5522,
-    "gained": 3809
-   },
    {
     "artist": "Air",
     "album": "The Virgin Suicides Redux",
@@ -256,8 +246,8 @@
     "total": 101,
     "first_played": "2026-07-22",
     "rank": 572,
-    "previous_rank": 775,
-    "gained": 203
+    "previous_rank": 774,
+    "gained": 202
    },
    {
     "artist": "C418",
@@ -276,8 +266,29 @@
     "total": 103,
     "first_played": "2022-06-16",
     "rank": 559,
-    "previous_rank": 711,
-    "gained": 152
+    "previous_rank": 710,
+    "gained": 151
+   },
+   {
+    "artist": "OutKast",
+    "album": "Aquemini",
+    "plays": 16,
+    "total": 26,
+    "first_played": "2012-06-29",
+    "rolling_stone_rank": 49,
+    "rank": 2208,
+    "previous_rank": 5240,
+    "gained": 3032
+   },
+   {
+    "artist": "Röyksopp",
+    "album": "Nebulous Nights (An Ambient Excursion into Profound Mysteries)",
+    "plays": 16,
+    "total": 506,
+    "first_played": "2024-12-15",
+    "rank": 20,
+    "previous_rank": 23,
+    "gained": 3
    },
    {
     "artist": "Enya",
@@ -285,40 +296,19 @@
     "plays": 15,
     "total": 16,
     "first_played": "2026-07-02",
-    "rank": 3389,
-    "previous_rank": 35141,
-    "gained": 31752
-   },
-   {
-    "artist": "OutKast",
-    "album": "Aquemini",
-    "plays": 15,
-    "total": 25,
-    "first_played": "2012-06-29",
-    "rolling_stone_rank": 49,
-    "rank": 2291,
-    "previous_rank": 5243,
-    "gained": 2952
-   },
-   {
-    "artist": "Röyksopp",
-    "album": "Nebulous Nights (An Ambient Excursion into Profound Mysteries)",
-    "plays": 15,
-    "total": 505,
-    "first_played": "2024-12-15",
-    "rank": 20,
-    "previous_rank": 23,
-    "gained": 3
+    "rank": 3386,
+    "previous_rank": 35133,
+    "gained": 31747
    },
    {
     "artist": "Trijntje Oosterhuis",
     "album": "The Look Of Love: Burt Bacharach Songbook",
     "plays": 14,
-    "total": 62,
+    "total": 63,
     "first_played": "2010-12-11",
-    "rank": 975,
-    "previous_rank": 1241,
-    "gained": 266
+    "rank": 962,
+    "previous_rank": 1212,
+    "gained": 250
    },
    {
     "artist": "De La Soul",
@@ -326,9 +316,19 @@
     "plays": 13,
     "total": 22,
     "first_played": "2006-06-08",
-    "rank": 2548,
-    "previous_rank": 5488,
-    "gained": 2940
+    "rank": 2547,
+    "previous_rank": 5485,
+    "gained": 2938
+   },
+   {
+    "artist": "Johann Sebastian Bach",
+    "album": "Brandenburg Concertos Nos. 4, 5, 6; Organ Concerto BWV 1059",
+    "plays": 13,
+    "total": 13,
+    "first_played": "2026-12-07",
+    "rank": 4085,
+    "previous_rank": null,
+    "gained": null
    },
    {
     "artist": "Enya",
@@ -339,16 +339,6 @@
     "rank": 1191,
     "previous_rank": 1552,
     "gained": 361
-   },
-   {
-    "artist": "Johann Sebastian Bach",
-    "album": "Brandenburg Concertos Nos. 4, 5, 6; Organ Concerto BWV 1059",
-    "plays": 12,
-    "total": 12,
-    "first_played": "2026-12-07",
-    "rank": 4385,
-    "previous_rank": null,
-    "gained": null
    },
    {
     "artist": "Bruno Mars",
@@ -376,7 +366,7 @@
     "plays": 10,
     "total": 10,
     "first_played": "2026-12-11",
-    "rank": 5279,
+    "rank": 5275,
     "previous_rank": null,
     "gained": null
    },
@@ -386,9 +376,9 @@
     "plays": 9,
     "total": 12,
     "first_played": "2026-10-01",
-    "rank": 4461,
-    "previous_rank": 15475,
-    "gained": 11014
+    "rank": 4456,
+    "previous_rank": 15473,
+    "gained": 11017
    },
    {
     "artist": "Underworld",
@@ -406,8 +396,8 @@
     "plays": 7,
     "total": 66,
     "first_played": "2025-05-02",
-    "rank": 924,
-    "previous_rank": 1012,
+    "rank": 923,
+    "previous_rank": 1011,
     "gained": 88
    },
    {
@@ -459,8 +449,8 @@
     "rolling_stone_rank": 329,
     "in_1001": true,
     "rank": 33,
-    "previous_rank": 33,
-    "gained": 0
+    "previous_rank": 34,
+    "gained": 1
    },
    {
     "artist": "Ennio Morricone",
@@ -478,9 +468,9 @@
     "plays": 3,
     "total": 79,
     "first_played": "2016-05-01",
-    "rank": 766,
+    "rank": 765,
     "previous_rank": 794,
-    "gained": 28
+    "gained": 29
    },
    {
     "artist": "DuvelDuvel",
@@ -488,9 +478,19 @@
     "plays": 3,
     "total": 11,
     "first_played": "2025-04-10",
-    "rank": 4665,
-    "previous_rank": 6043,
-    "gained": 1378
+    "rank": 4661,
+    "previous_rank": 6041,
+    "gained": 1380
+   },
+   {
+    "artist": "Extince",
+    "album": "Binnenlandse funk",
+    "plays": 3,
+    "total": 63,
+    "first_played": "2007-12-17",
+    "rank": 952,
+    "previous_rank": 991,
+    "gained": 39
    }
   ],
   "tracks": [
@@ -505,28 +505,8 @@
     "plays": 2
    },
    {
-    "artist": "Enya",
-    "track": "Boadicea",
-    "plays": 2
-   },
-   {
-    "artist": "Enya",
-    "track": "I Want Tomorrow",
-    "plays": 2
-   },
-   {
-    "artist": "Enya",
-    "track": "March of the Celts",
-    "plays": 2
-   },
-   {
-    "artist": "Enya",
-    "track": "Portrait (Out of the Blue)",
-    "plays": 2
-   },
-   {
-    "artist": "Enya",
-    "track": "The Celts",
+    "artist": "F",
+    "track": "Je Moeder",
     "plays": 2
    },
    {
@@ -555,6 +535,11 @@
     "plays": 2
    },
    {
+    "artist": "Masters Of Ceremony",
+    "track": "Dynamite",
+    "plays": 2
+   },
+   {
     "artist": "MF DOOM",
     "track": "The Hands Of Doom (Skit)",
     "plays": 2
@@ -577,6 +562,16 @@
    {
     "artist": "Purple Motion",
     "track": "Second Reality (Unreal 2)",
+    "plays": 2
+   },
+   {
+    "artist": "Red Hot Chili Peppers",
+    "track": "Dani California",
+    "plays": 2
+   },
+   {
+    "artist": "Röyksopp",
+    "track": "Come With Me (feat. Karen Harding)",
     "plays": 2
    },
    {
@@ -618,6 +613,11 @@
     "artist": "ABBA",
     "track": "Summer Night City",
     "plays": 1
+   },
+   {
+    "artist": "Acda en de Munnik",
+    "track": "De stad Amsterdam",
+    "plays": 1
    }
   ],
   "new_artists": [
@@ -630,7 +630,15 @@
     "plays": 3
    },
    {
+    "name": "F",
+    "plays": 2
+   },
+   {
     "name": "HP Riot",
+    "plays": 2
+   },
+   {
+    "name": "Masters Of Ceremony",
     "plays": 2
    },
    {
@@ -714,10 +722,6 @@
     "plays": 1
    },
    {
-    "name": "Masters Of Ceremony",
-    "plays": 1
-   },
-   {
     "name": "Næturkall",
     "plays": 1
    },
@@ -735,6 +739,10 @@
    },
    {
     "name": "Senjidema",
+    "plays": 1
+   },
+   {
+    "name": "Showbiz & A.G.",
     "plays": 1
    },
    {
@@ -774,7 +782,7 @@
    {
     "artist": "Johann Sebastian Bach",
     "album": "Brandenburg Concertos Nos. 4, 5, 6; Organ Concerto BWV 1059",
-    "plays": 12
+    "plays": 13
    },
    {
     "artist": "Putumayo",
@@ -807,28 +815,23 @@
     "plays": 3
    },
    {
+    "artist": "F",
+    "album": "Drama Op De Dansvloer",
+    "plays": 2
+   },
+   {
     "artist": "HP Riot",
     "album": "HP Riot",
     "plays": 2
    },
    {
-    "artist": "Iggy Pop",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
-    "plays": 2
-   },
-   {
-    "artist": "Iggy Pop",
-    "album": "Trainspotting: Music From The Motion Picture",
+    "artist": "Masters Of Ceremony",
+    "album": "Dynamite",
     "plays": 2
    },
    {
     "artist": "The Prodigy",
     "album": "Hackers",
-    "plays": 2
-   },
-   {
-    "artist": "Underworld",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
     "plays": 2
    },
    {
@@ -862,11 +865,6 @@
     "plays": 1
    },
    {
-    "artist": "Bedrock",
-    "album": "Trainspotting: Music From The Motion Picture",
-    "plays": 1
-   },
-   {
     "artist": "Bennett",
     "album": "Vois sur ton chemin (Techno Mix)",
     "plays": 1
@@ -876,16 +874,6 @@
     "album": "HIT ME HARD AND SOFT",
     "plays": 1,
     "in_1001": true
-   },
-   {
-    "artist": "Blur",
-    "album": "Trainspotting: Music From The Motion Picture",
-    "plays": 1
-   },
-   {
-    "artist": "Brian Eno",
-    "album": "Trainspotting: Music From The Motion Picture",
-    "plays": 1
    },
    {
     "artist": "Canopy Sound",
@@ -923,23 +911,8 @@
     "plays": 1
    },
    {
-    "artist": "Damon Albarn",
-    "album": "Trainspotting: Music From The Motion Picture",
-    "plays": 1
-   },
-   {
-    "artist": "David Bowie",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
-    "plays": 1
-   },
-   {
     "artist": "Divine Sounds",
     "album": "Changes (We Go Through)",
-    "plays": 1
-   },
-   {
-    "artist": "Elastica",
-    "album": "Trainspotting: Music From The Motion Picture",
     "plays": 1
    },
    {
@@ -973,33 +946,8 @@
     "plays": 1
    },
    {
-    "artist": "Fun Boy Three",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
-    "plays": 1
-   },
-   {
-    "artist": "Georges Bizet",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
-    "plays": 1
-   },
-   {
-    "artist": "Goldie",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
-    "plays": 1
-   },
-   {
     "artist": "Halo Healing",
     "album": "A Shared Pulse",
-    "plays": 1
-   },
-   {
-    "artist": "Heaven 17",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
-    "plays": 1
-   },
-   {
-    "artist": "Ice MC",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
     "plays": 1
    },
    {
@@ -1010,11 +958,6 @@
    {
     "artist": "Joost",
     "album": "Unity",
-    "plays": 1
-   },
-   {
-    "artist": "Joy Division",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
     "plays": 1
    },
    {
@@ -1053,18 +996,8 @@
     "plays": 1
    },
    {
-    "artist": "Lou Reed",
-    "album": "Trainspotting: Music From The Motion Picture",
-    "plays": 1
-   },
-   {
     "artist": "Massive Attack",
     "album": "Hackers",
-    "plays": 1
-   },
-   {
-    "artist": "Masters Of Ceremony",
-    "album": "Dynamite",
     "plays": 1
    },
    {
@@ -1075,11 +1008,6 @@
    {
     "artist": "The Nature Within",
     "album": "Shimmering River",
-    "plays": 1
-   },
-   {
-    "artist": "New Order",
-    "album": "Trainspotting: Music From The Motion Picture",
     "plays": 1
    },
    {
@@ -1095,26 +1023,6 @@
    {
     "artist": "Orbital",
     "album": "Hackers",
-    "plays": 1
-   },
-   {
-    "artist": "PF Project",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
-    "plays": 1
-   },
-   {
-    "artist": "Primal Scream",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
-    "plays": 1
-   },
-   {
-    "artist": "Primal Scream",
-    "album": "Trainspotting: Music From The Motion Picture",
-    "plays": 1
-   },
-   {
-    "artist": "Pulp",
-    "album": "Trainspotting: Music From The Motion Picture",
     "plays": 1
    },
    {
@@ -1160,6 +1068,11 @@
     "plays": 1
    },
    {
+    "artist": "Showbiz & A.G.",
+    "album": "Showbiz & A.G.",
+    "plays": 1
+   },
+   {
     "artist": "Silent Glade",
     "album": "Drifted Roots",
     "plays": 1
@@ -1172,16 +1085,6 @@
    {
     "artist": "Sleep Advisor",
     "album": "Forest Flow",
-    "plays": 1
-   },
-   {
-    "artist": "Sleeper",
-    "album": "Trainspotting #2: Music from the Motion Picture Vol #2",
-    "plays": 1
-   },
-   {
-    "artist": "Sleeper",
-    "album": "Trainspotting: Music From The Motion Picture",
     "plays": 1
    },
    {
@@ -1235,11 +1138,6 @@
     "plays": 1
    },
    {
-    "artist": "Underworld",
-    "album": "Trainspotting: Music From The Motion Picture",
-    "plays": 1
-   },
-   {
     "artist": "Urban Dance Squad",
     "album": "Hackers",
     "plays": 1
@@ -1260,17 +1158,17 @@
    "artists": [
     {
      "name": "Enya",
-     "rank": 311,
+     "rank": 343,
      "previous_rank": 393,
-     "gained": 82,
-     "plays_week": 52,
-     "total": 237
+     "gained": 50,
+     "plays_week": 27,
+     "total": 212
     },
     {
      "name": "C418",
-     "rank": 330,
+     "rank": 329,
      "previous_rank": 362,
-     "gained": 32,
+     "gained": 33,
      "plays_week": 19,
      "total": 220
     },
@@ -1284,24 +1182,24 @@
     },
     {
      "name": "OutKast",
-     "rank": 365,
+     "rank": 362,
      "previous_rank": 391,
-     "gained": 26,
-     "plays_week": 15,
-     "total": 201
+     "gained": 29,
+     "plays_week": 16,
+     "total": 202
     },
     {
      "name": "John Coltrane",
-     "rank": 928,
-     "previous_rank": 947,
+     "rank": 927,
+     "previous_rank": 946,
      "gained": 19,
      "plays_week": 2,
      "total": 63
     },
     {
      "name": "Disturbed",
-     "rank": 909,
-     "previous_rank": 922,
+     "rank": 908,
+     "previous_rank": 921,
      "gained": 13,
      "plays_week": 1,
      "total": 64
@@ -1324,37 +1222,37 @@
     },
     {
      "name": "The Kinks",
-     "rank": 948,
-     "previous_rank": 959,
+     "rank": 947,
+     "previous_rank": 958,
      "gained": 11,
      "plays_week": 1,
      "total": 61
     },
     {
-     "name": "Froukje",
-     "rank": 849,
-     "previous_rank": 859,
+     "name": "Extince",
+     "rank": 409,
+     "previous_rank": 419,
      "gained": 10,
-     "plays_week": 1,
-     "total": 71
+     "plays_week": 4,
+     "total": 178
     }
    ],
    "albums": [
     {
      "artist": "Trijntje Oosterhuis",
      "album": "The Look Of Love: Burt Bacharach Songbook",
-     "rank": 975,
-     "previous_rank": 1241,
-     "gained": 266,
+     "rank": 962,
+     "previous_rank": 1212,
+     "gained": 250,
      "plays_week": 14,
-     "total": 62
+     "total": 63
     },
     {
      "artist": "Air",
      "album": "The Virgin Suicides Redux",
      "rank": 572,
-     "previous_rank": 775,
-     "gained": 203,
+     "previous_rank": 774,
+     "gained": 202,
      "plays_week": 23,
      "total": 101
     },
@@ -1362,8 +1260,8 @@
      "artist": "MF DOOM",
      "album": "Operation: Doomsday",
      "rank": 559,
-     "previous_rank": 711,
-     "gained": 152,
+     "previous_rank": 710,
+     "gained": 151,
      "plays_week": 19,
      "total": 103
     },
@@ -1379,8 +1277,8 @@
     {
      "artist": "Norah Jones",
      "album": "Live In New Orleans",
-     "rank": 924,
-     "previous_rank": 1012,
+     "rank": 923,
+     "previous_rank": 1011,
      "gained": 88,
      "plays_week": 7,
      "total": 66
@@ -1397,8 +1295,8 @@
     {
      "artist": "Extince",
      "album": "Binnenlandse funk",
-     "rank": 953,
-     "previous_rank": 992,
+     "rank": 952,
+     "previous_rank": 991,
      "gained": 39,
      "plays_week": 3,
      "total": 63
@@ -1415,18 +1313,18 @@
     {
      "artist": "The Prodigy",
      "album": "Their Law: The Singles 1990-2005",
-     "rank": 716,
+     "rank": 715,
      "previous_rank": 749,
-     "gained": 33,
+     "gained": 34,
      "plays_week": 3,
      "total": 84
     },
     {
      "artist": "Birdy",
      "album": "Beautiful Lies",
-     "rank": 766,
+     "rank": 765,
      "previous_rank": 794,
-     "gained": 28,
+     "gained": 29,
      "plays_week": 3,
      "total": 79
     }
@@ -1444,14 +1342,6 @@
     "rank": 118,
     "previous_rank": 118,
     "gained": 0
-   },
-   {
-    "name": "Enya",
-    "plays": 53,
-    "total": 237,
-    "rank": 311,
-    "previous_rank": 393,
-    "gained": 82
    },
    {
     "name": "Koji Kondo",
@@ -1521,8 +1411,24 @@
     "name": "Mick Gordon",
     "plays": 29,
     "total": 376,
-    "rank": 175,
-    "previous_rank": 175,
+    "rank": 176,
+    "previous_rank": 176,
+    "gained": 0
+   },
+   {
+    "name": "Enya",
+    "plays": 28,
+    "total": 212,
+    "rank": 343,
+    "previous_rank": 393,
+    "gained": 50
+   },
+   {
+    "name": "Röyksopp",
+    "plays": 27,
+    "total": 3129,
+    "rank": 2,
+    "previous_rank": 2,
     "gained": 0
    },
    {
@@ -1534,19 +1440,11 @@
     "gained": 0
    },
    {
-    "name": "Röyksopp",
-    "plays": 26,
-    "total": 3128,
-    "rank": 2,
-    "previous_rank": 2,
-    "gained": 0
-   },
-   {
     "name": "Goldmund",
     "plays": 25,
     "total": 423,
-    "rank": 153,
-    "previous_rank": 153,
+    "rank": 154,
+    "previous_rank": 154,
     "gained": 0
    },
    {
@@ -1571,8 +1469,8 @@
     "artist": "Gustavo Santaolalla",
     "album": "The Last of Us",
     "plays": 32,
-    "rank": 54,
-    "previous_rank": 54,
+    "rank": 55,
+    "previous_rank": 55,
     "gained": 0
    },
    {
@@ -1587,17 +1485,9 @@
     "artist": "Mick Gordon",
     "album": "Doom: Original Game Soundtrack",
     "plays": 29,
-    "rank": 52,
-    "previous_rank": 52,
+    "rank": 53,
+    "previous_rank": 53,
     "gained": 0
-   },
-   {
-    "artist": "Enya",
-    "album": "A Box of Dreams",
-    "plays": 25,
-    "rank": 1713,
-    "previous_rank": 5522,
-    "gained": 3809
    },
    {
     "artist": "Kettel",
@@ -1620,8 +1510,8 @@
     "album": "Sinterklaas Is Jarig",
     "plays": 24,
     "rank": 1224,
-    "previous_rank": 1219,
-    "gained": -5
+    "previous_rank": 1220,
+    "gained": -4
    },
    {
     "artist": "Hans Zimmer",
@@ -1636,8 +1526,16 @@
     "album": "The Virgin Suicides Redux",
     "plays": 23,
     "rank": 572,
-    "previous_rank": 775,
-    "gained": 203
+    "previous_rank": 774,
+    "gained": 202
+   },
+   {
+    "artist": "Röyksopp",
+    "album": "Nebulous Nights (An Ambient Excursion into Profound Mysteries)",
+    "plays": 23,
+    "rank": 20,
+    "previous_rank": 23,
+    "gained": 3
    },
    {
     "artist": "Yann Tiersen",
@@ -1646,14 +1544,6 @@
     "rank": 631,
     "previous_rank": 628,
     "gained": -3
-   },
-   {
-    "artist": "Röyksopp",
-    "album": "Nebulous Nights (An Ambient Excursion into Profound Mysteries)",
-    "plays": 22,
-    "rank": 20,
-    "previous_rank": 23,
-    "gained": 3
    },
    {
     "artist": "Ennio Morricone",
@@ -1679,10 +1569,90 @@
     "rank": 124,
     "previous_rank": 124,
     "gained": 0
+   },
+   {
+    "artist": "MF DOOM",
+    "album": "Operation: Doomsday",
+    "plays": 19,
+    "rank": 559,
+    "previous_rank": 710,
+    "gained": 151
    }
   ]
  },
  "recent": [
+  {
+   "ts": "2026-12-14T10:28:08+01:00",
+   "artist": "Steve Schuch & The Night Heron Consort",
+   "track": "Here We Come A-Wassailing",
+   "album": "Putumayo Presents: Christmas Around the World"
+  },
+  {
+   "ts": "2026-12-14T10:25:55+01:00",
+   "artist": "New York Twoubadou",
+   "track": "Joyeux Noël",
+   "album": "Putumayo Presents: Christmas Around the World"
+  },
+  {
+   "ts": "2026-12-14T08:40:57+01:00",
+   "artist": "Everything But the Girl",
+   "track": "Wrong (Todd Terry Remix)",
+   "album": "Walking Wounded"
+  },
+  {
+   "ts": "2026-12-14T08:36:03+01:00",
+   "artist": "Everything But the Girl",
+   "track": "Good Cop Bad Cop",
+   "album": "Walking Wounded"
+  },
+  {
+   "ts": "2026-12-14T08:32:35+01:00",
+   "artist": "Everything But the Girl",
+   "track": "Mirrorball",
+   "album": "Walking Wounded"
+  },
+  {
+   "ts": "2026-12-14T08:28:05+01:00",
+   "artist": "Everything But the Girl",
+   "track": "Big Deal",
+   "album": "Walking Wounded"
+  },
+  {
+   "ts": "2026-12-14T08:23:31+01:00",
+   "artist": "Everything But the Girl",
+   "track": "Flipside",
+   "album": "Walking Wounded"
+  },
+  {
+   "ts": "2026-12-14T08:17:26+01:00",
+   "artist": "Everything But the Girl",
+   "track": "Walking Wounded",
+   "album": "Walking Wounded"
+  },
+  {
+   "ts": "2026-12-14T08:13:36+01:00",
+   "artist": "Everything But the Girl",
+   "track": "The Heart Remains a Child",
+   "album": "Walking Wounded"
+  },
+  {
+   "ts": "2026-12-14T08:08:57+01:00",
+   "artist": "Everything But the Girl",
+   "track": "Single",
+   "album": "Walking Wounded"
+  },
+  {
+   "ts": "2026-12-14T08:04:20+01:00",
+   "artist": "Everything But the Girl",
+   "track": "Wrong",
+   "album": "Walking Wounded"
+  },
+  {
+   "ts": "2026-12-14T07:58:50+01:00",
+   "artist": "Everything But the Girl",
+   "track": "Before Today",
+   "album": "Walking Wounded"
+  },
   {
    "ts": "2026-12-13T22:52:27+01:00",
    "artist": "Norah Jones",
@@ -1790,78 +1760,6 @@
    "artist": "Enya",
    "track": "Amarantine",
    "album": "Amarantine"
-  },
-  {
-   "ts": "2026-12-13T20:55:56+01:00",
-   "artist": "Enya",
-   "track": "Less Than a Pearl",
-   "album": "Amarantine"
-  },
-  {
-   "ts": "2026-12-13T20:52:36+01:00",
-   "artist": "Enya",
-   "track": "To Go Beyond (II)",
-   "album": "The Celts"
-  },
-  {
-   "ts": "2026-12-13T20:50:16+01:00",
-   "artist": "Enya",
-   "track": "Dan Y Dŵr",
-   "album": "The Celts"
-  },
-  {
-   "ts": "2026-12-13T20:48:36+01:00",
-   "artist": "Enya",
-   "track": "Bard Dance",
-   "album": "The Celts"
-  },
-  {
-   "ts": "2026-12-13T20:43:56+01:00",
-   "artist": "Enya",
-   "track": "Boadicea",
-   "album": "The Celts"
-  },
-  {
-   "ts": "2026-12-13T20:40:36+01:00",
-   "artist": "Enya",
-   "track": "Portrait (Out of the Blue)",
-   "album": "The Celts"
-  },
-  {
-   "ts": "2026-12-13T20:36:46+01:00",
-   "artist": "Enya",
-   "track": "Triad: St. Patrick / Cú Chulainn / Oisin",
-   "album": "The Celts"
-  },
-  {
-   "ts": "2026-12-13T20:33:46+01:00",
-   "artist": "Enya",
-   "track": "Epona",
-   "album": "The Celts"
-  },
-  {
-   "ts": "2026-12-13T20:31:26+01:00",
-   "artist": "Enya",
-   "track": "Fairytale",
-   "album": "The Celts"
-  },
-  {
-   "ts": "2026-12-13T20:29:15+01:00",
-   "artist": "Enya",
-   "track": "To Go Beyond (I)",
-   "album": "The Celts"
-  },
-  {
-   "ts": "2026-12-13T20:27:05+01:00",
-   "artist": "Enya",
-   "track": "The Sun in the Stream",
-   "album": "The Celts"
-  },
-  {
-   "ts": "2026-12-13T20:24:45+01:00",
-   "artist": "Enya",
-   "track": "Deireadh an Tuath",
-   "album": "The Celts"
   }
  ],
  "kast": {

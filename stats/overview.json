@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T08:13:20+00:00",
- "data_until": "2026-12-13T21:52:27+00:00",
+ "generated_at": "2026-12-14T20:34:27+00:00",
+ "data_until": "2026-12-14T09:28:08+00:00",
  "asof": "2026-12-14",
  "months": [
   {
@@ -1059,7 +1059,7 @@
   },
   {
    "name": "Röyksopp",
-   "n": 3128
+   "n": 3129
   },
   {
    "name": "Daft Punk",
@@ -1140,10 +1140,6 @@
    "n": 59
   },
   {
-   "name": "Enya",
-   "n": 53
-  },
-  {
    "name": "Koji Kondo",
    "n": 47
   },
@@ -1174,6 +1170,10 @@
   {
    "name": "Michiel Borstlap",
    "n": 30
+  },
+  {
+   "name": "Mick Gordon",
+   "n": 29
   }
  ],
  "top30d_period": {
