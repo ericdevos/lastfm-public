@@ -1,55 +1,55 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T14:48:21+00:00",
-  "date": "2026-12-13",
-  "date_nl": "zondag 13 december 2026",
-  "mail_date": "2026-12-14",
-  "data_until": "2026-12-14T09:28:08+00:00",
+  "generated_at": "2026-12-15T02:36:42+00:00",
+  "date": "2026-12-14",
+  "date_nl": "maandag 14 december 2026",
+  "mail_date": "2026-12-15",
+  "data_until": "2026-12-14T21:40:10+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 97,
+    "plays": 96,
     "avg_year": 77,
     "year": 2026,
     "verdict": "boven",
-    "line": "Gisteren: 97 nummers — boven je daggemiddelde van 2026 (77)."
+    "line": "Gisteren: 96 nummers — boven je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds januari 2022 weer Ani (2× gisteren)."
+      "text": "Voor het eerst sinds juli 2021 weer J Balvin (1× gisteren)."
     },
     {
-      "type": "new",
-      "label": "Nieuwe aanwinst",
-      "text": "Je nieuwe aanwinst Enya – The Celts (CD Album Reissue Remastered, binnen sinds 13 december) draaide je gisteren 15×."
+      "type": "milestone",
+      "label": "Mijlpaal",
+      "text": "Skrillex ging gisteren over de 250 plays (nu 252, eerst gehoord in augustus 2011)."
     },
     {
-      "type": "discoveries",
-      "label": "Ontdekkingen",
-      "text": "23 artiesten hoorde je gisteren voor het eerst, o.a. kev sheridan, Sleep Advisor, The Nature Within."
+      "type": "shelf",
+      "label": "Kast × luisteren",
+      "text": "Editors – The Back Room (CD Album) staat al sinds minstens 2024 in je kast; gisteren 10 nummers van gedraaid."
     }
   ],
   "tip": {
-    "date": "2026-12-14",
-    "faded_line": "Pennywise – About Time — 194× gedraaid, piek in 2019, laatst op 5 april 2025.",
+    "date": "2026-12-15",
+    "faded_line": "Junior Boys – Begone Dull Care — 182× gedraaid, piek in 2009, laatst op 18 juni 2025.",
     "faded": {
       "type": "album",
-      "artist": "Pennywise",
-      "album": "About Time",
-      "plays": 194,
-      "peak_year": 2019,
-      "last_played": "2025-04-05",
-      "rank": 271,
+      "artist": "Junior Boys",
+      "album": "Begone Dull Care",
+      "plays": 182,
+      "peak_year": 2009,
+      "last_played": "2025-06-18",
+      "rank": 293,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Acda en de Munnik – Trilogie (2002, cd), nog nooit gedraaid.",
+    "kast_line": "Jimi Hendrix – The Jimi Hendrix Concerts (1982, vinyl), nog nooit gedraaid.",
     "followup_line": "De tip van 6 december heb je opgevolgd: Paco de Lucía – La Búsqueda (1×).",
     "stats": {
-      "given": 51,
+      "given": 52,
       "followed": 20
     }
   },
@@ -58,55 +58,39 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "The Cool Quest",
-          "total": 166,
-          "year": "2014"
-        },
-        {
-          "type": "comeback",
-          "name": "Beef",
-          "gapDays": 566,
-          "since": "2023-05-28",
-          "plays": 10,
-          "before": 558,
-          "year": "2024"
-        },
-        {
-          "type": "m-track",
-          "artist": "The Police",
-          "title": "Message in a Bottle",
-          "n": 50,
-          "year": "2025"
-        },
-        {
-          "type": "repeat",
-          "artist": "Ezra Collective",
-          "title": "The Herald",
-          "n": 3,
-          "year": "2024"
-        },
-        {
-          "type": "first-track",
-          "artist": "Pearl Jam",
-          "title": "Porch",
-          "total": 64,
+          "name": "Mariah Carey",
+          "total": 326,
           "year": "2005"
         },
         {
+          "type": "m-track",
+          "artist": "The Cure",
+          "title": "Boys Don't Cry",
+          "n": 100,
+          "year": "2025"
+        },
+        {
+          "type": "first-track",
+          "artist": "Benjamin Francis Leftwich",
+          "title": "Shine",
+          "total": 55,
+          "year": "2013"
+        },
+        {
           "type": "busiest",
-          "year": "2024",
-          "plays": 163,
+          "year": "2012",
+          "plays": 129,
           "top": {
-            "name": "Beastie Boys",
-            "plays": 14
+            "name": "John Legend",
+            "plays": 13
           }
         },
         {
           "type": "quietest",
-          "year": "2016",
-          "plays": 3,
+          "year": "2005",
+          "plays": 7,
           "top": {
-            "name": "Muse",
+            "name": "Chatman",
             "plays": 1
           }
         }
@@ -114,186 +98,173 @@
       "years": [
         {
           "year": "2025",
-          "plays": 51,
+          "plays": 61,
           "top": {
-            "name": "Simon & Garfunkel",
-            "plays": 17
+            "name": "Joep Beving",
+            "plays": 31
           }
         },
         {
           "year": "2024",
-          "plays": 163,
+          "plays": 81,
           "top": {
-            "name": "Beastie Boys",
-            "plays": 14
+            "name": "Trijntje Oosterhuis",
+            "plays": 15
           }
         },
         {
           "year": "2023",
-          "plays": 62,
+          "plays": 75,
           "top": {
-            "name": "Acda en de Munnik",
-            "plays": 18
+            "name": "Shy FX",
+            "plays": 10
           }
         },
         {
           "year": "2022",
-          "plays": 121,
+          "plays": 78,
           "top": {
-            "name": "The Midnight",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2021",
-          "plays": 21,
-          "top": {
-            "name": "Blood Red Shoes",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2020",
-          "plays": 72,
-          "top": {
-            "name": "Kyle Dixon & Michael Stein",
-            "plays": 38
-          }
-        },
-        {
-          "year": "2019",
-          "plays": 46,
-          "top": {
-            "name": "Spinvis",
-            "plays": 2
-          }
-        },
-        {
-          "year": "2018",
-          "plays": 6,
-          "top": {
-            "name": "Netsky",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2017",
-          "plays": 55,
-          "top": {
-            "name": "Austin Wintory",
-            "plays": 18
-          }
-        },
-        {
-          "year": "2016",
-          "plays": 3,
-          "top": {
-            "name": "Muse",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2015",
-          "plays": 12,
-          "top": {
-            "name": "Trentemøller",
-            "plays": 6
-          }
-        },
-        {
-          "year": "2014",
-          "plays": 99,
-          "top": {
-            "name": "The Cool Quest",
+            "name": "Aphex Twin",
             "plays": 13
           }
         },
         {
-          "year": "2013",
-          "plays": 111,
+          "year": "2021",
+          "plays": 69,
           "top": {
-            "name": "AlunaGeorge",
-            "plays": 19
+            "name": "Be Svendsen",
+            "plays": 8
           }
         },
         {
-          "year": "2012",
-          "plays": 12,
+          "year": "2020",
+          "plays": 115,
           "top": {
-            "name": "Supperclub",
+            "name": "Beastie Boys",
+            "plays": 27
+          }
+        },
+        {
+          "year": "2019",
+          "plays": 56,
+          "top": {
+            "name": "The Police",
+            "plays": 4
+          }
+        },
+        {
+          "year": "2018",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2017",
+          "plays": 34,
+          "top": {
+            "name": "Marek Hemmann",
+            "plays": 7
+          }
+        },
+        {
+          "year": "2016",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2015",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2014",
+          "plays": 34,
+          "top": {
+            "name": "MisterWives",
             "plays": 2
           }
         },
         {
-          "year": "2011",
-          "plays": 56,
+          "year": "2013",
+          "plays": 63,
           "top": {
-            "name": "The Beatles",
-            "plays": 18
+            "name": "Fleetwood Mac",
+            "plays": 16
+          }
+        },
+        {
+          "year": "2012",
+          "plays": 129,
+          "top": {
+            "name": "John Legend",
+            "plays": 13
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 30,
+          "top": {
+            "name": "Jungle by Night",
+            "plays": 10
           }
         },
         {
           "year": "2010",
-          "plays": 72,
+          "plays": 33,
           "top": {
-            "name": "Daft Punk",
-            "plays": 20
+            "name": "Gotan Project",
+            "plays": 11
           }
         },
         {
           "year": "2009",
-          "plays": 101,
+          "plays": 8,
           "top": {
-            "name": "Daniel Ward-Murphy",
-            "plays": 15
+            "name": "Metallica",
+            "plays": 7
           }
         },
         {
           "year": "2008",
-          "plays": 111,
+          "plays": 81,
           "top": {
-            "name": "Simon & Garfunkel",
-            "plays": 23
+            "name": "U2",
+            "plays": 17
           }
         },
         {
           "year": "2007",
-          "plays": 52,
-          "top": {
-            "name": "Digitalism",
-            "plays": 15
-          }
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2006",
-          "plays": 58,
+          "plays": 59,
           "top": {
-            "name": "The Police",
-            "plays": 18
+            "name": "Relax",
+            "plays": 16
           }
         },
         {
           "year": "2005",
-          "plays": 36,
+          "plays": 7,
           "top": {
-            "name": "Pearl Jam",
-            "plays": 11
+            "name": "Chatman",
+            "plays": 1
           }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Acda en de Munnik",
-      "Austin Wintory",
       "Beastie Boys",
-      "Beef",
-      "Daft Punk",
-      "Daniel Ward-Murphy",
-      "Pearl Jam",
-      "Simon & Garfunkel",
-      "Spinvis",
-      "The Beatles",
-      "The Police"
+      "Fleetwood Mac",
+      "Gotan Project",
+      "John Legend",
+      "Mariah Carey",
+      "Metallica",
+      "Relax",
+      "The Police",
+      "Trijntje Oosterhuis",
+      "U2"
     ],
     "discogs": []
   }
