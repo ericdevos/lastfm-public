@@ -1,55 +1,54 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T19:48:02+00:00",
-  "date": "2026-12-14",
-  "date_nl": "maandag 14 december 2026",
-  "mail_date": "2026-12-15",
-  "data_until": "2026-12-15T15:33:30+00:00",
+  "generated_at": "2026-12-15T23:46:11+00:00",
+  "date": "2026-12-15",
+  "date_nl": "dinsdag 15 december 2026",
+  "mail_date": "2026-12-16",
+  "data_until": "2026-12-15T22:03:58+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 96,
+    "plays": 59,
     "avg_year": 77,
     "year": 2026,
-    "verdict": "boven",
-    "line": "Gisteren: 96 nummers — boven je daggemiddelde van 2026 (77)."
+    "verdict": "onder",
+    "line": "Gisteren: 59 nummers — onder je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds juli 2021 weer J Balvin (1× gisteren)."
+      "text": "Voor het eerst sinds mei 2021 weer Lady A (1× gisteren)."
+    },
+    {
+      "type": "new",
+      "label": "Nieuwe aanwinst",
+      "text": "Je nieuwe aanwinst Enya – Watermark (CD Album, binnen sinds 13 december) draaide je gisteren 11×."
     },
     {
       "type": "milestone",
       "label": "Mijlpaal",
-      "text": "Skrillex ging gisteren over de 250 plays (nu 252, eerst gehoord in augustus 2011)."
-    },
-    {
-      "type": "shelf",
-      "label": "Kast × luisteren",
-      "text": "Editors – The Back Room (CD Album) staat al sinds minstens 2024 in je kast; gisteren 10 nummers van gedraaid."
+      "text": "Linkin Park ging gisteren over de 500 plays (nu 500, eerst gehoord in maart 2005)."
     }
   ],
   "tip": {
-    "date": "2026-12-15",
-    "faded_line": "Junior Boys – Begone Dull Care — 182× gedraaid, piek in 2009, laatst op 18 juni 2025.",
+    "date": "2026-12-16",
+    "faded_line": "Elton John – Aïda (Original Dutch Cast) — 177× gedraaid, piek in 2010, laatst op 9 december 2023.",
     "faded": {
       "type": "album",
-      "artist": "Junior Boys",
-      "album": "Begone Dull Care",
-      "plays": 182,
-      "peak_year": 2009,
-      "last_played": "2025-06-18",
-      "rank": 293,
+      "artist": "Elton John",
+      "album": "Aïda (Original Dutch Cast)",
+      "plays": 177,
+      "peak_year": 2010,
+      "last_played": "2023-12-09",
+      "rank": 306,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Jimi Hendrix – The Jimi Hendrix Concerts (1982, vinyl), nog nooit gedraaid.",
-    "followup_line": "De tip van 6 december heb je opgevolgd: Paco de Lucía – La Búsqueda (1×).",
+    "kast_line": "Flavium – Against The Grain (1982, vinyl), nog nooit gedraaid.",
     "stats": {
-      "given": 52,
+      "given": 53,
       "followed": 20
     }
   },
@@ -58,213 +57,228 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Mariah Carey",
-          "total": 326,
+          "name": "Yann Tiersen",
+          "total": 1562,
           "year": "2005"
         },
         {
           "type": "m-track",
-          "artist": "The Cure",
-          "title": "Boys Don't Cry",
-          "n": 100,
+          "artist": "Bonobo",
+          "title": "Kong",
+          "n": 50,
           "year": "2025"
         },
         {
           "type": "first-track",
-          "artist": "Benjamin Francis Leftwich",
-          "title": "Shine",
-          "total": 55,
-          "year": "2013"
+          "artist": "Yann Tiersen",
+          "title": "Comptine d'un autre été, L'Après-midi",
+          "total": 88,
+          "year": "2005"
         },
         {
           "type": "busiest",
-          "year": "2012",
-          "plays": 129,
+          "year": "2017",
+          "plays": 108,
           "top": {
-            "name": "John Legend",
-            "plays": 13
+            "name": "Hamilton",
+            "plays": 2
           }
         },
         {
           "type": "quietest",
-          "year": "2005",
-          "plays": 7,
+          "year": "2006",
+          "plays": 4,
           "top": {
-            "name": "Chatman",
-            "plays": 1
+            "name": "Wir sind Helden",
+            "plays": 3
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 61,
+          "plays": 54,
           "top": {
-            "name": "Joep Beving",
-            "plays": 31
+            "name": "Antonio Vivaldi",
+            "plays": 12
           }
         },
         {
           "year": "2024",
-          "plays": 81,
+          "plays": 23,
           "top": {
-            "name": "Trijntje Oosterhuis",
-            "plays": 15
+            "name": "Röyksopp",
+            "plays": 22
           }
         },
         {
           "year": "2023",
-          "plays": 75,
+          "plays": 82,
           "top": {
-            "name": "Shy FX",
-            "plays": 10
+            "name": "The Beatles",
+            "plays": 13
           }
         },
         {
           "year": "2022",
-          "plays": 78,
+          "plays": 91,
           "top": {
-            "name": "Aphex Twin",
-            "plays": 13
+            "name": "Fred again..",
+            "plays": 33
           }
         },
         {
           "year": "2021",
-          "plays": 69,
+          "plays": 52,
           "top": {
-            "name": "Be Svendsen",
-            "plays": 8
-          }
-        },
-        {
-          "year": "2020",
-          "plays": 115,
-          "top": {
-            "name": "Beastie Boys",
-            "plays": 27
-          }
-        },
-        {
-          "year": "2019",
-          "plays": 56,
-          "top": {
-            "name": "The Police",
-            "plays": 4
-          }
-        },
-        {
-          "year": "2018",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2017",
-          "plays": 34,
-          "top": {
-            "name": "Marek Hemmann",
-            "plays": 7
-          }
-        },
-        {
-          "year": "2016",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2015",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2014",
-          "plays": 34,
-          "top": {
-            "name": "MisterWives",
+            "name": "Christian Löffler",
             "plays": 2
           }
         },
         {
-          "year": "2013",
-          "plays": 63,
+          "year": "2020",
+          "plays": 36,
           "top": {
-            "name": "Fleetwood Mac",
-            "plays": 16
+            "name": "Elise Trouw",
+            "plays": 14
           }
         },
         {
-          "year": "2012",
-          "plays": 129,
+          "year": "2019",
+          "plays": 61,
           "top": {
-            "name": "John Legend",
-            "plays": 13
+            "name": "Placebo",
+            "plays": 41
           }
         },
         {
-          "year": "2011",
-          "plays": 30,
+          "year": "2018",
+          "plays": 28,
           "top": {
-            "name": "Jungle by Night",
-            "plays": 10
+            "name": "Fat Freddy's Drop",
+            "plays": 8
           }
         },
         {
-          "year": "2010",
-          "plays": 33,
+          "year": "2017",
+          "plays": 108,
           "top": {
-            "name": "Gotan Project",
+            "name": "Hamilton",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2016",
+          "plays": 6,
+          "top": {
+            "name": "The Kooks",
+            "plays": 1
+          }
+        },
+        {
+          "year": "2015",
+          "plays": 20,
+          "top": {
+            "name": "Stephan Bodzin",
             "plays": 11
           }
         },
         {
-          "year": "2009",
-          "plays": 8,
+          "year": "2014",
+          "plays": 63,
           "top": {
-            "name": "Metallica",
-            "plays": 7
+            "name": "Relax",
+            "plays": 3
+          }
+        },
+        {
+          "year": "2013",
+          "plays": 11,
+          "top": {
+            "name": "UNKLE",
+            "plays": 1
+          }
+        },
+        {
+          "year": "2012",
+          "plays": 63,
+          "top": {
+            "name": "Trijntje Oosterhuis",
+            "plays": 14
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 65,
+          "top": {
+            "name": "Up, Bustle & Out",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2010",
+          "plays": 40,
+          "top": {
+            "name": "Sarah Connor",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 12,
+          "top": {
+            "name": "Little Boots",
+            "plays": 12
           }
         },
         {
           "year": "2008",
-          "plays": 81,
+          "plays": 45,
           "top": {
-            "name": "U2",
-            "plays": 17
+            "name": "Beck",
+            "plays": 14
           }
         },
         {
           "year": "2007",
-          "plays": 0,
-          "top": null
+          "plays": 11,
+          "top": {
+            "name": "Charlie Dée",
+            "plays": 6
+          }
         },
         {
           "year": "2006",
-          "plays": 59,
+          "plays": 4,
           "top": {
-            "name": "Relax",
-            "plays": 16
+            "name": "Wir sind Helden",
+            "plays": 3
           }
         },
         {
           "year": "2005",
-          "plays": 7,
+          "plays": 27,
           "top": {
-            "name": "Chatman",
-            "plays": 1
+            "name": "Yann Tiersen",
+            "plays": 15
           }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Beastie Boys",
-      "Fleetwood Mac",
-      "Gotan Project",
-      "John Legend",
-      "Mariah Carey",
-      "Metallica",
+      "Beck",
+      "Bonobo",
+      "Fat Freddy's Drop",
+      "Fred again..",
+      "Placebo",
       "Relax",
-      "The Police",
+      "Röyksopp",
+      "The Beatles",
+      "The Kooks",
       "Trijntje Oosterhuis",
-      "U2"
+      "UNKLE",
+      "Wir Sind Helden",
+      "Yann Tiersen"
     ],
     "discogs": []
   }
