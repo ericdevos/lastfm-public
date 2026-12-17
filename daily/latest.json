@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T21:22:53+00:00",
-  "date": "2026-12-15",
-  "date_nl": "dinsdag 15 december 2026",
-  "mail_date": "2026-12-16",
+  "generated_at": "2026-12-17T01:55:17+00:00",
+  "date": "2026-12-16",
+  "date_nl": "woensdag 16 december 2026",
+  "mail_date": "2026-12-17",
   "data_until": "2026-12-16T20:40:53+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 59,
+    "plays": 100,
     "avg_year": 77,
     "year": 2026,
-    "verdict": "onder",
-    "line": "Gisteren: 59 nummers — onder je daggemiddelde van 2026 (77)."
+    "verdict": "boven",
+    "line": "Gisteren: 100 nummers — boven je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds mei 2021 weer Lady A (1× gisteren)."
+      "text": "Voor het eerst sinds februari 2023 weer Jake Shimabukuro (1× gisteren)."
     },
     {
-      "type": "new",
-      "label": "Nieuwe aanwinst",
-      "text": "Je nieuwe aanwinst Enya – Watermark (CD Album, binnen sinds 13 december) draaide je gisteren 11×."
+      "type": "discoveries",
+      "label": "Ontdekkingen",
+      "text": "5 artiesten hoorde je gisteren voor het eerst, o.a. Eunike Tanzil, Ashley Jackson, Anthony Jacobus."
     },
     {
-      "type": "milestone",
-      "label": "Mijlpaal",
-      "text": "Linkin Park ging gisteren over de 500 plays (nu 500, eerst gehoord in maart 2005)."
+      "type": "shelf",
+      "label": "Kast × luisteren",
+      "text": "Röyksopp – The Inevitable End (CD Album / CD EP) staat al sinds oktober 2024 in je kast; gisteren 8 nummers van gedraaid."
     }
   ],
   "tip": {
-    "date": "2026-12-16",
-    "faded_line": "Elton John – Aïda (Original Dutch Cast) — 177× gedraaid, piek in 2010, laatst op 9 december 2023.",
+    "date": "2026-12-17",
+    "faded_line": "Michael McCann – Deus Ex: Human Revolution \"Original Soundtrack\" — 177× gedraaid, piek in 2018, laatst op 12 december 2018.",
     "faded": {
       "type": "album",
-      "artist": "Elton John",
-      "album": "Aïda (Original Dutch Cast)",
+      "artist": "Michael McCann",
+      "album": "Deus Ex: Human Revolution \"Original Soundtrack\"",
       "plays": 177,
-      "peak_year": 2010,
-      "last_played": "2023-12-09",
-      "rank": 306,
+      "peak_year": 2018,
+      "last_played": "2018-12-12",
+      "rank": 307,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Flavium – Against The Grain (1982, vinyl), nog nooit gedraaid.",
+    "kast_line": "London Symphony Orchestra – Tommy (1972, vinyl), nog nooit gedraaid.",
     "stats": {
-      "given": 53,
+      "given": 54,
       "followed": 20
     }
   },
@@ -56,229 +56,218 @@
     "lastfm": {
       "highlights": [
         {
-          "type": "first-artist",
-          "name": "Yann Tiersen",
-          "total": 1562,
-          "year": "2005"
+          "type": "m-track",
+          "artist": "Paolo Nutini",
+          "title": "Last Request",
+          "n": 50,
+          "year": "2019"
         },
         {
-          "type": "m-track",
-          "artist": "Bonobo",
-          "title": "Kong",
-          "n": 50,
-          "year": "2025"
+          "type": "repeat",
+          "artist": "Röyksopp",
+          "title": "Beacons",
+          "n": 3,
+          "year": "2024"
         },
         {
           "type": "first-track",
-          "artist": "Yann Tiersen",
-          "title": "Comptine d'un autre été, L'Après-midi",
-          "total": 88,
-          "year": "2005"
+          "artist": "Daft Punk",
+          "title": "Around the World / Harder Better Faster Stronger",
+          "total": 33,
+          "year": "2010"
         },
         {
           "type": "busiest",
-          "year": "2017",
-          "plays": 108,
+          "year": "2024",
+          "plays": 173,
           "top": {
-            "name": "Hamilton",
-            "plays": 2
+            "name": "Röyksopp",
+            "plays": 50
           }
         },
         {
           "type": "quietest",
-          "year": "2006",
-          "plays": 4,
+          "year": "2011",
+          "plays": 8,
           "top": {
-            "name": "Wir sind Helden",
-            "plays": 3
+            "name": "Dire Straits",
+            "plays": 8
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 54,
+          "plays": 101,
           "top": {
-            "name": "Antonio Vivaldi",
-            "plays": 12
+            "name": "Pink Floyd",
+            "plays": 10
           }
         },
         {
           "year": "2024",
-          "plays": 23,
+          "plays": 173,
           "top": {
             "name": "Röyksopp",
-            "plays": 22
+            "plays": 50
           }
         },
         {
           "year": "2023",
-          "plays": 82,
+          "plays": 59,
           "top": {
-            "name": "The Beatles",
-            "plays": 13
+            "name": "Audio Bullys",
+            "plays": 5
           }
         },
         {
           "year": "2022",
-          "plays": 91,
+          "plays": 43,
           "top": {
-            "name": "Fred again..",
-            "plays": 33
+            "name": "Wicked Jazz Sounds Band",
+            "plays": 14
           }
         },
         {
           "year": "2021",
-          "plays": 52,
+          "plays": 21,
           "top": {
-            "name": "Christian Löffler",
+            "name": "The Jackson 5",
             "plays": 2
           }
         },
         {
           "year": "2020",
-          "plays": 36,
+          "plays": 72,
           "top": {
-            "name": "Elise Trouw",
-            "plays": 14
+            "name": "Kölsch",
+            "plays": 13
           }
         },
         {
           "year": "2019",
-          "plays": 61,
+          "plays": 76,
           "top": {
-            "name": "Placebo",
-            "plays": 41
+            "name": "The Cure",
+            "plays": 18
           }
         },
         {
           "year": "2018",
-          "plays": 28,
+          "plays": 72,
           "top": {
-            "name": "Fat Freddy's Drop",
-            "plays": 8
+            "name": "$hirak",
+            "plays": 2
           }
         },
         {
           "year": "2017",
-          "plays": 108,
+          "plays": 21,
           "top": {
-            "name": "Hamilton",
+            "name": "John Denver",
             "plays": 2
           }
         },
         {
           "year": "2016",
-          "plays": 6,
-          "top": {
-            "name": "The Kooks",
-            "plays": 1
-          }
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2015",
-          "plays": 20,
+          "plays": 14,
           "top": {
-            "name": "Stephan Bodzin",
-            "plays": 11
+            "name": "Booka Shade",
+            "plays": 13
           }
         },
         {
           "year": "2014",
-          "plays": 63,
+          "plays": 85,
           "top": {
-            "name": "Relax",
-            "plays": 3
+            "name": "Greg Edmonson",
+            "plays": 20
           }
         },
         {
           "year": "2013",
-          "plays": 11,
+          "plays": 32,
           "top": {
-            "name": "UNKLE",
-            "plays": 1
+            "name": "Röyksopp",
+            "plays": 2
           }
         },
         {
           "year": "2012",
-          "plays": 63,
+          "plays": 9,
           "top": {
-            "name": "Trijntje Oosterhuis",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2011",
-          "plays": 65,
-          "top": {
-            "name": "Up, Bustle & Out",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 40,
-          "top": {
-            "name": "Sarah Connor",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 12,
-          "top": {
-            "name": "Little Boots",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 45,
-          "top": {
-            "name": "Beck",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2007",
-          "plays": 11,
-          "top": {
-            "name": "Charlie Dée",
+            "name": "Prodıgy",
             "plays": 6
           }
         },
         {
-          "year": "2006",
-          "plays": 4,
+          "year": "2011",
+          "plays": 8,
           "top": {
-            "name": "Wir sind Helden",
-            "plays": 3
+            "name": "Dire Straits",
+            "plays": 8
           }
         },
         {
-          "year": "2005",
-          "plays": 27,
+          "year": "2010",
+          "plays": 20,
           "top": {
-            "name": "Yann Tiersen",
-            "plays": 15
+            "name": "Daft Punk",
+            "plays": 13
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 77,
+          "top": {
+            "name": "The Beatles",
+            "plays": 29
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 104,
+          "top": {
+            "name": "Kettel",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 41,
+          "top": {
+            "name": "Timo Maas",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2006",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2005",
+          "plays": 25,
+          "top": {
+            "name": "Snoop Dogg",
+            "plays": 16
           }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Beck",
-      "Bonobo",
-      "Fat Freddy's Drop",
-      "Fred again..",
-      "Placebo",
-      "Relax",
+      "Audio Bullys",
+      "Daft Punk",
+      "Dire Straits",
+      "Paolo Nutini",
+      "Pink Floyd",
       "Röyksopp",
-      "The Beatles",
-      "The Kooks",
-      "Trijntje Oosterhuis",
-      "UNKLE",
-      "Wir Sind Helden",
-      "Yann Tiersen"
+      "The Beatles"
     ],
     "discogs": []
   }
