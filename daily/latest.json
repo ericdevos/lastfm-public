@@ -1,55 +1,55 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T13:18:40+00:00",
-  "date": "2026-12-17",
-  "date_nl": "donderdag 17 december 2026",
-  "mail_date": "2026-12-18",
-  "data_until": "2026-12-18T13:06:14+00:00",
+  "generated_at": "2026-12-19T00:53:08+00:00",
+  "date": "2026-12-18",
+  "date_nl": "vrijdag 18 december 2026",
+  "mail_date": "2026-12-19",
+  "data_until": "2026-12-18T22:13:54+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 41,
+    "plays": 119,
     "avg_year": 77,
     "year": 2026,
-    "verdict": "onder",
-    "line": "Gisteren: 41 nummers — onder je daggemiddelde van 2026 (77)."
+    "verdict": "boven",
+    "line": "Gisteren: 119 nummers — ruim boven je daggemiddelde van 2026 (77; +55%)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds januari 2022 weer Cuby & The Blizzards (1× gisteren)."
+      "text": "Voor het eerst sinds juni 2020 weer Vandenberg (1× gisteren)."
     },
     {
-      "type": "top",
-      "label": "Topper",
-      "text": "Korn was je topper met 6 nummers (vooral Korn); in totaal 172 plays sinds november 2008. Van Korn staat 1 plaat in je kast, maar Korn niet."
+      "type": "new",
+      "label": "Nieuwe aanwinst",
+      "text": "Je haalde onlangs Prince – Batman (Motion Picture Soundtrack) in huis (21 oktober); gisteren draaide je 2 nummers van Prince."
     },
     {
-      "type": "waiting",
-      "label": "Nog op de stapel",
-      "text": "Trijntje Oosterhuis, Amsterdam Sinfonietta, The Houdini's – Strange Fruit (CD Album, binnen sinds 13 december) wacht nog op zijn eerste draaibeurt."
+      "type": "discoveries",
+      "label": "Ontdekkingen",
+      "text": "5 artiesten hoorde je gisteren voor het eerst, o.a. Skid Row, Damn Yankees, Robby Valentine."
     }
   ],
   "tip": {
-    "date": "2026-12-18",
-    "faded_line": "Solar Fields – Mirror's Edge Original Videogame Score — 177× gedraaid, piek in 2015, laatst op 19 juni 2023.",
+    "date": "2026-12-19",
+    "faded_line": "Kyle Dixon & Michael Stein – Stranger Things 2 (Soundtrack from the Netflix Original Series) — 177× gedraaid, piek in 2021, laatst op 20 juni 2025.",
     "faded": {
       "type": "album",
-      "artist": "Solar Fields",
-      "album": "Mirror's Edge Original Videogame Score",
+      "artist": "Kyle Dixon & Michael Stein",
+      "album": "Stranger Things 2 (Soundtrack from the Netflix Original Series)",
       "plays": 177,
-      "peak_year": 2015,
-      "last_played": "2023-06-19",
-      "rank": 308,
+      "peak_year": 2021,
+      "last_played": "2025-06-20",
+      "rank": 310,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Guru – Guru's Jazzmatazz Streetsoul (2000, cd), nog nooit gedraaid.",
-    "followup_line": "De tip van 11 december heb je opgevolgd: The Script – The Script (1×).",
+    "kast_line": "The Who – Live At Leeds (1970, vinyl), nog nooit gedraaid.",
+    "followup_line": "De tip van 11 december heb je opgevolgd: The Script – The Script (2×).",
     "stats": {
-      "given": 55,
+      "given": 56,
       "followed": 21
     }
   },
@@ -58,286 +58,207 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Enya",
-          "total": 223,
-          "year": "2005"
+          "name": "Super Flu",
+          "total": 116,
+          "year": "2014"
         },
         {
           "type": "m-track",
-          "artist": "The Cinematic Orchestra",
-          "title": "Into You",
-          "n": 25,
-          "year": "2011"
-        },
-        {
-          "type": "kast",
-          "year": "2025",
-          "artist": "$olal",
-          "title": "The Moonshine Sessions",
-          "release_id": 1231609,
-          "medium": "CD",
-          "plays": 469,
-          "sameDay": 14
+          "artist": "Austin Wintory",
+          "title": "The Road of Trials",
+          "n": 50,
+          "year": "2024"
         },
         {
           "type": "busiest",
-          "year": "2024",
-          "plays": 210,
+          "year": "2018",
+          "plays": 85,
           "top": {
-            "name": "Portishead",
-            "plays": 11
+            "name": "Tomasz Kraal",
+            "plays": 3
           }
         },
         {
           "type": "quietest",
-          "year": "2005",
-          "plays": 4,
+          "year": "2012",
+          "plays": 1,
           "top": {
-            "name": "Enya",
-            "plays": 4
+            "name": "Prodıgy",
+            "plays": 1
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 42,
+          "plays": 71,
           "top": {
-            "name": "John Williams",
-            "plays": 15
+            "name": "Howard Shore",
+            "plays": 18
           }
         },
         {
           "year": "2024",
-          "plays": 210,
+          "plays": 27,
           "top": {
-            "name": "Portishead",
-            "plays": 11
+            "name": "Tosca",
+            "plays": 12
           }
         },
         {
           "year": "2023",
-          "plays": 100,
+          "plays": 78,
           "top": {
-            "name": "Beastie Boys",
-            "plays": 21
+            "name": "4TLR",
+            "plays": 17
           }
         },
         {
           "year": "2022",
-          "plays": 70,
+          "plays": 72,
           "top": {
-            "name": "The Beatles",
-            "plays": 30
+            "name": "Fred again..",
+            "plays": 11
           }
         },
         {
           "year": "2021",
-          "plays": 42,
+          "plays": 20,
           "top": {
-            "name": "Niju",
+            "name": "Skunk Anansie",
             "plays": 1
           }
         },
         {
           "year": "2020",
-          "plays": 72,
+          "plays": 13,
           "top": {
-            "name": "Kollektiv Turmstrasse",
-            "plays": 20
+            "name": "Fat Freddy's Drop",
+            "plays": 4
           }
         },
         {
           "year": "2019",
-          "plays": 39,
+          "plays": 82,
           "top": {
-            "name": "Roni Size / Reprazent",
-            "plays": 29
+            "name": "John Williams",
+            "plays": 19
           }
         },
         {
           "year": "2018",
-          "plays": 20,
+          "plays": 85,
           "top": {
-            "name": "Bicep",
-            "plays": 5
+            "name": "Tomasz Kraal",
+            "plays": 3
           }
         },
         {
           "year": "2017",
-          "plays": 12,
+          "plays": 9,
           "top": {
-            "name": "Tycho",
+            "name": "Boards of Canada",
             "plays": 1
           }
         },
         {
           "year": "2016",
-          "plays": 14,
+          "plays": 12,
           "top": {
-            "name": "CHVRCHES",
-            "plays": 2
+            "name": "Peals",
+            "plays": 6
           }
         },
         {
           "year": "2015",
-          "plays": 27,
-          "top": {
-            "name": "Mr. Oizo",
-            "plays": 13
-          }
-        },
-        {
-          "year": "2014",
-          "plays": 33,
-          "top": {
-            "name": "Roni Size / Reprazent",
-            "plays": 13
-          }
-        },
-        {
-          "year": "2013",
-          "plays": 29,
-          "top": {
-            "name": "Gesaffelstein",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2012",
           "plays": 0,
           "top": null
         },
         {
-          "year": "2011",
-          "plays": 91,
+          "year": "2014",
+          "plays": 36,
           "top": {
-            "name": "Madonna",
-            "plays": 17
+            "name": "Austin Wintory",
+            "plays": 18
+          }
+        },
+        {
+          "year": "2013",
+          "plays": 39,
+          "top": {
+            "name": "Kettel",
+            "plays": 21
+          }
+        },
+        {
+          "year": "2012",
+          "plays": 1,
+          "top": {
+            "name": "Prodıgy",
+            "plays": 1
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 27,
+          "top": {
+            "name": "Common",
+            "plays": 4
           }
         },
         {
           "year": "2010",
-          "plays": 75,
+          "plays": 77,
           "top": {
-            "name": "Daft Punk",
-            "plays": 9
+            "name": "Jacqueline Govaert",
+            "plays": 12
           }
         },
         {
           "year": "2009",
-          "plays": 37,
+          "plays": 8,
           "top": {
-            "name": "Moke",
-            "plays": 10
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 55,
-          "top": {
-            "name": "Life of Agony",
+            "name": "Junior Boys",
             "plays": 8
           }
         },
         {
-          "year": "2007",
-          "plays": 71,
+          "year": "2008",
+          "plays": 22,
           "top": {
-            "name": "Buena Vista Social Club",
-            "plays": 15
+            "name": "Life of Agony",
+            "plays": 7
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 37,
+          "top": {
+            "name": "DANGERDOOM",
+            "plays": 14
           }
         },
         {
           "year": "2006",
-          "plays": 23,
-          "top": {
-            "name": "Fun Lovin' Criminals",
-            "plays": 11
-          }
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2005",
-          "plays": 4,
-          "top": {
-            "name": "Enya",
-            "plays": 4
-          }
+          "plays": 0,
+          "top": null
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "$olal",
-      "Beastie Boys",
-      "Buena Vista Social Club",
-      "Daft Punk",
-      "Enya",
-      "Fun Lovin' Criminals",
+      "Austin Wintory",
+      "Fat Freddy's Drop",
+      "Fred again..",
+      "Howard Shore",
       "John Williams",
-      "Madonna",
-      "Moke",
-      "Mr. Oizo",
-      "Portishead",
-      "Roni Size / Reprazent",
-      "The Beatles"
+      "Skunk Anansie",
+      "Tosca"
     ],
-    "discogs": [
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam The Beatles – Live At The BBC (1994, CD Album Remastered Mono) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Gotan Project – Lunático (2006, CD Album Stereo) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam $olal – The Moonshine Sessions (2007, CD Album / DVD Limited Edition) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam John Williams – Jurassic Park (Music From The Original Motion Picture Soundtrack) (1993, CD Album) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Gare Du Nord – Love For Lunch (2009, CD Album) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Trijntje Oosterhuis – This Is The Season (2010, CD Album) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Jay-Z – The Black Album (2003, CD Album) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Bob Marley & The Wailers – Exodus (1977, CD Album Reissue Remastered) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam The Presidents Of The United States Of America – II (1996, CD Album Repress) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Stevie Wonder – Innervisions (1973, CD Album Reissue Remastered) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Various – Ibiza Lounge 3 (2003, CD Compilation) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Eels – Daisies Of The Galaxy (2000, CD Album) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Howard Shore – The Lord Of The Rings: The Fellowship Of The Ring (Original Motion Picture Soundtrack) (2001, CD Album Enhanced Reissue Stereo) in je collectie."
-      },
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Dire Straits – On The Night (1993, CD Album) in je collectie."
-      }
-    ]
+    "discogs": []
   }
 }
