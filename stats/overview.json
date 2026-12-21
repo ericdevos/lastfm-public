@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T20:34:27+00:00",
- "data_until": "2026-12-14T09:28:08+00:00",
- "asof": "2026-12-14",
+ "generated_at": "2026-12-21T06:20:49+00:00",
+ "data_until": "2026-12-21T06:18:49+00:00",
+ "asof": "2026-12-21",
  "months": [
   {
    "m": "2005-02",
@@ -1055,11 +1055,11 @@
  "top20": [
   {
    "name": "The Beatles",
-   "n": 3234
+   "n": 3238
   },
   {
    "name": "Röyksopp",
-   "n": 3129
+   "n": 3137
   },
   {
    "name": "Daft Punk",
@@ -1067,7 +1067,7 @@
   },
   {
    "name": "Beastie Boys",
-   "n": 2417
+   "n": 2418
   },
   {
    "name": "Jason Mraz",
@@ -1083,7 +1083,7 @@
   },
   {
    "name": "Bonobo",
-   "n": 1723
+   "n": 1724
   },
   {
    "name": "The xx",
@@ -1107,7 +1107,7 @@
   },
   {
    "name": "The Prodigy",
-   "n": 1434
+   "n": 1435
   },
   {
    "name": "John Mayer",
@@ -1115,11 +1115,11 @@
   },
   {
    "name": "Air",
-   "n": 1383
+   "n": 1384
   },
   {
    "name": "Tosca",
-   "n": 1353
+   "n": 1354
   },
   {
    "name": "Acda en de Munnik",
@@ -1136,48 +1136,48 @@
  ],
  "top30d": [
   {
-   "name": "Justin Hurwitz",
-   "n": 59
+   "name": "Norah Jones",
+   "n": 40
   },
   {
-   "name": "Koji Kondo",
-   "n": 47
+   "name": "Enya",
+   "n": 39
   },
   {
    "name": "Daft Punk",
-   "n": 36
-  },
-  {
-   "name": "Gustavo Santaolalla",
    "n": 33
   },
   {
-   "name": "MF DOOM",
+   "name": "Air",
    "n": 32
   },
   {
-   "name": "Air",
+   "name": "Gustavo Santaolalla",
+   "n": 31
+  },
+  {
+   "name": "MF DOOM",
    "n": 31
   },
   {
    "name": "John Mayer",
-   "n": 31
-  },
-  {
-   "name": "Joris de Man",
-   "n": 31
-  },
-  {
-   "name": "Michiel Borstlap",
-   "n": 30
+   "n": 29
   },
   {
    "name": "Mick Gordon",
    "n": 29
+  },
+  {
+   "name": "Röyksopp",
+   "n": 26
+  },
+  {
+   "name": "Goldmund",
+   "n": 25
   }
  ],
  "top30d_period": {
-  "from": "2026-11-14",
-  "to": "2026-12-13"
+  "from": "2026-11-21",
+  "to": "2026-12-20"
  }
 }
