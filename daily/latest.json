@@ -1,55 +1,54 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T19:34:23+00:00",
-  "date": "2026-12-19",
-  "date_nl": "zaterdag 19 december 2026",
-  "mail_date": "2026-12-20",
+  "generated_at": "2026-12-21T00:42:01+00:00",
+  "date": "2026-12-20",
+  "date_nl": "zondag 20 december 2026",
+  "mail_date": "2026-12-21",
   "data_until": "2026-12-20T19:16:50+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 103,
+    "plays": 53,
     "avg_year": 77,
     "year": 2026,
-    "verdict": "boven",
-    "line": "Gisteren: 103 nummers — boven je daggemiddelde van 2026 (77)."
+    "verdict": "onder",
+    "line": "Gisteren: 53 nummers — onder je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds januari 2020 weer Naaz (1× gisteren)."
+      "text": "Voor het eerst sinds februari 2025 weer Funki Porcini (1× gisteren)."
     },
     {
-      "type": "new",
-      "label": "Nieuwe aanwinst",
-      "text": "Je haalde onlangs Prince – Batman (Motion Picture Soundtrack) in huis (21 oktober); gisteren draaide je 1 nummers van Prince."
+      "type": "shelf",
+      "label": "Kast × luisteren",
+      "text": "$Olal – The Moonshine Sessions (CD Album / DVD Limited Edition) staat al sinds december 2025 in je kast; gisteren 19 nummers van gedraaid."
     },
     {
-      "type": "top",
-      "label": "Topper",
-      "text": "Jamiroquai was je topper met 5 nummers (vooral Synkronized); in totaal 472 plays sinds augustus 2006. Dat album staat ook in je kast."
+      "type": "waiting",
+      "label": "Nog op de stapel",
+      "text": "Various – Vicky Cristina Barcelona (Motion Picture Soundtrack) (CD Album, binnen sinds 19 december) wacht nog op zijn eerste draaibeurt."
     }
   ],
   "tip": {
-    "date": "2026-12-20",
-    "faded_line": "!!! – Myth Takes — 176× gedraaid, piek in 2008, laatst op 16 juli 2025.",
+    "date": "2026-12-21",
+    "faded_line": "Izmar – Aze2 (2003) — 174× gedraaid, piek in 2009, laatst op 13 augustus 2025, staat in je kast.",
     "faded": {
       "type": "album",
-      "artist": "!!!",
-      "album": "Myth Takes",
-      "plays": 176,
-      "peak_year": 2008,
-      "last_played": "2025-07-16",
-      "rank": 312,
-      "in_collection": false,
+      "artist": "Izmar",
+      "album": "Aze2",
+      "plays": 174,
+      "peak_year": 2009,
+      "last_played": "2025-08-13",
+      "rank": 317,
+      "in_collection": true,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "No Artist – Bos-, Tuin- En Weidevogels (1976, vinyl), nog nooit gedraaid.",
-    "followup_line": "De tip van 11 december heb je opgevolgd: The Script – The Script (2×).",
+    "kast_line": "Royal Philharmonic Orchestra – The Orchestral Tubular Bells (1975, cd), pas 2× gedraaid.",
     "stats": {
-      "given": 57,
+      "given": 58,
       "followed": 21
     }
   },
@@ -57,56 +56,47 @@
     "lastfm": {
       "highlights": [
         {
-          "type": "first-artist",
-          "name": "BSOD",
-          "total": 97,
-          "year": "2008"
+          "type": "round",
+          "n": 10000,
+          "artist": "The Prodigy",
+          "title": "G-Force (Energy Flow)",
+          "year": "2006"
         },
         {
-          "type": "comeback",
-          "name": "Monique Smit",
-          "gapDays": 1030,
-          "since": "2015-02-24",
-          "plays": 5,
-          "before": 70,
-          "year": "2017"
+          "type": "first-artist",
+          "name": "Christian Löffler",
+          "total": 530,
+          "year": "2015"
         },
         {
           "type": "m-track",
-          "artist": "Gavin James",
-          "title": "City of Stars",
+          "artist": "Elbow",
+          "title": "Weather to Fly",
           "n": 25,
-          "year": "2019"
-        },
-        {
-          "type": "repeat",
-          "artist": "Hermanos Gutiérrez",
-          "title": "Cerca De Ti",
-          "n": 4,
-          "year": "2024"
+          "year": "2012"
         },
         {
           "type": "first-track",
-          "artist": "BSOD",
-          "title": "Last Life (Original Mix)",
-          "total": 36,
-          "year": "2008"
+          "artist": "Four Tet",
+          "title": "Two Thousand And Seventeen",
+          "total": 51,
+          "year": "2017"
         },
         {
           "type": "busiest",
-          "year": "2024",
-          "plays": 140,
+          "year": "2025",
+          "plays": 112,
           "top": {
-            "name": "The Wiseguys",
-            "plays": 21
+            "name": "$Olal",
+            "plays": 20
           }
         },
         {
           "type": "quietest",
           "year": "2012",
-          "plays": 5,
+          "plays": 11,
           "top": {
-            "name": "Pete Philly & Perquisite",
+            "name": "Elbow",
             "plays": 1
           }
         }
@@ -114,155 +104,155 @@
       "years": [
         {
           "year": "2025",
-          "plays": 41,
+          "plays": 112,
           "top": {
-            "name": "Gotan Project",
-            "plays": 12
+            "name": "$Olal",
+            "plays": 20
           }
         },
         {
           "year": "2024",
-          "plays": 140,
+          "plays": 98,
           "top": {
-            "name": "The Wiseguys",
-            "plays": 21
+            "name": "Norah Jones",
+            "plays": 27
           }
         },
         {
           "year": "2023",
-          "plays": 56,
+          "plays": 35,
           "top": {
-            "name": "Yori Swart",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2022",
-          "plays": 57,
-          "top": {
-            "name": "Ferr",
-            "plays": 19
-          }
-        },
-        {
-          "year": "2021",
-          "plays": 96,
-          "top": {
-            "name": "Metrik",
-            "plays": 5
-          }
-        },
-        {
-          "year": "2020",
-          "plays": 34,
-          "top": {
-            "name": "The Brian Setzer Orchestra",
+            "name": "Delv!s",
             "plays": 1
           }
         },
         {
-          "year": "2019",
-          "plays": 58,
+          "year": "2022",
+          "plays": 103,
           "top": {
-            "name": "NOFX",
-            "plays": 18
+            "name": "Fred again..",
+            "plays": 42
           }
         },
         {
-          "year": "2018",
-          "plays": 31,
+          "year": "2021",
+          "plays": 40,
           "top": {
-            "name": "Max Richter",
+            "name": "Party Animals",
+            "plays": 1
+          }
+        },
+        {
+          "year": "2020",
+          "plays": 46,
+          "top": {
+            "name": "David Bowie",
             "plays": 2
           }
         },
         {
-          "year": "2017",
-          "plays": 62,
+          "year": "2019",
+          "plays": 49,
           "top": {
-            "name": "Monique Smit",
-            "plays": 5
+            "name": "Whitney Houston",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2018",
+          "plays": 25,
+          "top": {
+            "name": "Kate Bush",
+            "plays": 11
+          }
+        },
+        {
+          "year": "2017",
+          "plays": 97,
+          "top": {
+            "name": "Samuel Lindon",
+            "plays": 2
           }
         },
         {
           "year": "2016",
-          "plays": 30,
+          "plays": 16,
           "top": {
-            "name": "The Flashbulb",
-            "plays": 6
-          }
-        },
-        {
-          "year": "2015",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2014",
-          "plays": 5,
-          "top": {
-            "name": "Andrew Lloyd Webber",
+            "name": "Metallica",
             "plays": 3
           }
         },
         {
-          "year": "2013",
-          "plays": 26,
+          "year": "2015",
+          "plays": 36,
           "top": {
-            "name": "Michael Jackson",
-            "plays": 17
+            "name": "Alex Under",
+            "plays": 10
+          }
+        },
+        {
+          "year": "2014",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2013",
+          "plays": 17,
+          "top": {
+            "name": "The Corrs",
+            "plays": 11
           }
         },
         {
           "year": "2012",
-          "plays": 5,
+          "plays": 11,
           "top": {
-            "name": "Pete Philly & Perquisite",
+            "name": "Elbow",
             "plays": 1
           }
         },
         {
           "year": "2011",
-          "plays": 9,
+          "plays": 18,
           "top": {
-            "name": "Minilogue",
-            "plays": 7
+            "name": "deadmau5",
+            "plays": 10
           }
         },
         {
           "year": "2010",
-          "plays": 80,
-          "top": {
-            "name": "Claude‐Michel Schönberg",
-            "plays": 27
-          }
-        },
-        {
-          "year": "2009",
           "plays": 0,
           "top": null
         },
         {
-          "year": "2008",
-          "plays": 38,
+          "year": "2009",
+          "plays": 61,
           "top": {
-            "name": "Le Le",
-            "plays": 9
+            "name": "Green Day",
+            "plays": 15
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 13,
+          "top": {
+            "name": "BSOD",
+            "plays": 4
           }
         },
         {
           "year": "2007",
-          "plays": 111,
+          "plays": 48,
           "top": {
-            "name": "Deep Dish",
-            "plays": 14
+            "name": "Yann Tiersen",
+            "plays": 24
           }
         },
         {
           "year": "2006",
-          "plays": 90,
+          "plays": 92,
           "top": {
-            "name": "Damien Rice",
+            "name": "The Blue Aeroplanes",
             "plays": 12
           }
         },
@@ -274,15 +264,17 @@
       ]
     },
     "lastfm_artists_in_collection": [
-      "Damien Rice",
-      "Deep Dish",
-      "Gotan Project",
-      "Max Richter",
-      "Michael Jackson",
-      "NOFX",
-      "Pete Philly & Perquisite",
-      "The Wiseguys",
-      "Yori Swart"
+      "$olal",
+      "David Bowie",
+      "Elbow",
+      "Fred again..",
+      "Green Day",
+      "Metallica",
+      "Norah Jones",
+      "The Corrs",
+      "The Prodigy",
+      "Whitney Houston",
+      "Yann Tiersen"
     ],
     "discogs": []
   }
