@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T06:20:49+00:00",
- "data_until": "2026-12-21T06:18:49+00:00",
- "asof": "2026-12-21",
+ "generated_at": "2026-12-22T08:48:53+00:00",
+ "data_until": "2026-12-21T19:36:10+00:00",
+ "asof": "2026-12-22",
  "months": [
   {
    "m": "2005-02",
@@ -1063,7 +1063,7 @@
   },
   {
    "name": "Daft Punk",
-   "n": 2436
+   "n": 2438
   },
   {
    "name": "Beastie Boys",
@@ -1103,15 +1103,15 @@
   },
   {
    "name": "Jack Johnson",
-   "n": 1452
+   "n": 1459
+  },
+  {
+   "name": "John Mayer",
+   "n": 1436
   },
   {
    "name": "The Prodigy",
    "n": 1435
-  },
-  {
-   "name": "John Mayer",
-   "n": 1429
   },
   {
    "name": "Air",
@@ -1179,5 +1179,86 @@
  "top30d_period": {
   "from": "2026-11-21",
   "to": "2026-12-20"
+ },
+ "lists_owned": {
+  "rule": "Alleen cd en lp. Top 2000: gewone uitvoering op een album of verzamelaar; alleen live, demo of remix telt niet mee. added_this_week = items die er deze week voor het eerst bij kwamen.",
+  "rolling_stone_500": {
+   "name": "Rolling Stone 500 (editie 2023)",
+   "total": 500,
+   "owned": 90,
+   "owned_pct": 18,
+   "added_this_week": 0,
+   "on_wantlist": 14,
+   "highest_missing": [
+    {
+     "rank": 2,
+     "artist": "The Beach Boys",
+     "title": "Pet Sounds",
+     "on_wantlist": false
+    },
+    {
+     "rank": 3,
+     "artist": "Joni Mitchell",
+     "title": "Blue",
+     "on_wantlist": true
+    },
+    {
+     "rank": 9,
+     "artist": "Bob Dylan",
+     "title": "Blood on the Tracks",
+     "on_wantlist": false
+    },
+    {
+     "rank": 13,
+     "artist": "Aretha Franklin",
+     "title": "I Never Loved a Man the Way I Love You",
+     "on_wantlist": false
+    },
+    {
+     "rank": 14,
+     "artist": "The Rolling Stones",
+     "title": "Exile on Main St.",
+     "on_wantlist": false
+    },
+    {
+     "rank": 15,
+     "artist": "Public Enemy",
+     "title": "It Takes a Nation of Millions to Hold Us Back",
+     "on_wantlist": false
+    },
+    {
+     "rank": 16,
+     "artist": "The Clash",
+     "title": "London Calling",
+     "on_wantlist": false
+    },
+    {
+     "rank": 17,
+     "artist": "Kanye West",
+     "title": "My Beautiful Dark Twisted Fantasy",
+     "on_wantlist": false
+    },
+    {
+     "rank": 18,
+     "artist": "Bob Dylan",
+     "title": "Highway 61 Revisited",
+     "on_wantlist": false
+    },
+    {
+     "rank": 19,
+     "artist": "Kendrick Lamar",
+     "title": "To Pimp a Butterfly",
+     "on_wantlist": false
+    }
+   ]
+  },
+  "albums_1001": {
+   "name": "1001 Albums (edities t/m 2026)",
+   "total": 1102,
+   "owned": 139,
+   "owned_pct": 12.6,
+   "added_this_week": 0,
+   "on_wantlist": 23
+  }
  }
 }

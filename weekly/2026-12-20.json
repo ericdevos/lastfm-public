@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T06:20:49+00:00",
- "data_until": "2026-12-21T06:18:49+00:00",
+ "generated_at": "2026-12-22T08:48:53+00:00",
+ "data_until": "2026-12-21T19:36:10+00:00",
  "sync_ok": true,
  "period": {
   "from": "2026-12-14",
@@ -141,7 +141,7 @@
    {
     "name": "Ocie Elliott",
     "plays": 9,
-    "total": 37,
+    "total": 50,
     "first_played": "2020-07-11",
     "rank": 1436,
     "previous_rank": 1802,
@@ -1302,7 +1302,7 @@
    {
     "name": "Daft Punk",
     "plays": 33,
-    "total": 2436,
+    "total": 2438,
     "rank": 3,
     "previous_rank": 3,
     "gained": 0
@@ -1334,7 +1334,7 @@
    {
     "name": "John Mayer",
     "plays": 29,
-    "total": 1429,
+    "total": 1436,
     "rank": 15,
     "previous_rank": 15,
     "gained": 0
@@ -1530,187 +1530,205 @@
  },
  "recent": [
   {
-   "ts": "2026-12-21T07:18:49+01:00",
-   "artist": "Moriarty",
-   "track": "Jimmy",
-   "album": "Gee whiz but this is a lonesome town"
+   "ts": "2026-12-21T20:36:10+01:00",
+   "artist": "Van Halen",
+   "track": "Jump",
+   "album": "Best of Volume 1"
   },
   {
-   "ts": "2026-12-21T07:14:49+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Como Fue",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T20:15:36+01:00",
+   "artist": "Jack Johnson",
+   "track": "Symbol In My Driveway",
+   "album": "On and On"
   },
   {
-   "ts": "2026-12-20T20:16:50+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Qué Bueno Baila Usted",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T20:12:42+01:00",
+   "artist": "Jack Johnson",
+   "track": "Angel (Kid Koala Remix)",
+   "album": "Sleep Through The Static"
   },
   {
-   "ts": "2026-12-20T20:12:00+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Aquellos Ojos Verdes",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T20:09:20+01:00",
+   "artist": "Jack Johnson",
+   "track": "Jungle Gym (Feat. G. Love)",
+   "album": "Sing-A-Longs and Lullabies For The Film Curious George"
   },
   {
-   "ts": "2026-12-20T20:07:20+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Silencio",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T20:06:56+01:00",
+   "artist": "Jack Johnson",
+   "track": "Middle Man",
+   "album": "Brushfire Fairytales"
   },
   {
-   "ts": "2026-12-20T20:02:19+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Cienfuegos Tiene Su Guaguancó",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T20:03:37+01:00",
+   "artist": "Jack Johnson",
+   "track": "Cupid",
+   "album": "On and On"
   },
   {
-   "ts": "2026-12-20T19:57:39+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Nuestra última cita",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T20:02:36+01:00",
+   "artist": "Jack Johnson",
+   "track": "Bubble Toes",
+   "album": "Brushfire Fairytales"
   },
   {
-   "ts": "2026-12-20T19:53:09+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Mamí Me Gustó",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T19:58:36+01:00",
+   "artist": "Jack Johnson",
+   "track": "The Upsetter",
+   "album": "To The Sea"
   },
   {
-   "ts": "2026-12-20T19:47:59+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Guateque Campesino",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T19:56:22+01:00",
+   "artist": "John Mayer",
+   "track": "Pocket Squares",
+   "album": "Where The Light Is: John Mayer Live In Los Angeles"
   },
   {
-   "ts": "2026-12-20T19:42:29+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Marieta",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T19:53:07+01:00",
+   "artist": "John Mayer",
+   "track": "Back to You",
+   "album": "Any Given Thursday"
   },
   {
-   "ts": "2026-12-20T19:37:19+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Herido De Sombras",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T19:45:52+01:00",
+   "artist": "John Mayer",
+   "track": "83",
+   "album": "Room for Squares"
   },
   {
-   "ts": "2026-12-20T19:32:59+01:00",
-   "artist": "Ibrahim Ferrer",
-   "track": "Bruca Maniguá",
-   "album": "Buena Vista Social Club Presents Ibrahim Ferrer"
+   "ts": "2026-12-21T19:40:58+01:00",
+   "artist": "John Mayer",
+   "track": "I'm Gonna Find Another You",
+   "album": "Where The Light Is: John Mayer Live In Los Angeles"
   },
   {
-   "ts": "2026-12-20T19:28:59+01:00",
-   "artist": "$Olal",
-   "track": "I Lost Him (Ben Horn remix) (feat. Melonie Cannon)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T19:33:34+01:00",
+   "artist": "John Mayer",
+   "track": "Wait Until Tomorrow",
+   "album": "Where The Light Is: John Mayer Live In Los Angeles"
   },
   {
-   "ts": "2026-12-20T19:22:09+01:00",
-   "artist": "$Olal",
-   "track": "Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix) (feat. Sam Bush & Melonie Cannon)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T19:29:27+01:00",
+   "artist": "John Mayer with Taylor Swift",
+   "track": "Half Of My Heart",
+   "album": "Battle Studies"
   },
   {
-   "ts": "2026-12-20T19:15:29+01:00",
-   "artist": "$Olal",
-   "track": "Luna's Song (Robag's Verlan-Lanu rework) (feat. Luke Reynolds)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T19:25:14+01:00",
+   "artist": "John Mayer",
+   "track": "83",
+   "album": "Any Given Thursday"
   },
   {
-   "ts": "2026-12-20T19:10:49+01:00",
-   "artist": "$Olal",
-   "track": "Ride the Dragon (feat. Randy Davis)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T19:17:19+01:00",
+   "artist": "John Mayer",
+   "track": "Clarity",
+   "album": "Heavier Things"
   },
   {
-   "ts": "2026-12-20T19:07:09+01:00",
-   "artist": "$Olal",
-   "track": "Red Winged Angel (feat. Luke Reynolds)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T18:13:27+01:00",
+   "artist": "Creedence Clearwater Revival",
+   "track": "Who'll Stop the Rain",
+   "album": "Cosmo's Factory (Expanded Edition)"
   },
   {
-   "ts": "2026-12-20T19:03:39+01:00",
-   "artist": "$Olal",
-   "track": "Apple Wine (feat. Ronnie Bowman, Melonie Cannon, Garnette Bowman & Luke Reynolds)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T18:06:57+01:00",
+   "artist": "Tears for Fears",
+   "track": "Shout",
+   "album": "Songs from the Big Chair"
   },
   {
-   "ts": "2026-12-20T18:54:49+01:00",
-   "artist": "$Olal",
-   "track": "Good Night (hidden track)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T18:03:22+01:00",
+   "artist": "America",
+   "track": "A Horse With No Name",
+   "album": "America"
   },
   {
-   "ts": "2026-12-20T18:48:29+01:00",
-   "artist": "$Olal",
-   "track": "Seven Guns & Seven Holes (feat. David Olney)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T18:00:17+01:00",
+   "artist": "The Smiths",
+   "track": "Bigmouth Strikes Again - 2011 Remaster",
+   "album": "The Queen Is Dead"
   },
   {
-   "ts": "2026-12-20T18:45:09+01:00",
-   "artist": "$Olal",
-   "track": "I'm Rollin' (feat. The Nashville Bluegrass Band)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T17:55:55+01:00",
+   "artist": "LP",
+   "track": "Lost on You",
+   "album": "Lost on You"
   },
   {
-   "ts": "2026-12-20T18:42:39+01:00",
-   "artist": "$Olal",
-   "track": "Pretty Vacant (feat. Rosie Flores)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T17:33:32+01:00",
+   "artist": "OutKast",
+   "track": "Red Velvet",
+   "album": "Stankonia"
   },
   {
-   "ts": "2026-12-20T18:38:59+01:00",
-   "artist": "$Olal",
-   "track": "The Private Song (feat. Ronnie Bowman)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T17:26:40+01:00",
+   "artist": "Dr. Dre",
+   "track": "Lil' Ghetto Boy",
+   "album": "The Chronic"
   },
   {
-   "ts": "2026-12-20T18:35:09+01:00",
-   "artist": "$Olal",
-   "track": "Dancing Queen (feat. Melonie Cannon)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T17:18:34+01:00",
+   "artist": "Guru",
+   "track": "Cuz I'm Jazzy (feat. Slum Village)",
+   "album": "Jazzmatazz, Volume 4: The Hip Hop Jazz Messenger: Back to the Future"
   },
   {
-   "ts": "2026-12-20T18:31:19+01:00",
-   "artist": "$Olal",
-   "track": "Always Alone (feat. Ronnie Bowman)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T17:15:39+01:00",
+   "artist": "DuvelDuvel",
+   "track": "Sjonge de jonge",
+   "album": "Aap-o-theek"
   },
   {
-   "ts": "2026-12-20T18:25:39+01:00",
-   "artist": "$Olal",
-   "track": "Fade Away (Feat. Troy Johnson, Carey Kotsionis & The Nashville Bluegrass Band)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T17:12:26+01:00",
+   "artist": "Daft Punk",
+   "track": "The Game of Love",
+   "album": "Random Access Memories"
   },
   {
-   "ts": "2026-12-20T18:19:59+01:00",
-   "artist": "$Olal",
-   "track": "I Lost Him (feat. Melonie Cannon)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T17:00:34+01:00",
+   "artist": "Daft Punk",
+   "track": "Give Life Back to Music",
+   "album": "Random Access Memories"
   },
   {
-   "ts": "2026-12-20T18:16:09+01:00",
-   "artist": "$Olal",
-   "track": "Psycho Girls & Psycow Boys (feat. Sam Bush & Melonie Cannon)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T16:55:18+01:00",
+   "artist": "[dialogue]",
+   "track": "Bohemiath",
+   "album": "Reservoir Dogs: Original Motion Picture Soundtrack"
   },
   {
-   "ts": "2026-12-20T18:12:58+01:00",
-   "artist": "$Olal",
-   "track": "The Roads to Nowhere (feat. Shawn Camp)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T16:54:52+01:00",
+   "artist": "Blue Swede",
+   "track": "Hooked on a Feeling",
+   "album": "Reservoir Dogs: Original Motion Picture Soundtrack"
   },
   {
-   "ts": "2026-12-20T18:09:48+01:00",
-   "artist": "$Olal",
-   "track": "Luna's Song (feat. Luke Reynolds)",
-   "album": "The Moonshine Sessions"
+   "ts": "2026-12-21T16:47:26+01:00",
+   "artist": "George Baker Selection",
+   "track": "Little Green Bag",
+   "album": "Reservoir Dogs: Original Motion Picture Soundtrack"
   }
  ],
  "kast": {
+  "purchases_week": {
+   "from": "2026-12-14",
+   "to": "2026-12-20",
+   "added": 2,
+   "bought": 2,
+   "received": 0,
+   "priced": 2,
+   "total_paid": 11.69
+  },
+  "purchases_year": {
+   "from": "2026-01-01",
+   "to": "2026-12-20",
+   "added": 326,
+   "bought": 248,
+   "received": 73,
+   "priced": 247,
+   "total_paid": 796.67
+  },
   "new_this_week": [
    {
     "release_id": 2100190,
@@ -1718,7 +1736,11 @@
     "title": "Vicky Cristina Barcelona (Motion Picture Soundtrack)",
     "date_added": "2026-12-19",
     "plays_total": 0,
-    "first_played": null
+    "first_played": null,
+    "price_paid": 6.67,
+    "place_bought": "Amazon.nl / Momoxbooks",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
    },
    {
     "release_id": 9696714,
@@ -1726,7 +1748,11 @@
     "title": "La La Land (Original Motion Picture Soundtrack)",
     "date_added": "2026-12-19",
     "plays_total": 303,
-    "first_played": "2017-02-03"
+    "first_played": "2017-02-03",
+    "price_paid": 5.02,
+    "place_bought": "Amazon.nl / Momoxbooks",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
    }
   ],
   "first_played_this_week": [],
@@ -1738,7 +1764,11 @@
     "year": 2016,
     "format": "CD",
     "date_added": "2026-12-19",
-    "plays_total": 303
+    "plays_total": 303,
+    "price_paid": 5.02,
+    "place_bought": "Amazon.nl / Momoxbooks",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
    },
    {
     "release_id": 2100190,
@@ -1747,7 +1777,11 @@
     "year": 2008,
     "format": "CD",
     "date_added": "2026-12-19",
-    "plays_total": 0
+    "plays_total": 0,
+    "price_paid": 6.67,
+    "place_bought": "Amazon.nl / Momoxbooks",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
    },
    {
     "release_id": 6961860,
@@ -1756,7 +1790,11 @@
     "year": 1986,
     "format": "CD",
     "date_added": "2026-12-13",
-    "plays_total": 16
+    "plays_total": 16,
+    "price_paid": 0.99,
+    "place_bought": "Rataplan Berkel",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
    },
    {
     "release_id": 1516384,
@@ -1765,7 +1803,11 @@
     "year": 2004,
     "format": "CD",
     "date_added": "2026-12-13",
-    "plays_total": 0
+    "plays_total": 0,
+    "price_paid": 0.99,
+    "place_bought": "Rataplan Berkel",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
    },
    {
     "release_id": 779039,
@@ -1774,7 +1816,11 @@
     "year": 1988,
     "format": "CD",
     "date_added": "2026-12-13",
-    "plays_total": 16
+    "plays_total": 16,
+    "price_paid": 0.99,
+    "place_bought": "Rataplan Berkel",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
    },
    {
     "release_id": 417082,
@@ -1783,7 +1829,11 @@
     "year": 2000,
     "format": "CD",
     "date_added": "2026-12-13",
-    "plays_total": 0
+    "plays_total": 0,
+    "price_paid": 0.99,
+    "place_bought": "Rataplan Berkel",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
    },
    {
     "release_id": 27914796,
@@ -1792,7 +1842,11 @@
     "year": 1999,
     "format": "CD",
     "date_added": "2026-11-05",
-    "plays_total": 105
+    "plays_total": 105,
+    "price_paid": 16.99,
+    "place_bought": "Bol.com",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
    },
    {
     "release_id": 1608112,
@@ -1801,7 +1855,11 @@
     "year": 1993,
     "format": "CD",
     "date_added": "2026-11-05",
-    "plays_total": 24
+    "plays_total": 24,
+    "price_paid": 2.66,
+    "place_bought": "Marktplaats Berkel",
+    "place_type": "Marktplaats",
+    "acquired": "gekocht"
    },
    {
     "release_id": 11063745,
@@ -1810,7 +1868,11 @@
     "year": 1965,
     "format": "Vinyl",
     "date_added": "2026-10-30",
-    "plays_total": 0
+    "plays_total": 0,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
    },
    {
     "release_id": 3920873,
@@ -1819,7 +1881,11 @@
     "year": 1964,
     "format": "Vinyl",
     "date_added": "2026-10-30",
-    "plays_total": 0
+    "plays_total": 0,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
    },
    {
     "release_id": 3057093,
@@ -1828,7 +1894,11 @@
     "year": 1966,
     "format": "Vinyl",
     "date_added": "2026-10-30",
-    "plays_total": 6
+    "plays_total": 6,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
    },
    {
     "release_id": 2524809,
@@ -1837,7 +1907,11 @@
     "year": 1965,
     "format": "Vinyl",
     "date_added": "2026-10-30",
-    "plays_total": 5
+    "plays_total": 5,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
    },
    {
     "release_id": 2311831,
@@ -1846,7 +1920,11 @@
     "year": 1971,
     "format": "Vinyl",
     "date_added": "2026-10-30",
-    "plays_total": 36
+    "plays_total": 36,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
    },
    {
     "release_id": 1969714,
@@ -1855,7 +1933,11 @@
     "year": 1965,
     "format": "Vinyl",
     "date_added": "2026-10-30",
-    "plays_total": 0
+    "plays_total": 0,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
    },
    {
     "release_id": 1866531,
@@ -1864,7 +1946,11 @@
     "year": 1964,
     "format": "Vinyl",
     "date_added": "2026-10-30",
-    "plays_total": 0
+    "plays_total": 0,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
    },
    {
     "release_id": 1422052,
@@ -1873,7 +1959,11 @@
     "year": 1972,
     "format": "Vinyl",
     "date_added": "2026-10-30",
-    "plays_total": 8
+    "plays_total": 8,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
    },
    {
     "release_id": 32285751,
@@ -1882,7 +1972,11 @@
     "year": 2004,
     "format": "CD",
     "date_added": "2026-10-28",
-    "plays_total": 88
+    "plays_total": 88,
+    "price_paid": 16.99,
+    "place_bought": "Bol.com",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
    },
    {
     "release_id": 223628,
@@ -1891,9 +1985,94 @@
     "year": 1997,
     "format": "CD",
     "date_added": "2026-10-28",
-    "plays_total": 32
+    "plays_total": 32,
+    "price_paid": 9.75,
+    "place_bought": "Bol.com",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
    }
   ]
+ },
+ "lists_owned": {
+  "rule": "Alleen cd en lp. Top 2000: gewone uitvoering op een album of verzamelaar; alleen live, demo of remix telt niet mee. added_this_week = items die er deze week voor het eerst bij kwamen.",
+  "rolling_stone_500": {
+   "name": "Rolling Stone 500 (editie 2023)",
+   "total": 500,
+   "owned": 90,
+   "owned_pct": 18,
+   "added_this_week": 0,
+   "on_wantlist": 14,
+   "highest_missing": [
+    {
+     "rank": 2,
+     "artist": "The Beach Boys",
+     "title": "Pet Sounds",
+     "on_wantlist": false
+    },
+    {
+     "rank": 3,
+     "artist": "Joni Mitchell",
+     "title": "Blue",
+     "on_wantlist": true
+    },
+    {
+     "rank": 9,
+     "artist": "Bob Dylan",
+     "title": "Blood on the Tracks",
+     "on_wantlist": false
+    },
+    {
+     "rank": 13,
+     "artist": "Aretha Franklin",
+     "title": "I Never Loved a Man the Way I Love You",
+     "on_wantlist": false
+    },
+    {
+     "rank": 14,
+     "artist": "The Rolling Stones",
+     "title": "Exile on Main St.",
+     "on_wantlist": false
+    },
+    {
+     "rank": 15,
+     "artist": "Public Enemy",
+     "title": "It Takes a Nation of Millions to Hold Us Back",
+     "on_wantlist": false
+    },
+    {
+     "rank": 16,
+     "artist": "The Clash",
+     "title": "London Calling",
+     "on_wantlist": false
+    },
+    {
+     "rank": 17,
+     "artist": "Kanye West",
+     "title": "My Beautiful Dark Twisted Fantasy",
+     "on_wantlist": false
+    },
+    {
+     "rank": 18,
+     "artist": "Bob Dylan",
+     "title": "Highway 61 Revisited",
+     "on_wantlist": false
+    },
+    {
+     "rank": 19,
+     "artist": "Kendrick Lamar",
+     "title": "To Pimp a Butterfly",
+     "on_wantlist": false
+    }
+   ]
+  },
+  "albums_1001": {
+   "name": "1001 Albums (edities t/m 2026)",
+   "total": 1102,
+   "owned": 139,
+   "owned_pct": 12.6,
+   "added_this_week": 0,
+   "on_wantlist": 23
+  }
  },
  "faded": {
   "rule": "minstens 100 plays, al ongeveer 18 maanden niet gedraaid",
