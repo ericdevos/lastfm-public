@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T08:48:53+00:00",
- "data_until": "2026-12-21T19:36:10+00:00",
+ "generated_at": "2026-12-22T11:28:38+00:00",
+ "data_until": "2026-12-22T09:42:56+00:00",
  "asof": "2026-12-22",
  "months": [
   {
@@ -1055,7 +1055,7 @@
  "top20": [
   {
    "name": "The Beatles",
-   "n": 3238
+   "n": 3239
   },
   {
    "name": "Röyksopp",
@@ -1181,13 +1181,14 @@
   "to": "2026-12-20"
  },
  "lists_owned": {
-  "rule": "Alleen cd en lp. Top 2000: gewone uitvoering op een album of verzamelaar; alleen live, demo of remix telt niet mee. added_this_week = items die er deze week voor het eerst bij kwamen.",
+  "rule": "Alleen cd en lp. Top 2000: gewone uitvoering op een album of verzamelaar; alleen live, demo of remix telt niet mee. added_this_week = items die er deze week voor het eerst bij kwamen; added_30_days idem voor de laatste 30 dagen.",
   "rolling_stone_500": {
    "name": "Rolling Stone 500 (editie 2023)",
    "total": 500,
    "owned": 90,
    "owned_pct": 18,
    "added_this_week": 0,
+   "added_30_days": 0,
    "on_wantlist": 14,
    "highest_missing": [
     {
@@ -1258,7 +1259,70 @@
    "owned": 139,
    "owned_pct": 12.6,
    "added_this_week": 0,
+   "added_30_days": 0,
    "on_wantlist": 23
+  },
+  "top2000": {
+   "name": "NPO Radio 2 Top 2000 (2026)",
+   "total": 2000,
+   "owned": 715,
+   "owned_pct": 35.8,
+   "added_this_week": 0,
+   "added_30_days": 2,
+   "year": 2026,
+   "live_only": 37,
+   "highest_missing": [
+    {
+     "pos": 6,
+     "artist": "Boudewijn de Groot",
+     "title": "Avond"
+    },
+    {
+     "pos": 7,
+     "artist": "Danny Vera",
+     "title": "Roller Coaster"
+    },
+    {
+     "pos": 10,
+     "artist": "Dolly Parton",
+     "title": "Jolene"
+    },
+    {
+     "pos": 18,
+     "artist": "DI-RECT",
+     "title": "Soldier On"
+    },
+    {
+     "pos": 19,
+     "artist": "Queen",
+     "title": "Love Of My Life"
+    },
+    {
+     "pos": 21,
+     "artist": "The Cure",
+     "title": "A Forest"
+    },
+    {
+     "pos": 23,
+     "artist": "Racoon",
+     "title": "Oceaan"
+    },
+    {
+     "pos": 30,
+     "artist": "Metallica",
+     "title": "One"
+    },
+    {
+     "pos": 31,
+     "artist": "Disturbed",
+     "title": "The Sound Of Silence"
+    },
+    {
+     "pos": 33,
+     "artist": "Phil Collins",
+     "title": "In The Air Tonight"
+    }
+   ]
   }
  }
 }
