@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T11:29:37+00:00",
+  "generated_at": "2026-12-22T19:38:05+00:00",
   "date": "2026-12-21",
   "date_nl": "maandag 21 december 2026",
   "mail_date": "2026-12-22",
-  "data_until": "2026-12-22T09:42:56+00:00",
+  "data_until": "2026-12-22T19:36:52+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
@@ -46,10 +46,10 @@
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Jason Mraz – Jason Mraz's Beautiful Mess - Live On Earth (2009, cd), nog nooit gedraaid.",
+    "kast_line": "Jason Mraz – Jason Mraz's Beautiful Mess - Live On Earth, nog nooit gedraaid.",
     "stats": {
       "given": 59,
-      "followed": 21
+      "followed": 22
     }
   },
   "onthisday": {
@@ -106,7 +106,7 @@
           "year": "2025",
           "plays": 123,
           "top": {
-            "name": "$Olal",
+            "name": "$olal",
             "plays": 16
           }
         },
