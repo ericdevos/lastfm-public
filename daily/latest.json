@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T06:58:30+00:00",
+  "generated_at": "2026-12-22T10:15:54+00:00",
   "date": "2026-12-21",
   "date_nl": "maandag 21 december 2026",
   "mail_date": "2026-12-22",
-  "data_until": "2026-12-21T19:36:10+00:00",
+  "data_until": "2026-12-22T09:42:56+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 64,
+    "plays": 65,
     "avg_year": 77,
     "year": 2026,
     "verdict": "onder",
-    "line": "Gisteren: 64 nummers — onder je daggemiddelde van 2026 (77)."
+    "line": "Gisteren: 65 nummers — onder je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
