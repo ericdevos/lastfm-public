@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T16:08:29+00:00",
-  "date": "2026-12-20",
-  "date_nl": "zondag 20 december 2026",
-  "mail_date": "2026-12-21",
-  "data_until": "2026-12-21T16:00:34+00:00",
+  "generated_at": "2026-12-22T00:59:49+00:00",
+  "date": "2026-12-21",
+  "date_nl": "maandag 21 december 2026",
+  "mail_date": "2026-12-22",
+  "data_until": "2026-12-21T19:36:10+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 53,
+    "plays": 64,
     "avg_year": 77,
     "year": 2026,
     "verdict": "onder",
-    "line": "Gisteren: 53 nummers — onder je daggemiddelde van 2026 (77)."
+    "line": "Gisteren: 64 nummers — onder je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds februari 2025 weer Funki Porcini (1× gisteren)."
+      "text": "Voor het eerst sinds februari 2022 weer BAP (1× gisteren)."
     },
     {
       "type": "shelf",
       "label": "Kast × luisteren",
-      "text": "$Olal – The Moonshine Sessions (CD Album / DVD Limited Edition) staat al sinds december 2025 in je kast; gisteren 19 nummers van gedraaid."
+      "text": "John Mayer – Where The Light Is: John Mayer Live In Los Angeles (DVD DVD-Video NTSC Copy Protected) staat al sinds april 2025 in je kast; gisteren 3 nummers van gedraaid."
     },
     {
-      "type": "waiting",
-      "label": "Nog op de stapel",
-      "text": "Various – Vicky Cristina Barcelona (Motion Picture Soundtrack) (CD Album, binnen sinds 19 december) wacht nog op zijn eerste draaibeurt."
+      "type": "top",
+      "label": "Topper",
+      "text": "Ocie Elliott was je topper met 13 nummers (vooral Bungalow); in totaal 50 plays sinds juli 2020."
     }
   ],
   "tip": {
-    "date": "2026-12-21",
-    "faded_line": "Izmar – Aze2 (2003) — 174× gedraaid, piek in 2009, laatst op 13 augustus 2025, staat in je kast.",
+    "date": "2026-12-22",
+    "faded_line": "Flight of the Conchords – I Told You I Was Freaky — 174× gedraaid, piek in 2009, laatst op 18 januari 2024.",
     "faded": {
       "type": "album",
-      "artist": "Izmar",
-      "album": "Aze2",
+      "artist": "Flight of the Conchords",
+      "album": "I Told You I Was Freaky",
       "plays": 174,
       "peak_year": 2009,
-      "last_played": "2025-08-13",
-      "rank": 317,
-      "in_collection": true,
+      "last_played": "2024-01-18",
+      "rank": 318,
+      "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Royal Philharmonic Orchestra – The Orchestral Tubular Bells (1975, cd), pas 2× gedraaid.",
+    "kast_line": "Jason Mraz – Jason Mraz's Beautiful Mess - Live On Earth (2009, cd), nog nooit gedraaid.",
     "stats": {
-      "given": 58,
+      "given": 59,
       "followed": 21
     }
   },
@@ -56,47 +56,47 @@
     "lastfm": {
       "highlights": [
         {
-          "type": "round",
-          "n": 10000,
-          "artist": "The Prodigy",
-          "title": "G-Force (Energy Flow)",
-          "year": "2006"
-        },
-        {
           "type": "first-artist",
-          "name": "Christian Löffler",
-          "total": 530,
-          "year": "2015"
+          "name": "Rom Di Prisco",
+          "total": 546,
+          "year": "2014"
         },
         {
           "type": "m-track",
-          "artist": "Elbow",
-          "title": "Weather to Fly",
+          "artist": "Foo Fighters",
+          "title": "The Pretender",
           "n": 25,
-          "year": "2012"
-        },
-        {
-          "type": "first-track",
-          "artist": "Four Tet",
-          "title": "Two Thousand And Seventeen",
-          "total": 51,
           "year": "2017"
         },
         {
+          "type": "repeat",
+          "artist": "Chicago (Cast Recording)",
+          "title": "Al Die Jazz",
+          "n": 4,
+          "year": "2014"
+        },
+        {
+          "type": "first-track",
+          "artist": "The Beatles",
+          "title": "Because",
+          "total": 44,
+          "year": "2006"
+        },
+        {
           "type": "busiest",
-          "year": "2025",
-          "plays": 112,
+          "year": "2023",
+          "plays": 168,
           "top": {
-            "name": "$Olal",
-            "plays": 20
+            "name": "Scuba",
+            "plays": 26
           }
         },
         {
           "type": "quietest",
-          "year": "2012",
-          "plays": 11,
+          "year": "2011",
+          "plays": 2,
           "top": {
-            "name": "Elbow",
+            "name": "Studio Killers",
             "plays": 1
           }
         }
@@ -104,156 +104,153 @@
       "years": [
         {
           "year": "2025",
-          "plays": 112,
+          "plays": 123,
           "top": {
             "name": "$Olal",
-            "plays": 20
+            "plays": 16
           }
         },
         {
           "year": "2024",
-          "plays": 98,
+          "plays": 64,
           "top": {
-            "name": "Norah Jones",
-            "plays": 27
+            "name": "Pyotr Ilyich Tchaikovsky",
+            "plays": 48
           }
         },
         {
           "year": "2023",
-          "plays": 35,
+          "plays": 168,
           "top": {
-            "name": "Delv!s",
-            "plays": 1
+            "name": "Scuba",
+            "plays": 26
           }
         },
         {
           "year": "2022",
-          "plays": 103,
+          "plays": 53,
           "top": {
             "name": "Fred again..",
-            "plays": 42
+            "plays": 11
           }
         },
         {
           "year": "2021",
-          "plays": 40,
+          "plays": 62,
           "top": {
-            "name": "Party Animals",
-            "plays": 1
+            "name": "Hans Zimmer",
+            "plays": 20
           }
         },
         {
           "year": "2020",
-          "plays": 46,
+          "plays": 32,
           "top": {
-            "name": "David Bowie",
-            "plays": 2
-          }
-        },
-        {
-          "year": "2019",
-          "plays": 49,
-          "top": {
-            "name": "Whitney Houston",
-            "plays": 2
-          }
-        },
-        {
-          "year": "2018",
-          "plays": 25,
-          "top": {
-            "name": "Kate Bush",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2017",
-          "plays": 97,
-          "top": {
-            "name": "Samuel Lindon",
-            "plays": 2
-          }
-        },
-        {
-          "year": "2016",
-          "plays": 16,
-          "top": {
-            "name": "Metallica",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2015",
-          "plays": 36,
-          "top": {
-            "name": "Alex Under",
-            "plays": 10
-          }
-        },
-        {
-          "year": "2014",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2013",
-          "plays": 17,
-          "top": {
-            "name": "The Corrs",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 11,
-          "top": {
-            "name": "Elbow",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2011",
-          "plays": 18,
-          "top": {
-            "name": "deadmau5",
-            "plays": 10
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2009",
-          "plays": 61,
-          "top": {
-            "name": "Green Day",
-            "plays": 15
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 13,
-          "top": {
-            "name": "BSOD",
+            "name": "Jason Mraz",
             "plays": 4
           }
         },
         {
-          "year": "2007",
-          "plays": 48,
+          "year": "2019",
+          "plays": 52,
           "top": {
-            "name": "Yann Tiersen",
-            "plays": 24
+            "name": "Monique Smit",
+            "plays": 11
+          }
+        },
+        {
+          "year": "2018",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2017",
+          "plays": 31,
+          "top": {
+            "name": "Foo Fighters",
+            "plays": 8
+          }
+        },
+        {
+          "year": "2016",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2015",
+          "plays": 32,
+          "top": {
+            "name": "John Williams",
+            "plays": 23
+          }
+        },
+        {
+          "year": "2014",
+          "plays": 103,
+          "top": {
+            "name": "Rom Di Prisco",
+            "plays": 22
+          }
+        },
+        {
+          "year": "2013",
+          "plays": 30,
+          "top": {
+            "name": "UB40",
+            "plays": 18
+          }
+        },
+        {
+          "year": "2012",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2011",
+          "plays": 2,
+          "top": {
+            "name": "Studio Killers",
+            "plays": 1
+          }
+        },
+        {
+          "year": "2010",
+          "plays": 85,
+          "top": {
+            "name": "Beastie Boys",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 26,
+          "top": {
+            "name": "Trijntje Oosterhuis",
+            "plays": 13
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 21,
+          "top": {
+            "name": "Common",
+            "plays": 10
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 20,
+          "top": {
+            "name": "Opgezwolle",
+            "plays": 15
           }
         },
         {
           "year": "2006",
-          "plays": 92,
+          "plays": 87,
           "top": {
-            "name": "The Blue Aeroplanes",
-            "plays": 12
+            "name": "The Beatles",
+            "plays": 39
           }
         },
         {
@@ -265,16 +262,16 @@
     },
     "lastfm_artists_in_collection": [
       "$olal",
-      "David Bowie",
-      "Elbow",
+      "Beastie Boys",
+      "Foo Fighters",
       "Fred again..",
-      "Green Day",
-      "Metallica",
-      "Norah Jones",
-      "The Corrs",
-      "The Prodigy",
-      "Whitney Houston",
-      "Yann Tiersen"
+      "Hans Zimmer",
+      "Jason Mraz",
+      "John Williams",
+      "Scuba",
+      "The Beatles",
+      "Trijntje Oosterhuis",
+      "UB40"
     ],
     "discogs": []
   }
