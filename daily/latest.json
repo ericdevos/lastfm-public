@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T19:38:05+00:00",
-  "date": "2026-12-21",
-  "date_nl": "maandag 21 december 2026",
-  "mail_date": "2026-12-22",
-  "data_until": "2026-12-22T19:36:52+00:00",
+  "generated_at": "2026-12-23T01:43:41+00:00",
+  "date": "2026-12-22",
+  "date_nl": "dinsdag 22 december 2026",
+  "mail_date": "2026-12-23",
+  "data_until": "2026-12-22T23:34:55+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 65,
+    "plays": 124,
     "avg_year": 77,
     "year": 2026,
-    "verdict": "onder",
-    "line": "Gisteren: 65 nummers — onder je daggemiddelde van 2026 (77)."
+    "verdict": "boven",
+    "line": "Gisteren: 124 nummers — ruim boven je daggemiddelde van 2026 (77; +61%)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds februari 2022 weer BAP (1× gisteren)."
+      "text": "Voor het eerst sinds november 2021 weer Spider Murphy Gang (1× gisteren)."
+    },
+    {
+      "type": "new",
+      "label": "Nieuwe aanwinst",
+      "text": "Je haalde onlangs The Rolling Stones – The Rolling Stones in huis (30 oktober); gisteren draaide je 2 nummers van The Rolling Stones."
     },
     {
       "type": "shelf",
       "label": "Kast × luisteren",
-      "text": "John Mayer – Where The Light Is: John Mayer Live In Los Angeles (DVD DVD-Video NTSC Copy Protected) staat al sinds april 2025 in je kast; gisteren 3 nummers van gedraaid."
-    },
-    {
-      "type": "top",
-      "label": "Topper",
-      "text": "Ocie Elliott was je topper met 13 nummers (vooral Bungalow); in totaal 50 plays sinds juli 2020."
+      "text": "Bob Dylan – The Essential Bob Dylan (CD Compilation Reissue) staat al sinds mei 2025 in je kast; gisteren 4 nummers van gedraaid."
     }
   ],
   "tip": {
-    "date": "2026-12-22",
-    "faded_line": "Flight of the Conchords – I Told You I Was Freaky — 174× gedraaid, piek in 2009, laatst op 18 januari 2024.",
+    "date": "2026-12-23",
+    "faded_line": "Yann Tiersen – Le Fabuleux Destin D'Amélie Poulain (2001) — 1.073× gedraaid, piek in 2007, laatst op 23 december 2025, staat in je kast.",
     "faded": {
       "type": "album",
-      "artist": "Flight of the Conchords",
-      "album": "I Told You I Was Freaky",
-      "plays": 174,
-      "peak_year": 2009,
-      "last_played": "2024-01-18",
-      "rank": 318,
-      "in_collection": false,
+      "artist": "Yann Tiersen",
+      "album": "Le Fabuleux Destin D'Amélie Poulain",
+      "plays": 1073,
+      "peak_year": 2007,
+      "last_played": "2025-12-23",
+      "rank": 1,
+      "in_collection": true,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Jason Mraz – Jason Mraz's Beautiful Mess - Live On Earth, nog nooit gedraaid.",
+    "kast_line": "The Jimi Hendrix Experience – Axis: Bold As Love (1967, vinyl), klassieker uit je kast, #92 in de Rolling Stone 500, staat in 1001 Albums You Must Hear Before You Die, pas 1 van de 13 nummers ooit gedraaid.",
     "stats": {
-      "given": 59,
+      "given": 60,
       "followed": 22
     }
   },
@@ -57,105 +57,98 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Rom Di Prisco",
-          "total": 546,
-          "year": "2014"
+          "name": "Vangelis",
+          "total": 173,
+          "year": "2015"
         },
         {
           "type": "m-track",
-          "artist": "Foo Fighters",
-          "title": "The Pretender",
-          "n": 25,
-          "year": "2017"
+          "artist": "Fred again..",
+          "title": "Marea (We’ve Lost Dancing)",
+          "n": 75,
+          "year": "2025"
         },
         {
           "type": "repeat",
-          "artist": "Chicago (Cast Recording)",
-          "title": "Al Die Jazz",
-          "n": 4,
-          "year": "2014"
-        },
-        {
-          "type": "first-track",
-          "artist": "The Beatles",
-          "title": "Because",
-          "total": 44,
-          "year": "2006"
+          "artist": "Max Richter",
+          "title": "Autumn 1 - 2022",
+          "n": 3,
+          "year": "2022"
         },
         {
           "type": "busiest",
-          "year": "2023",
-          "plays": 168,
+          "year": "2025",
+          "plays": 176,
           "top": {
-            "name": "Scuba",
-            "plays": 26
+            "name": "A Tribe Called Quest",
+            "plays": 20
           }
         },
         {
           "type": "quietest",
-          "year": "2011",
-          "plays": 2,
+          "year": "2006",
+          "plays": 10,
           "top": {
-            "name": "Studio Killers",
-            "plays": 1
+            "name": "OST",
+            "plays": 4
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 123,
+          "plays": 176,
           "top": {
-            "name": "$olal",
-            "plays": 16
-          }
-        },
-        {
-          "year": "2024",
-          "plays": 64,
-          "top": {
-            "name": "Pyotr Ilyich Tchaikovsky",
-            "plays": 48
-          }
-        },
-        {
-          "year": "2023",
-          "plays": 168,
-          "top": {
-            "name": "Scuba",
-            "plays": 26
-          }
-        },
-        {
-          "year": "2022",
-          "plays": 53,
-          "top": {
-            "name": "Fred again..",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2021",
-          "plays": 62,
-          "top": {
-            "name": "Hans Zimmer",
+            "name": "A Tribe Called Quest",
             "plays": 20
           }
         },
         {
-          "year": "2020",
-          "plays": 32,
+          "year": "2024",
+          "plays": 48,
           "top": {
-            "name": "Jason Mraz",
+            "name": "The Cure",
+            "plays": 17
+          }
+        },
+        {
+          "year": "2023",
+          "plays": 106,
+          "top": {
+            "name": "Rod Stewart",
+            "plays": 20
+          }
+        },
+        {
+          "year": "2022",
+          "plays": 34,
+          "top": {
+            "name": "Max Richter",
+            "plays": 10
+          }
+        },
+        {
+          "year": "2021",
+          "plays": 27,
+          "top": {
+            "name": "Thomas Newman",
+            "plays": 4
+          }
+        },
+        {
+          "year": "2020",
+          "plays": 112,
+          "top": {
+            "name": "Fleetwood Mac",
             "plays": 4
           }
         },
         {
           "year": "2019",
-          "plays": 52,
+          "plays": 58,
           "top": {
-            "name": "Monique Smit",
-            "plays": 11
+            "name": "Pearl Jam",
+            "plays": 3
           }
         },
         {
@@ -165,39 +158,42 @@
         },
         {
           "year": "2017",
-          "plays": 31,
+          "plays": 76,
           "top": {
-            "name": "Foo Fighters",
-            "plays": 8
+            "name": "Brown Feather Sparrow And Friends",
+            "plays": 7
           }
         },
         {
           "year": "2016",
-          "plays": 0,
-          "top": null
+          "plays": 32,
+          "top": {
+            "name": "Mick Gordon",
+            "plays": 2
+          }
         },
         {
           "year": "2015",
-          "plays": 32,
+          "plays": 56,
           "top": {
-            "name": "John Williams",
-            "plays": 23
+            "name": "Jamie xx",
+            "plays": 8
           }
         },
         {
           "year": "2014",
-          "plays": 103,
+          "plays": 82,
           "top": {
-            "name": "Rom Di Prisco",
-            "plays": 22
+            "name": "Phon.o",
+            "plays": 12
           }
         },
         {
           "year": "2013",
-          "plays": 30,
+          "plays": 11,
           "top": {
-            "name": "UB40",
-            "plays": 18
+            "name": "Red Hot Chili Peppers",
+            "plays": 8
           }
         },
         {
@@ -207,50 +203,47 @@
         },
         {
           "year": "2011",
-          "plays": 2,
+          "plays": 23,
           "top": {
-            "name": "Studio Killers",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 85,
-          "top": {
-            "name": "Beastie Boys",
+            "name": "Crystal Castles",
             "plays": 12
           }
         },
         {
-          "year": "2009",
-          "plays": 26,
+          "year": "2010",
+          "plays": 46,
           "top": {
-            "name": "Trijntje Oosterhuis",
-            "plays": 13
+            "name": "David Pomeranz",
+            "plays": 3
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 47,
+          "top": {
+            "name": "Acda en de Munnik",
+            "plays": 22
           }
         },
         {
           "year": "2008",
-          "plays": 21,
+          "plays": 20,
           "top": {
-            "name": "Common",
-            "plays": 10
+            "name": "Jason Mraz",
+            "plays": 11
           }
         },
         {
           "year": "2007",
-          "plays": 20,
-          "top": {
-            "name": "Opgezwolle",
-            "plays": 15
-          }
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2006",
-          "plays": 87,
+          "plays": 10,
           "top": {
-            "name": "The Beatles",
-            "plays": 39
+            "name": "OST",
+            "plays": 4
           }
         },
         {
@@ -261,17 +254,15 @@
       ]
     },
     "lastfm_artists_in_collection": [
-      "$olal",
-      "Beastie Boys",
-      "Foo Fighters",
+      "Acda en de Munnik",
+      "Fleetwood Mac",
       "Fred again..",
-      "Hans Zimmer",
       "Jason Mraz",
-      "John Williams",
-      "Scuba",
-      "The Beatles",
-      "Trijntje Oosterhuis",
-      "UB40"
+      "Max Richter",
+      "Pearl Jam",
+      "Red Hot Chili Peppers",
+      "Rod Stewart",
+      "Vangelis"
     ],
     "discogs": []
   }
