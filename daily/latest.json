@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T06:37:40+00:00",
+  "generated_at": "2026-12-24T09:20:58+00:00",
   "date": "2026-12-23",
   "date_nl": "woensdag 23 december 2026",
   "mail_date": "2026-12-24",
-  "data_until": "2026-12-23T19:35:57+00:00",
+  "data_until": "2026-12-24T09:09:07+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 89,
+    "plays": 90,
     "avg_year": 77,
     "year": 2026,
     "verdict": "boven",
-    "line": "Gisteren: 89 nummers — boven je daggemiddelde van 2026 (77)."
+    "line": "Gisteren: 90 nummers — boven je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
@@ -23,7 +23,7 @@
     {
       "type": "new",
       "label": "Nieuwe aanwinst",
-      "text": "Je haalde onlangs Nirvana – In Utero in huis (5 november); gisteren draaide je 6 nummers van Nirvana."
+      "text": "Je haalde onlangs Nirvana – In Utero in huis (5 november); gisteren draaide je 7 nummers van Nirvana."
     },
     {
       "type": "milestone",
