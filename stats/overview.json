@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T11:28:38+00:00",
- "data_until": "2026-12-22T09:42:56+00:00",
- "asof": "2026-12-22",
+ "generated_at": "2026-12-24T10:50:54+00:00",
+ "data_until": "2026-12-24T10:43:15+00:00",
+ "asof": "2026-12-24",
  "months": [
   {
    "m": "2005-02",
@@ -1055,19 +1055,19 @@
  "top20": [
   {
    "name": "The Beatles",
-   "n": 3239
+   "n": 3283
   },
   {
    "name": "Röyksopp",
-   "n": 3137
-  },
-  {
-   "name": "Daft Punk",
-   "n": 2438
+   "n": 3159
   },
   {
    "name": "Beastie Boys",
-   "n": 2418
+   "n": 2512
+  },
+  {
+   "name": "Daft Punk",
+   "n": 2494
   },
   {
    "name": "Jason Mraz",
@@ -1079,7 +1079,7 @@
   },
   {
    "name": "Placebo",
-   "n": 1787
+   "n": 1813
   },
   {
    "name": "Bonobo",
@@ -1092,6 +1092,10 @@
   {
    "name": "Thievery Corporation",
    "n": 1638
+  },
+  {
+   "name": "The Prodigy",
+   "n": 1607
   },
   {
    "name": "Yann Tiersen",
@@ -1107,31 +1111,27 @@
   },
   {
    "name": "John Mayer",
-   "n": 1436
-  },
-  {
-   "name": "The Prodigy",
-   "n": 1435
-  },
-  {
-   "name": "Air",
-   "n": 1384
-  },
-  {
-   "name": "Tosca",
-   "n": 1354
+   "n": 1437
   },
   {
    "name": "Acda en de Munnik",
-   "n": 1336
+   "n": 1436
+  },
+  {
+   "name": "Air",
+   "n": 1386
+  },
+  {
+   "name": "Tosca",
+   "n": 1362
   },
   {
    "name": "DJ Shadow",
-   "n": 1293
+   "n": 1335
   },
   {
-   "name": "The Cinematic Orchestra",
-   "n": 1255
+   "name": "Anouk",
+   "n": 1256
   }
  ],
  "top30d": [
@@ -1169,7 +1169,7 @@
   },
   {
    "name": "Röyksopp",
-   "n": 26
+   "n": 27
   },
   {
    "name": "Goldmund",
