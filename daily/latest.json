@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T19:17:31+00:00",
-  "date": "2026-12-22",
-  "date_nl": "dinsdag 22 december 2026",
-  "mail_date": "2026-12-23",
-  "data_until": "2026-12-23T18:51:16+00:00",
+  "generated_at": "2026-12-24T01:50:57+00:00",
+  "date": "2026-12-23",
+  "date_nl": "woensdag 23 december 2026",
+  "mail_date": "2026-12-24",
+  "data_until": "2026-12-23T19:35:57+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 124,
+    "plays": 89,
     "avg_year": 77,
     "year": 2026,
     "verdict": "boven",
-    "line": "Gisteren: 124 nummers — ruim boven je daggemiddelde van 2026 (77; +61%)."
+    "line": "Gisteren: 89 nummers — boven je daggemiddelde van 2026 (77)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds november 2021 weer Spider Murphy Gang (1× gisteren)."
+      "text": "Voor het eerst sinds oktober 2021 weer Ede Staal (1× gisteren)."
     },
     {
       "type": "new",
       "label": "Nieuwe aanwinst",
-      "text": "Je haalde onlangs The Rolling Stones – The Rolling Stones in huis (30 oktober); gisteren draaide je 2 nummers van The Rolling Stones."
+      "text": "Je haalde onlangs Nirvana – In Utero in huis (5 november); gisteren draaide je 6 nummers van Nirvana."
     },
     {
-      "type": "shelf",
-      "label": "Kast × luisteren",
-      "text": "Bob Dylan – The Essential Bob Dylan (CD Compilation Reissue) staat al sinds mei 2025 in je kast; gisteren 4 nummers van gedraaid."
+      "type": "milestone",
+      "label": "Mijlpaal",
+      "text": "Maribou State ging gisteren over de 100 plays (nu 100, eerst gehoord in augustus 2015)."
     }
   ],
   "tip": {
-    "date": "2026-12-23",
-    "faded_line": "Yann Tiersen – Le Fabuleux Destin D'Amélie Poulain (2001) — 1.073× gedraaid, piek in 2007, laatst op 23 december 2025, staat in je kast.",
+    "date": "2026-12-24",
+    "faded_line": "Jason Mraz – Mr. A-Z (2005) — 414× gedraaid, piek in 2007, laatst op 24 december 2025, staat in je kast.",
     "faded": {
       "type": "album",
-      "artist": "Yann Tiersen",
-      "album": "Le Fabuleux Destin D'Amélie Poulain",
-      "plays": 1073,
+      "artist": "Jason Mraz",
+      "album": "Mr. A-Z",
+      "plays": 414,
       "peak_year": 2007,
-      "last_played": "2025-12-23",
-      "rank": 1,
+      "last_played": "2025-12-24",
+      "rank": 50,
       "in_collection": true,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "The Jimi Hendrix Experience – Axis: Bold As Love (1967, vinyl), klassieker uit je kast, #92 in de Rolling Stone 500, staat in 1001 Albums You Must Hear Before You Die, pas 1 van de 13 nummers ooit gedraaid.",
+    "kast_line": "Ryuichi Sakamoto – High Heels Soundtrack (1991, cd), nog nooit gedraaid.",
     "stats": {
-      "given": 60,
+      "given": 61,
       "followed": 22
     }
   },
@@ -57,98 +57,105 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Vangelis",
-          "total": 173,
-          "year": "2015"
+          "name": "Flight Of The Conchords",
+          "total": 410,
+          "year": "2008"
         },
         {
           "type": "m-track",
-          "artist": "Fred again..",
-          "title": "Marea (We’ve Lost Dancing)",
-          "n": 75,
-          "year": "2025"
+          "artist": "David Bowie",
+          "title": "The Stars (Are Out Tonight)",
+          "n": 25,
+          "year": "2013"
         },
         {
           "type": "repeat",
-          "artist": "Max Richter",
-          "title": "Autumn 1 - 2022",
-          "n": 3,
-          "year": "2022"
+          "artist": "Ariana Grande",
+          "title": "Santa Tell Me",
+          "n": 4,
+          "year": "2016"
+        },
+        {
+          "type": "first-track",
+          "artist": "James Bay",
+          "title": "Hold Back the River",
+          "total": 44,
+          "year": "2014"
         },
         {
           "type": "busiest",
-          "year": "2025",
-          "plays": 176,
+          "year": "2024",
+          "plays": 283,
           "top": {
-            "name": "A Tribe Called Quest",
-            "plays": 20
+            "name": "Sufjan Stevens",
+            "plays": 21
           }
         },
         {
           "type": "quietest",
-          "year": "2006",
-          "plays": 10,
+          "year": "2008",
+          "plays": 9,
           "top": {
-            "name": "OST",
-            "plays": 4
+            "name": "The Killers",
+            "plays": 5
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 176,
+          "plays": 141,
           "top": {
-            "name": "A Tribe Called Quest",
-            "plays": 20
+            "name": "Alanis Morissette",
+            "plays": 13
           }
         },
         {
           "year": "2024",
-          "plays": 48,
+          "plays": 283,
           "top": {
-            "name": "The Cure",
-            "plays": 17
+            "name": "Sufjan Stevens",
+            "plays": 21
           }
         },
         {
           "year": "2023",
-          "plays": 106,
+          "plays": 91,
           "top": {
-            "name": "Rod Stewart",
-            "plays": 20
+            "name": "Leo Kottke",
+            "plays": 14
           }
         },
         {
           "year": "2022",
-          "plays": 34,
+          "plays": 58,
           "top": {
-            "name": "Max Richter",
-            "plays": 10
+            "name": "Creedence Clearwater Revival",
+            "plays": 2
           }
         },
         {
           "year": "2021",
-          "plays": 27,
+          "plays": 31,
           "top": {
-            "name": "Thomas Newman",
-            "plays": 4
+            "name": "Modeselektor",
+            "plays": 2
           }
         },
         {
           "year": "2020",
-          "plays": 112,
+          "plays": 80,
           "top": {
-            "name": "Fleetwood Mac",
-            "plays": 4
+            "name": "Noortje Herlaar",
+            "plays": 3
           }
         },
         {
           "year": "2019",
-          "plays": 58,
+          "plays": 166,
           "top": {
-            "name": "Pearl Jam",
-            "plays": 3
+            "name": "Beastie Boys",
+            "plays": 53
           }
         },
         {
@@ -158,42 +165,42 @@
         },
         {
           "year": "2017",
-          "plays": 76,
+          "plays": 22,
           "top": {
-            "name": "Brown Feather Sparrow And Friends",
-            "plays": 7
+            "name": "Macy Gray",
+            "plays": 6
           }
         },
         {
           "year": "2016",
-          "plays": 32,
+          "plays": 252,
           "top": {
-            "name": "Mick Gordon",
-            "plays": 2
+            "name": "Kylie Minogue",
+            "plays": 8
           }
         },
         {
           "year": "2015",
-          "plays": 56,
+          "plays": 65,
           "top": {
-            "name": "Jamie xx",
-            "plays": 8
+            "name": "Faith Evans",
+            "plays": 4
           }
         },
         {
           "year": "2014",
-          "plays": 82,
+          "plays": 46,
           "top": {
-            "name": "Phon.o",
-            "plays": 12
+            "name": "Ed Sheeran",
+            "plays": 2
           }
         },
         {
           "year": "2013",
-          "plays": 11,
+          "plays": 12,
           "top": {
-            "name": "Red Hot Chili Peppers",
-            "plays": 8
+            "name": "Martin Garrix",
+            "plays": 3
           }
         },
         {
@@ -203,48 +210,45 @@
         },
         {
           "year": "2011",
-          "plays": 23,
-          "top": {
-            "name": "Crystal Castles",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 46,
-          "top": {
-            "name": "David Pomeranz",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 47,
-          "top": {
-            "name": "Acda en de Munnik",
-            "plays": 22
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 20,
-          "top": {
-            "name": "Jason Mraz",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2007",
           "plays": 0,
           "top": null
         },
         {
-          "year": "2006",
-          "plays": 10,
+          "year": "2010",
+          "plays": 26,
           "top": {
-            "name": "OST",
+            "name": "Alexander Kowalski",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 9,
+          "top": {
+            "name": "$olal",
+            "plays": 7
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 9,
+          "top": {
+            "name": "The Killers",
+            "plays": 5
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 11,
+          "top": {
+            "name": "LCD Soundsystem",
             "plays": 4
           }
+        },
+        {
+          "year": "2006",
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2005",
@@ -254,15 +258,15 @@
       ]
     },
     "lastfm_artists_in_collection": [
-      "Acda en de Munnik",
-      "Fleetwood Mac",
-      "Fred again..",
-      "Jason Mraz",
-      "Max Richter",
-      "Pearl Jam",
-      "Red Hot Chili Peppers",
-      "Rod Stewart",
-      "Vangelis"
+      "$olal",
+      "Alanis Morissette",
+      "Beastie Boys",
+      "David Bowie",
+      "Ed Sheeran",
+      "Flight Of The Conchords",
+      "Kylie Minogue",
+      "Leo Kottke",
+      "Macy Gray"
     ],
     "discogs": []
   }
