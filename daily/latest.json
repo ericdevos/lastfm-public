@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T09:49:55+00:00",
+  "generated_at": "2026-12-24T10:46:42+00:00",
   "date": "2026-12-23",
   "date_nl": "woensdag 23 december 2026",
   "mail_date": "2026-12-24",
-  "data_until": "2026-12-24T09:48:19+00:00",
+  "data_until": "2026-12-24T10:43:15+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
@@ -56,6 +56,13 @@
     "lastfm": {
       "highlights": [
         {
+          "type": "round",
+          "n": 150000,
+          "artist": "Britney Spears",
+          "title": "My Only Wish (This Year)",
+          "year": "2016"
+        },
+        {
           "type": "first-artist",
           "name": "Flight Of The Conchords",
           "total": 410,
@@ -63,10 +70,10 @@
         },
         {
           "type": "m-track",
-          "artist": "David Bowie",
-          "title": "The Stars (Are Out Tonight)",
-          "n": 25,
-          "year": "2013"
+          "artist": "Acda en de Munnik",
+          "title": "De kapitein, deel II",
+          "n": 50,
+          "year": "2020"
         },
         {
           "type": "repeat",
@@ -259,9 +266,9 @@
     },
     "lastfm_artists_in_collection": [
       "$olal",
+      "Acda en de Munnik",
       "Alanis Morissette",
       "Beastie Boys",
-      "David Bowie",
       "Ed Sheeran",
       "Flight Of The Conchords",
       "Kylie Minogue",
