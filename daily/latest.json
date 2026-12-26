@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T18:58:46+00:00",
-  "date": "2026-12-24",
-  "date_nl": "donderdag 24 december 2026",
-  "mail_date": "2026-12-25",
+  "generated_at": "2026-12-26T01:43:42+00:00",
+  "date": "2026-12-25",
+  "date_nl": "vrijdag 25 december 2026",
+  "mail_date": "2026-12-26",
   "data_until": "2026-12-25T18:48:43+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 149,
+    "plays": 157,
     "avg_year": 78,
     "year": 2026,
     "verdict": "boven",
-    "line": "Gisteren: 149 nummers — ruim boven je daggemiddelde van 2026 (78; +91%)."
+    "line": "Gisteren: 157 nummers — ruim boven je daggemiddelde van 2026 (78; +101%)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds februari 2009 weer Carré Rouge (1× gisteren)."
+      "text": "Voor het eerst sinds december 2014 weer All-4-One (1× gisteren)."
     },
     {
-      "type": "new",
-      "label": "Nieuwe aanwinst",
-      "text": "Je nieuwe aanwinst Mark Knopfler – Screenplaying (CD Compilation, binnen sinds 24 december) draaide je gisteren 18×."
+      "type": "milestone",
+      "label": "Mijlpaal",
+      "text": "Kate Bush ging gisteren over de 250 plays (nu 250, al van vóór februari 2005)."
     },
     {
-      "type": "shelf",
-      "label": "Kast × luisteren",
-      "text": "Thievery Corporation – The Cosmic Game (CD Album) staat al sinds december 2024 in je kast; gisteren 16 nummers van gedraaid."
+      "type": "discoveries",
+      "label": "Ontdekkingen",
+      "text": "10 artiesten hoorde je gisteren voor het eerst, o.a. The Weavers, David Kelly, Michael Doucet."
     }
   ],
   "tip": {
-    "date": "2026-12-25",
-    "faded_line": "Maria Mena – Apparently Unaffected (2005) — 382× gedraaid, piek in 2007, laatst op 23 december 2025, staat in je kast.",
+    "date": "2026-12-26",
+    "faded_line": "Trijntje Oosterhuis – Never Can Say Goodbye (2009) — 174× gedraaid, piek in 2010, laatst op 13 november 2025, staat in je kast.",
     "faded": {
       "type": "album",
-      "artist": "Maria Mena",
-      "album": "Apparently Unaffected",
-      "plays": 382,
-      "peak_year": 2007,
-      "last_played": "2025-12-23",
-      "rank": 64,
+      "artist": "Trijntje Oosterhuis",
+      "album": "Never Can Say Goodbye",
+      "plays": 174,
+      "peak_year": 2010,
+      "last_played": "2025-11-13",
+      "rank": 321,
       "in_collection": true,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Bruce Springsteen – Magic (2007, cd), pas 2× gedraaid.",
+    "kast_line": "Erykah Badu – Mama's Gun The Dutch Edition (2000, cd), klassieker uit je kast, #158 in de Rolling Stone 500, staat in 1001 Albums You Must Hear Before You Die, pas 4 van de 19 nummers ooit gedraaid.",
     "stats": {
-      "given": 62,
+      "given": 63,
       "followed": 22
     }
   },
@@ -57,214 +57,244 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Stevie Wonder",
-          "total": 541,
+          "name": "Bright Eyes",
+          "total": 193,
           "year": "2008"
         },
         {
-          "type": "m-track",
-          "artist": "Coldplay",
-          "title": "Don't Panic",
-          "n": 75,
-          "year": "2023"
+          "type": "comeback",
+          "name": "Lawrence",
+          "gapDays": 776,
+          "since": "2010-11-11",
+          "plays": 6,
+          "before": 113,
+          "year": "2012"
         },
         {
-          "type": "repeat",
-          "artist": "Frankie Goes to Hollywood",
-          "title": "The Power of Love",
-          "n": 3,
+          "type": "m-album",
+          "artist": "The Beatles",
+          "title": "Sgt. Pepper's Lonely Hearts Club Band",
+          "n": 250,
           "year": "2020"
         },
         {
+          "type": "repeat",
+          "artist": "will.i.am",
+          "title": "Scream & Shout",
+          "n": 3,
+          "year": "2012"
+        },
+        {
+          "type": "first-track",
+          "artist": "Neil Young",
+          "title": "Harvest Moon",
+          "total": 44,
+          "year": "2020"
+        },
+        {
+          "type": "kast",
+          "year": "2024",
+          "artist": "Editors",
+          "title": "The Back Room",
+          "release_id": 503142,
+          "medium": "CD",
+          "plays": 355,
+          "sameDay": 20
+        },
+        {
           "type": "busiest",
-          "year": "2021",
-          "plays": 163,
+          "year": "2023",
+          "plays": 219,
           "top": {
-            "name": "Mariah Carey",
+            "name": "Michael Bublé",
             "plays": 4
           }
         },
         {
           "type": "quietest",
-          "year": "2007",
-          "plays": 3,
+          "year": "2006",
+          "plays": 10,
           "top": {
-            "name": "Supperclub",
-            "plays": 1
+            "name": "Jamie Lidell",
+            "plays": 5
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 84,
+          "plays": 140,
           "top": {
-            "name": "The xx",
-            "plays": 16
+            "name": "Johann Sebastian Bach",
+            "plays": 56
           }
         },
         {
           "year": "2024",
-          "plays": 84,
+          "plays": 40,
           "top": {
-            "name": "Frank Sinatra",
-            "plays": 4
+            "name": "Bob Marley & The Wailers",
+            "plays": 14
           }
         },
         {
           "year": "2023",
-          "plays": 80,
+          "plays": 219,
           "top": {
-            "name": "Boards of Canada",
-            "plays": 31
+            "name": "Michael Bublé",
+            "plays": 4
           }
         },
         {
           "year": "2022",
-          "plays": 102,
+          "plays": 130,
           "top": {
-            "name": "Jamie Cullum",
-            "plays": 2
+            "name": "Fred again..",
+            "plays": 4
           }
         },
         {
           "year": "2021",
-          "plays": 163,
+          "plays": 50,
           "top": {
-            "name": "Mariah Carey",
-            "plays": 4
-          }
-        },
-        {
-          "year": "2020",
-          "plays": 157,
-          "top": {
-            "name": "Trijntje Oosterhuis",
-            "plays": 5
-          }
-        },
-        {
-          "year": "2019",
-          "plays": 70,
-          "top": {
-            "name": "Michael Bublé",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2018",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2017",
-          "plays": 151,
-          "top": {
-            "name": "Michael Bublé",
+            "name": "Kensington",
             "plays": 6
           }
         },
         {
-          "year": "2016",
-          "plays": 90,
-          "top": {
-            "name": "Angus & Julia Stone",
-            "plays": 4
-          }
-        },
-        {
-          "year": "2015",
-          "plays": 132,
+          "year": "2020",
+          "plays": 139,
           "top": {
             "name": "The Beatles",
-            "plays": 50
-          }
-        },
-        {
-          "year": "2014",
-          "plays": 33,
-          "top": {
-            "name": "Trijntje Oosterhuis",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2013",
-          "plays": 98,
-          "top": {
-            "name": "Trijntje Oosterhuis",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 34,
-          "top": {
-            "name": "Darlene Love",
             "plays": 4
           }
         },
         {
-          "year": "2011",
-          "plays": 45,
+          "year": "2019",
+          "plays": 30,
           "top": {
-            "name": "Michael Bublé",
-            "plays": 15
+            "name": "Thin Lizzy",
+            "plays": 2
           }
         },
         {
-          "year": "2010",
-          "plays": 36,
+          "year": "2018",
+          "plays": 64,
           "top": {
-            "name": "Brown Feather Sparrow And Friends",
+            "name": "Nils Frahm",
+            "plays": 5
+          }
+        },
+        {
+          "year": "2017",
+          "plays": 105,
+          "top": {
+            "name": "Yori Swart",
             "plays": 10
           }
         },
         {
-          "year": "2009",
-          "plays": 64,
+          "year": "2016",
+          "plays": 34,
           "top": {
-            "name": "Darlene Love",
-            "plays": 4
+            "name": "Bon Iver",
+            "plays": 9
           }
         },
         {
-          "year": "2008",
-          "plays": 90,
+          "year": "2015",
+          "plays": 208,
           "top": {
-            "name": "Clannad",
+            "name": "The Beatles",
+            "plays": 51
+          }
+        },
+        {
+          "year": "2014",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2013",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2012",
+          "plays": 107,
+          "top": {
+            "name": "Ronan Keating",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 46,
+          "top": {
+            "name": "July Skies",
+            "plays": 7
+          }
+        },
+        {
+          "year": "2010",
+          "plays": 20,
+          "top": {
+            "name": "Trijntje Oosterhuis",
             "plays": 14
           }
         },
         {
-          "year": "2007",
-          "plays": 3,
+          "year": "2009",
+          "plays": 29,
           "top": {
-            "name": "Supperclub",
-            "plays": 1
+            "name": "Acda en de Munnik",
+            "plays": 8
           }
         },
         {
-          "year": "2006",
+          "year": "2008",
+          "plays": 64,
+          "top": {
+            "name": "Novastar",
+            "plays": 10
+          }
+        },
+        {
+          "year": "2007",
           "plays": 0,
           "top": null
         },
         {
+          "year": "2006",
+          "plays": 10,
+          "top": {
+            "name": "Jamie Lidell",
+            "plays": 5
+          }
+        },
+        {
           "year": "2005",
-          "plays": 0,
-          "top": null
+          "plays": 21,
+          "top": {
+            "name": "Yann Tiersen",
+            "plays": 10
+          }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Clannad",
-      "Coldplay",
-      "Mariah Carey",
+      "Acda en de Munnik",
+      "Bob Marley & The Wailers",
+      "Editors",
+      "Fred again..",
+      "Jamie Lidell",
       "Michael Bublé",
-      "Stevie Wonder",
+      "Neil Young",
+      "Novastar",
       "The Beatles",
-      "The xx",
-      "Trijntje Oosterhuis"
+      "Trijntje Oosterhuis",
+      "Yann Tiersen",
+      "Yori Swart"
     ],
     "discogs": []
   }
