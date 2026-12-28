@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T20:00:14+00:00",
-  "date": "2026-12-26",
-  "date_nl": "zaterdag 26 december 2026",
-  "mail_date": "2026-12-27",
+  "generated_at": "2026-12-28T01:40:12+00:00",
+  "date": "2026-12-27",
+  "date_nl": "zondag 27 december 2026",
+  "mail_date": "2026-12-28",
   "data_until": "2026-12-27T17:53:40+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 133,
+    "plays": 87,
     "avg_year": 78,
     "year": 2026,
     "verdict": "boven",
-    "line": "Gisteren: 133 nummers — ruim boven je daggemiddelde van 2026 (78; +71%)."
+    "line": "Gisteren: 87 nummers — boven je daggemiddelde van 2026 (78)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds juni 2012 weer Herbert Grönemeyer (1× gisteren)."
+      "text": "Voor het eerst sinds februari 2022 weer Killing Joke (1× gisteren)."
     },
     {
-      "type": "new",
-      "label": "Nieuwe aanwinst",
-      "text": "Je haalde onlangs The Rolling Stones – The Rolling Stones in huis (30 oktober); gisteren draaide je 1 nummers van The Rolling Stones."
+      "type": "shelf",
+      "label": "Kast × luisteren",
+      "text": "Damien Rice – My Favourite Faded Fantasy (CD Album) staat al sinds minstens 2024 in je kast; gisteren 4 nummers van gedraaid."
     },
     {
-      "type": "discoveries",
-      "label": "Ontdekkingen",
-      "text": "6 artiesten hoorde je gisteren voor het eerst, o.a. The Aaron Lindsey Orchestra, Susie Arioli, Hanne Tveter."
+      "type": "top",
+      "label": "Topper",
+      "text": "Jack Johnson was je topper met 8 nummers (vooral Brushfire Fairytales [Remastered (Bonus Version)]); in totaal 1.467 plays sinds december 2006. Dat album staat ook in je kast."
     }
   ],
   "tip": {
-    "date": "2026-12-27",
-    "faded_line": "Kaiser Chiefs – Employment (2005) — 173× gedraaid, piek in 2007, laatst op 26 mei 2025, staat in je kast.",
+    "date": "2026-12-28",
+    "faded_line": "I Am Kloot – Sky at Night — 165× gedraaid, piek in 2013, laatst op 21 mei 2019.",
     "faded": {
       "type": "album",
-      "artist": "Kaiser Chiefs",
-      "album": "Employment",
-      "plays": 173,
-      "peak_year": 2007,
-      "last_played": "2025-05-26",
-      "rank": 322,
-      "in_collection": true,
+      "artist": "I Am Kloot",
+      "album": "Sky at Night",
+      "plays": 165,
+      "peak_year": 2013,
+      "last_played": "2019-05-21",
+      "rank": 338,
+      "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Q65 – Revolution (1966, vinyl), nog nooit gedraaid.",
+    "kast_line": "Mike Oldfield – Amarok (1990, cd), pas 1× gedraaid.",
     "stats": {
-      "given": 64,
+      "given": 65,
       "followed": 22
     }
   },
@@ -56,204 +56,215 @@
     "lastfm": {
       "highlights": [
         {
+          "type": "round",
+          "n": 350000,
+          "artist": "Ben Howard",
+          "title": "She Treats Me Well",
+          "year": "2025"
+        },
+        {
           "type": "first-artist",
-          "name": "Brian Wilson",
-          "total": 111,
+          "name": "Cut Copy",
+          "total": 328,
           "year": "2008"
         },
         {
           "type": "comeback",
-          "name": "Gregory Porter",
-          "gapDays": 688,
-          "since": "2015-02-08",
-          "plays": 13,
-          "before": 81,
-          "year": "2016"
+          "name": "The Jeff Healey Band",
+          "gapDays": 545,
+          "since": "2011-07-02",
+          "plays": 12,
+          "before": 86,
+          "year": "2012"
         },
         {
-          "type": "m-artist",
-          "name": "The xx",
-          "n": 1000,
-          "year": "2019"
+          "type": "m-track",
+          "artist": "Foo Fighters",
+          "title": "Everlong",
+          "n": 75,
+          "year": "2018"
         },
         {
           "type": "repeat",
           "artist": "Caroline Polachek",
           "title": "Sunset",
-          "n": 6,
+          "n": 3,
           "year": "2023"
         },
         {
           "type": "first-track",
-          "artist": "Toto",
-          "title": "Africa",
-          "total": 50,
-          "year": "2015"
+          "artist": "Silk Sonic",
+          "title": "Skate",
+          "total": 60,
+          "year": "2021"
         },
         {
           "type": "busiest",
-          "year": "2019",
-          "plays": 156,
+          "year": "2021",
+          "plays": 151,
           "top": {
-            "name": "Robin Thicke",
-            "plays": 19
+            "name": "Jon Hopkins",
+            "plays": 10
           }
         },
         {
           "type": "quietest",
-          "year": "2010",
-          "plays": 21,
+          "year": "2014",
+          "plays": 9,
           "top": {
-            "name": "Simon & Garfunkel",
-            "plays": 18
+            "name": "ABBA",
+            "plays": 1
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 109,
+          "plays": 76,
           "top": {
-            "name": "Ezra Collective",
-            "plays": 18
-          }
-        },
-        {
-          "year": "2024",
-          "plays": 97,
-          "top": {
-            "name": "Röyksopp",
-            "plays": 15
-          }
-        },
-        {
-          "year": "2023",
-          "plays": 150,
-          "top": {
-            "name": "Scuba",
-            "plays": 23
-          }
-        },
-        {
-          "year": "2022",
-          "plays": 61,
-          "top": {
-            "name": "Goldmund",
-            "plays": 15
-          }
-        },
-        {
-          "year": "2021",
-          "plays": 69,
-          "top": {
-            "name": "Hugh Hardie",
-            "plays": 5
-          }
-        },
-        {
-          "year": "2020",
-          "plays": 27,
-          "top": {
-            "name": "Tycho",
+            "name": "Michael Kiwanuka",
             "plays": 3
           }
         },
         {
-          "year": "2019",
-          "plays": 156,
+          "year": "2024",
+          "plays": 38,
           "top": {
-            "name": "Robin Thicke",
-            "plays": 19
+            "name": "José González",
+            "plays": 8
           }
         },
         {
-          "year": "2018",
-          "plays": 43,
+          "year": "2023",
+          "plays": 118,
           "top": {
-            "name": "Nils Frahm",
-            "plays": 15
+            "name": "Christian Löffler",
+            "plays": 36
           }
         },
         {
-          "year": "2017",
-          "plays": 44,
+          "year": "2022",
+          "plays": 95,
           "top": {
-            "name": "Heitor Pereira",
-            "plays": 21
+            "name": "Feyenoord Forever",
+            "plays": 3
           }
         },
         {
-          "year": "2016",
-          "plays": 54,
+          "year": "2021",
+          "plays": 151,
           "top": {
-            "name": "Gregory Porter",
-            "plays": 13
+            "name": "Jon Hopkins",
+            "plays": 10
           }
         },
         {
-          "year": "2015",
-          "plays": 40,
+          "year": "2020",
+          "plays": 89,
           "top": {
-            "name": "Toploader",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2014",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2013",
-          "plays": 70,
-          "top": {
-            "name": "Acda en de Munnik",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 138,
-          "top": {
-            "name": "The Cranberries",
-            "plays": 20
-          }
-        },
-        {
-          "year": "2011",
-          "plays": 72,
-          "top": {
-            "name": "Trijntje Oosterhuis",
+            "name": "Kiasmos",
             "plays": 14
           }
         },
         {
-          "year": "2010",
-          "plays": 21,
+          "year": "2019",
+          "plays": 139,
           "top": {
-            "name": "Simon & Garfunkel",
+            "name": "Ella Jenkins",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2018",
+          "plays": 68,
+          "top": {
+            "name": "Eurythmics",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2017",
+          "plays": 76,
+          "top": {
+            "name": "Julyan Brynn",
+            "plays": 2
+          }
+        },
+        {
+          "year": "2016",
+          "plays": 65,
+          "top": {
+            "name": "Austin Wintory",
             "plays": 18
           }
         },
         {
-          "year": "2009",
+          "year": "2015",
+          "plays": 55,
+          "top": {
+            "name": "CHVRCHES",
+            "plays": 11
+          }
+        },
+        {
+          "year": "2014",
+          "plays": 9,
+          "top": {
+            "name": "ABBA",
+            "plays": 1
+          }
+        },
+        {
+          "year": "2013",
           "plays": 0,
           "top": null
         },
         {
-          "year": "2008",
-          "plays": 106,
+          "year": "2012",
+          "plays": 123,
           "top": {
-            "name": "Beef",
-            "plays": 19
+            "name": "Red Hot Chili Peppers",
+            "plays": 17
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 23,
+          "top": {
+            "name": "Elton John",
+            "plays": 16
+          }
+        },
+        {
+          "year": "2010",
+          "plays": 66,
+          "top": {
+            "name": "Jason Mraz",
+            "plays": 24
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 70,
+          "top": {
+            "name": "Waylon",
+            "plays": 12
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 112,
+          "top": {
+            "name": "Life of Agony",
+            "plays": 16
           }
         },
         {
           "year": "2007",
-          "plays": 30,
+          "plays": 35,
           "top": {
-            "name": "Arovane",
-            "plays": 9
+            "name": "Common",
+            "plays": 13
           }
         },
         {
@@ -263,22 +274,23 @@
         },
         {
           "year": "2005",
-          "plays": 0,
-          "top": null
+          "plays": 15,
+          "top": {
+            "name": "Di-rect",
+            "plays": 2
+          }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Acda en de Munnik",
-      "Beef",
-      "Robin Thicke",
-      "Röyksopp",
-      "Scuba",
-      "Simon & Garfunkel",
-      "The Cranberries",
-      "The xx",
-      "Toto",
-      "Trijntje Oosterhuis"
+      "ABBA",
+      "Austin Wintory",
+      "Foo Fighters",
+      "Jason Mraz",
+      "José González",
+      "Red Hot Chili Peppers",
+      "Silk Sonic",
+      "The Jeff Healey Band"
     ],
     "discogs": []
   }
