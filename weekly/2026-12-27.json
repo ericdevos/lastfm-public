@@ -1,0 +1,2909 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-28T01:40:15+00:00",
+ "data_until": "2026-12-27T17:53:40+00:00",
+ "sync_ok": true,
+ "notes": {
+  "first_played": "first_played (en first in de opzoekbestanden) 2005-02-13 = al gedraaid vóór de eerste scrobble van 14 februari 2005, exacte datum onbekend. Schrijf dan \"al van vóór februari 2005\". Die plays tellen mee in total en rank."
+ },
+ "period": {
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "tz": "Europe/Amsterdam"
+ },
+ "week": {
+  "plays": 808,
+  "unique_artists": 396,
+  "artists": [
+   {
+    "name": "Dream Theater",
+    "plays": 33,
+    "total": 91,
+    "first_played": "2005-02-13",
+    "rank": 699,
+    "previous_rank": 997,
+    "gained": 298
+   },
+   {
+    "name": "Thievery Corporation",
+    "plays": 29,
+    "total": 1667,
+    "first_played": "2005-02-14",
+    "rank": 9,
+    "previous_rank": 10,
+    "gained": 1
+   },
+   {
+    "name": "Tosca",
+    "plays": 22,
+    "total": 1384,
+    "first_played": "2005-02-13",
+    "rank": 18,
+    "previous_rank": 18,
+    "gained": 0
+   },
+   {
+    "name": "Sufjan Stevens",
+    "plays": 21,
+    "total": 423,
+    "first_played": "2009-03-31",
+    "rank": 155,
+    "previous_rank": 160,
+    "gained": 5
+   },
+   {
+    "name": "Mark Knopfler",
+    "plays": 18,
+    "total": 66,
+    "first_played": "2017-02-21",
+    "rank": 902,
+    "previous_rank": 1182,
+    "gained": 280
+   },
+   {
+    "name": "Ocie Elliott",
+    "plays": 17,
+    "total": 54,
+    "first_played": "2020-07-11",
+    "rank": 1072,
+    "previous_rank": 1451,
+    "gained": 379
+   },
+   {
+    "name": "Camiel",
+    "plays": 15,
+    "total": 540,
+    "first_played": "2005-09-28",
+    "rank": 109,
+    "previous_rank": 113,
+    "gained": 4
+   },
+   {
+    "name": "Jack Johnson",
+    "plays": 15,
+    "total": 1467,
+    "first_played": "2006-12-11",
+    "rank": 14,
+    "previous_rank": 14,
+    "gained": 0
+   },
+   {
+    "name": "Korn",
+    "plays": 15,
+    "total": 203,
+    "first_played": "2006-08-18",
+    "rank": 364,
+    "previous_rank": 395,
+    "gained": 31
+   },
+   {
+    "name": "The Allman Brothers Band",
+    "plays": 13,
+    "total": 208,
+    "first_played": "2020-02-16",
+    "rank": 351,
+    "previous_rank": 378,
+    "gained": 27
+   },
+   {
+    "name": "John Mayer",
+    "plays": 11,
+    "total": 1440,
+    "first_played": "2005-04-24",
+    "rank": 15,
+    "previous_rank": 16,
+    "gained": 1
+   },
+   {
+    "name": "Michael Bublé",
+    "plays": 11,
+    "total": 363,
+    "first_played": "2009-05-25",
+    "rank": 185,
+    "previous_rank": 190,
+    "gained": 5
+   },
+   {
+    "name": "Neil Young",
+    "plays": 10,
+    "total": 166,
+    "first_played": "2012-06-06",
+    "rank": 443,
+    "previous_rank": 464,
+    "gained": 21
+   },
+   {
+    "name": "Norah Jones",
+    "plays": 10,
+    "total": 900,
+    "first_played": "2005-02-13",
+    "rank": 41,
+    "previous_rank": 43,
+    "gained": 2
+   },
+   {
+    "name": "The Beatles",
+    "plays": 9,
+    "total": 3288,
+    "first_played": "2005-02-13",
+    "rank": 1,
+    "previous_rank": 1,
+    "gained": 0
+   },
+   {
+    "name": "Rory Gallagher",
+    "plays": 9,
+    "total": 16,
+    "first_played": "2023-05-25",
+    "rank": 2876,
+    "previous_rank": 5481,
+    "gained": 2605
+   },
+   {
+    "name": "Johnny Cash",
+    "plays": 8,
+    "total": 157,
+    "first_played": "2005-02-13",
+    "rank": 465,
+    "previous_rank": 481,
+    "gained": 16
+   },
+   {
+    "name": "Nirvana",
+    "plays": 7,
+    "total": 260,
+    "first_played": "2005-02-13",
+    "rank": 280,
+    "previous_rank": 293,
+    "gained": 13
+   },
+   {
+    "name": "Damien Rice",
+    "plays": 6,
+    "total": 220,
+    "first_played": "2006-11-25",
+    "rank": 333,
+    "previous_rank": 339,
+    "gained": 6
+   },
+   {
+    "name": "Ella Fitzgerald",
+    "plays": 6,
+    "total": 55,
+    "first_played": "2008-12-19",
+    "rank": 1050,
+    "previous_rank": 1155,
+    "gained": 105
+   },
+   {
+    "name": "IAM",
+    "plays": 6,
+    "total": 13,
+    "first_played": "2005-09-21",
+    "rank": 3345,
+    "previous_rank": 5242,
+    "gained": 1897
+   },
+   {
+    "name": "Post Malone",
+    "plays": 6,
+    "total": 15,
+    "first_played": "2020-04-13",
+    "rank": 3042,
+    "previous_rank": 4495,
+    "gained": 1453
+   },
+   {
+    "name": "Bob Dylan",
+    "plays": 5,
+    "total": 200,
+    "first_played": "2005-02-13",
+    "rank": 370,
+    "previous_rank": 380,
+    "gained": 10
+   },
+   {
+    "name": "Bruce Springsteen",
+    "plays": 5,
+    "total": 570,
+    "first_played": "2005-02-13",
+    "rank": 101,
+    "previous_rank": 101,
+    "gained": 0
+   },
+   {
+    "name": "Elvis Presley",
+    "plays": 5,
+    "total": 226,
+    "first_played": "2006-10-04",
+    "rank": 319,
+    "previous_rank": 329,
+    "gained": 10
+   }
+  ],
+  "albums": [
+   {
+    "artist": "Dream Theater",
+    "album": "Once in a LIVEtime",
+    "plays": 23,
+    "total": 51,
+    "first_played": "2009-01-06",
+    "rank": 1150,
+    "previous_rank": 2019,
+    "gained": 869
+   },
+   {
+    "artist": "Tosca",
+    "album": "No Hassle",
+    "plays": 22,
+    "total": 319,
+    "first_played": "2009-06-19",
+    "rank": 86,
+    "previous_rank": 102,
+    "gained": 16
+   },
+   {
+    "artist": "Sufjan Stevens",
+    "album": "Songs For Christmas",
+    "plays": 21,
+    "total": 95,
+    "first_played": "2012-12-09",
+    "rank": 625,
+    "previous_rank": 828,
+    "gained": 203
+   },
+   {
+    "artist": "Mark Knopfler",
+    "album": "Screenplaying",
+    "plays": 18,
+    "total": 18,
+    "first_played": "2026-12-24",
+    "rank": 3126,
+    "previous_rank": null,
+    "gained": null
+   },
+   {
+    "artist": "Thievery Corporation",
+    "album": "The Cosmic Game",
+    "plays": 16,
+    "total": 605,
+    "first_played": "2006-02-03",
+    "rank": 12,
+    "previous_rank": 13,
+    "gained": 1
+   },
+   {
+    "artist": "Camiel",
+    "album": "Sunset",
+    "plays": 15,
+    "total": 263,
+    "first_played": "2008-08-25",
+    "rank": 130,
+    "previous_rank": 151,
+    "gained": 21
+   },
+   {
+    "artist": "Korn",
+    "album": "Life Is Peachy",
+    "plays": 14,
+    "total": 79,
+    "first_played": "2009-11-04",
+    "rank": 770,
+    "previous_rank": 933,
+    "gained": 163
+   },
+   {
+    "artist": "The Allman Brothers Band",
+    "album": "At Fillmore East",
+    "plays": 13,
+    "total": 141,
+    "first_played": "2023-01-04",
+    "rolling_stone_rank": 105,
+    "rank": 386,
+    "previous_rank": 438,
+    "gained": 52
+   },
+   {
+    "artist": "Thievery Corporation",
+    "album": "The Mirror Conspiracy",
+    "plays": 13,
+    "total": 242,
+    "first_played": "2012-07-02",
+    "rank": 158,
+    "previous_rank": 175,
+    "gained": 17
+   },
+   {
+    "artist": "Michael Bublé",
+    "album": "Christmas (Deluxe Special Edition)",
+    "plays": 11,
+    "total": 64,
+    "first_played": "2011-12-25",
+    "rank": 945,
+    "previous_rank": 1111,
+    "gained": 166
+   },
+   {
+    "artist": "Dream Theater",
+    "album": "Greatest Hit (...and 21 other pretty cool songs)",
+    "plays": 10,
+    "total": 13,
+    "first_played": "2008-09-25",
+    "rank": 4044,
+    "previous_rank": 13533,
+    "gained": 9489
+   },
+   {
+    "artist": "Neil Young",
+    "album": "Harvest Moon",
+    "plays": 10,
+    "total": 44,
+    "first_played": "2020-12-26",
+    "rank": 1339,
+    "previous_rank": 1734,
+    "gained": 395
+   },
+   {
+    "artist": "Ocie Elliott",
+    "album": "Bungalow",
+    "plays": 9,
+    "total": 24,
+    "first_played": "2026-10-01",
+    "rank": 2388,
+    "previous_rank": 3690,
+    "gained": 1302
+   },
+   {
+    "artist": "Rory Gallagher",
+    "album": "Tattoo",
+    "plays": 9,
+    "total": 11,
+    "first_played": "2025-11-06",
+    "rank": 4887,
+    "previous_rank": 24381,
+    "gained": 19494
+   },
+   {
+    "artist": "IAM",
+    "album": "Taxi",
+    "plays": 6,
+    "total": 12,
+    "first_played": "2009-02-18",
+    "rank": 4374,
+    "previous_rank": 7724,
+    "gained": 3350
+   },
+   {
+    "artist": "Nirvana",
+    "album": "Nevermind",
+    "plays": 6,
+    "total": 93,
+    "first_played": "2005-02-14",
+    "rolling_stone_rank": 6,
+    "in_1001": true,
+    "rank": 640,
+    "previous_rank": 686,
+    "gained": 46
+   },
+   {
+    "artist": "Norah Jones",
+    "album": "I Dream of Christmas",
+    "plays": 6,
+    "total": 17,
+    "first_played": "2023-12-26",
+    "rank": 3285,
+    "previous_rank": 4826,
+    "gained": 1541
+   },
+   {
+    "artist": "Ocie Elliott",
+    "album": "In That Room",
+    "plays": 6,
+    "total": 11,
+    "first_played": "2024-01-27",
+    "rank": 4844,
+    "previous_rank": 9439,
+    "gained": 4595
+   },
+   {
+    "artist": "Ella Fitzgerald",
+    "album": "Ella Wishes You a Swinging Christmas (Expanded Edition)",
+    "plays": 5,
+    "total": 24,
+    "first_played": "2016-12-23",
+    "rank": 2351,
+    "previous_rank": 2920,
+    "gained": 569
+   },
+   {
+    "artist": "Bob B. Soxx & The Blue Jeans",
+    "album": "A Christmas Gift For You from Phil Spector",
+    "plays": 4,
+    "total": 23,
+    "first_played": "2009-12-25",
+    "rank": 2422,
+    "previous_rank": 2898,
+    "gained": 476
+   },
+   {
+    "artist": "Bob Dylan",
+    "album": "The Essential Bob Dylan",
+    "plays": 4,
+    "total": 42,
+    "first_played": "2019-06-22",
+    "rank": 1378,
+    "previous_rank": 1503,
+    "gained": 125
+   },
+   {
+    "artist": "Damien Rice",
+    "album": "My Favourite Faded Fantasy",
+    "plays": 4,
+    "total": 19,
+    "first_played": "2014-10-21",
+    "rank": 2917,
+    "previous_rank": 3584,
+    "gained": 667
+   },
+   {
+    "artist": "Dido",
+    "album": "No Angel",
+    "plays": 4,
+    "total": 194,
+    "first_played": "2005-02-13",
+    "rank": 233,
+    "previous_rank": 243,
+    "gained": 10
+   },
+   {
+    "artist": "John Mayer",
+    "album": "Where The Light Is: John Mayer Live In Los Angeles",
+    "plays": 4,
+    "total": 54,
+    "first_played": "2014-06-09",
+    "rank": 1090,
+    "previous_rank": 1178,
+    "gained": 88
+   },
+   {
+    "artist": "Johnny Cash",
+    "album": "The Classic Christmas Album",
+    "plays": 4,
+    "total": 17,
+    "first_played": "2024-12-24",
+    "rank": 3264,
+    "previous_rank": 4093,
+    "gained": 829
+   }
+  ],
+  "tracks": [
+   {
+    "artist": "Linkin Park",
+    "track": "One More Light",
+    "plays": 3
+   },
+   {
+    "artist": "Band Aid",
+    "track": "Do They Know It's Christmas",
+    "plays": 2
+   },
+   {
+    "artist": "Bob B. Soxx & The Blue Jeans",
+    "track": "Here Comes Santa Claus",
+    "plays": 2
+   },
+   {
+    "artist": "Bob B. Soxx & The Blue Jeans",
+    "track": "The Bells Of St. Mary",
+    "plays": 2
+   },
+   {
+    "artist": "Bryan Adams",
+    "track": "Summer of '69",
+    "plays": 2
+   },
+   {
+    "artist": "Dana",
+    "track": "It's Gonna Be a Cold, Cold Christmas",
+    "plays": 2
+   },
+   {
+    "artist": "Destiny's Child",
+    "track": "White Christmas",
+    "plays": 2
+   },
+   {
+    "artist": "Donna Summer",
+    "track": "State of Independence",
+    "plays": 2
+   },
+   {
+    "artist": "Dream Theater",
+    "track": "Peruvian Skies",
+    "plays": 2
+   },
+   {
+    "artist": "Eddie Vedder",
+    "track": "Society",
+    "plays": 2
+   },
+   {
+    "artist": "Frankie Goes to Hollywood",
+    "track": "The Power of Love",
+    "plays": 2
+   },
+   {
+    "artist": "Golden Earring",
+    "track": "Back Home",
+    "plays": 2
+   },
+   {
+    "artist": "Hootie & The Blowfish",
+    "track": "The Christmas Song",
+    "plays": 2
+   },
+   {
+    "artist": "Jack Johnson",
+    "track": "Bubble Toes",
+    "plays": 2
+   },
+   {
+    "artist": "Jack Johnson",
+    "track": "The Upsetter",
+    "plays": 2
+   },
+   {
+    "artist": "The Jackson 5",
+    "track": "Santa Claus Is Coming To Town",
+    "plays": 2
+   },
+   {
+    "artist": "Jeff Buckley",
+    "track": "Grace",
+    "plays": 2
+   },
+   {
+    "artist": "John Mayer",
+    "track": "83",
+    "plays": 2
+   },
+   {
+    "artist": "Johnny Cash",
+    "track": "Christmas Time's A-Comin'",
+    "plays": 2
+   },
+   {
+    "artist": "Michael Bublé",
+    "track": "All I Want for Christmas Is You",
+    "plays": 2
+   },
+   {
+    "artist": "Natalie Imbruglia",
+    "track": "Torn",
+    "plays": 2
+   },
+   {
+    "artist": "Nirvana",
+    "track": "In Bloom",
+    "plays": 2
+   },
+   {
+    "artist": "Ocie Elliott",
+    "track": "By the Way",
+    "plays": 2
+   },
+   {
+    "artist": "Prince",
+    "track": "1999",
+    "plays": 2
+   },
+   {
+    "artist": "Sinéad O'Connor",
+    "track": "Nothing Compares 2 U",
+    "plays": 2
+   }
+  ],
+  "new_artists": [
+   {
+    "name": "Lyra Gigavolt",
+    "plays": 2
+   },
+   {
+    "name": "The Weavers",
+    "plays": 2
+   },
+   {
+    "name": "The Aaron Lindsey Orchestra",
+    "plays": 1
+   },
+   {
+    "name": "Adiemus",
+    "plays": 1
+   },
+   {
+    "name": "B.J. Thomas",
+    "plays": 1
+   },
+   {
+    "name": "Boy George",
+    "plays": 1
+   },
+   {
+    "name": "Cuba L.A.",
+    "plays": 1
+   },
+   {
+    "name": "Cult Of Sound",
+    "plays": 1
+   },
+   {
+    "name": "Dan Drary",
+    "plays": 1
+   },
+   {
+    "name": "David Kelly",
+    "plays": 1
+   },
+   {
+    "name": "Dennis Riley-Jones",
+    "plays": 1
+   },
+   {
+    "name": "Denzel Sachs",
+    "plays": 1
+   },
+   {
+    "name": "Eddy Arnold",
+    "plays": 1
+   },
+   {
+    "name": "Hanne Tveter",
+    "plays": 1
+   },
+   {
+    "name": "Husky",
+    "plays": 1
+   },
+   {
+    "name": "Jesse Marchant",
+    "plays": 1
+   },
+   {
+    "name": "Karlito",
+    "plays": 1
+   },
+   {
+    "name": "Kenny Neal",
+    "plays": 1
+   },
+   {
+    "name": "Lex Uiting",
+    "plays": 1
+   },
+   {
+    "name": "Liquid Gold",
+    "plays": 1
+   },
+   {
+    "name": "Mama Badema Sissoko",
+    "plays": 1
+   },
+   {
+    "name": "Mariana Ramos",
+    "plays": 1
+   },
+   {
+    "name": "Michael Doucet",
+    "plays": 1
+   },
+   {
+    "name": "Orange Blue",
+    "plays": 1
+   },
+   {
+    "name": "Prettig Weekend & De Berini's",
+    "plays": 1
+   },
+   {
+    "name": "Ron Bladworth",
+    "plays": 1
+   },
+   {
+    "name": "Seiden Trio",
+    "plays": 1
+   },
+   {
+    "name": "SMiLE.dk",
+    "plays": 1
+   },
+   {
+    "name": "Susie Arioli",
+    "plays": 1
+   },
+   {
+    "name": "Thames Quartet",
+    "plays": 1
+   },
+   {
+    "name": "Tom Smith & Andy Burrows",
+    "plays": 1
+   },
+   {
+    "name": "Uriah Heep",
+    "plays": 1
+   },
+   {
+    "name": "Zeger Vandersteene",
+    "plays": 1
+   }
+  ],
+  "new_albums": [
+   {
+    "artist": "Mark Knopfler",
+    "album": "Screenplaying",
+    "plays": 18
+   },
+   {
+    "artist": "Brown Feather Sparrow",
+    "album": "How To Throw A Christmas PArty",
+    "plays": 2
+   },
+   {
+    "artist": "Frank Sinatra",
+    "album": "The Best Of Christmas: 75 Original Recordings",
+    "plays": 2
+   },
+   {
+    "artist": "Lyra Gigavolt",
+    "album": "Just Dance – Decades of Hits: Original Creations (Game Soundt",
+    "plays": 2
+   },
+   {
+    "artist": "Olivia Rodrigo",
+    "album": "you seem pretty sad for a girl so in love",
+    "plays": 2
+   },
+   {
+    "artist": "Post Malone",
+    "album": "Stoney (10 Year Anniversary)",
+    "plays": 2
+   },
+   {
+    "artist": "The Weavers",
+    "album": "The Best Of Christmas: 75 Original Recordings",
+    "plays": 2
+   },
+   {
+    "artist": "3T",
+    "album": "Knuffelkerst",
+    "plays": 1
+   },
+   {
+    "artist": "The Aaron Lindsey Orchestra",
+    "album": "Motown Christmas",
+    "plays": 1
+   },
+   {
+    "artist": "Adiemus",
+    "album": "Mega Top 50, 1995",
+    "plays": 1
+   },
+   {
+    "artist": "All-4-One",
+    "album": "Rock Christmas: The Very Best Of",
+    "plays": 1
+   },
+   {
+    "artist": "All Saints",
+    "album": "Het beste uit de Mega Top 100: '98",
+    "plays": 1
+   },
+   {
+    "artist": "The Andrews Sisters",
+    "album": "The Best Of Christmas: 75 Original Recordings",
+    "plays": 1
+   },
+   {
+    "artist": "B.J. Thomas",
+    "album": "Douwe Egberts wenst U een vrolijk Kerstfeest",
+    "plays": 1
+   },
+   {
+    "artist": "Backstreet Boys",
+    "album": "The All Time Greatest Christmas Songs",
+    "plays": 1
+   },
+   {
+    "artist": "Band Aid",
+    "album": "The All Time Greatest Christmas Songs",
+    "plays": 1
+   },
+   {
+    "artist": "Barbra Streisand",
+    "album": "Let's Talk About Love",
+    "plays": 1
+   },
+   {
+    "artist": "Ben Howard",
+    "album": "Is It?",
+    "plays": 1
+   },
+   {
+    "artist": "Beyoncé",
+    "album": "8 Days of Christmas",
+    "plays": 1
+   },
+   {
+    "artist": "Bing Crosby",
+    "album": "Foute Kerst-CD van Q-Music 2008",
+    "plays": 1
+   },
+   {
+    "artist": "BLØF",
+    "album": "TMF Hitzone 6",
+    "plays": 1
+   },
+   {
+    "artist": "Blanco White",
+    "album": "Green Island Days",
+    "plays": 1
+   },
+   {
+    "artist": "Blanco White",
+    "album": "Pacifico (feat. Jasmine Jethwa)",
+    "plays": 1
+   },
+   {
+    "artist": "Bob Dylan",
+    "album": "Pat Garrett & Billy the Kid (Soundtrack from the Motion Picture)",
+    "plays": 1
+   },
+   {
+    "artist": "Boy George",
+    "album": "Now the Music: Reggae Dance",
+    "plays": 1
+   },
+   {
+    "artist": "Boyzone",
+    "album": "TMF Hitzone 3",
+    "plays": 1
+   },
+   {
+    "artist": "Chris Rea",
+    "album": "KnuffelKerst",
+    "plays": 1
+   },
+   {
+    "artist": "Chris Stapleton",
+    "album": "White Horse",
+    "plays": 1
+   },
+   {
+    "artist": "Chumbawamba",
+    "album": "Het beste uit de Mega Top 100: 1997",
+    "plays": 1
+   },
+   {
+    "artist": "City To City",
+    "album": "Het beste uit De Mega Top 100: '99",
+    "plays": 1
+   },
+   {
+    "artist": "Cuba L.A.",
+    "album": "Putumayo Presents: Christmas Around The World",
+    "plays": 1
+   },
+   {
+    "artist": "Cult Of Sound",
+    "album": "Just Dance – Decades of Hits: Original Creations (Game Soundt",
+    "plays": 1
+   },
+   {
+    "artist": "Cutting Crew",
+    "album": "lata 80",
+    "plays": 1
+   },
+   {
+    "artist": "Dan Drary",
+    "album": "Putumayo Presents: Christmas Around The World",
+    "plays": 1
+   },
+   {
+    "artist": "Dana",
+    "album": "The All Time Greatest Christmas Songs",
+    "plays": 1
+   },
+   {
+    "artist": "Dana",
+    "album": "Foute Kerst-CD van Q-Music 2008",
+    "plays": 1
+   },
+   {
+    "artist": "David Kelly",
+    "album": "Douwe Egberts Wenst u een vrolijk Kerstfeest",
+    "plays": 1
+   },
+   {
+    "artist": "De Dijk",
+    "album": "Wakker In Een Vreemde Wereld",
+    "plays": 1
+   },
+   {
+    "artist": "Dennis Riley-Jones",
+    "album": "Christmas Time Is Here",
+    "plays": 1
+   },
+   {
+    "artist": "Denzel Sachs",
+    "album": "Have Yourself A Merry Little Christmas",
+    "plays": 1
+   },
+   {
+    "artist": "Donna Summer",
+    "album": "Knuffelkerst",
+    "plays": 1
+   },
+   {
+    "artist": "Duo Stiehler/Lucaciu",
+    "album": "7700 Tage",
+    "plays": 1
+   },
+   {
+    "artist": "Eddy Arnold",
+    "album": "The Best of Christmas: 75 Original Recordings",
+    "plays": 1
+   },
+   {
+    "artist": "Ede Staal",
+    "album": "Mien toentje",
+    "plays": 1
+   },
+   {
+    "artist": "Ella Fitzgerald",
+    "album": "The Best of Christmas: 75 Original Recordings",
+    "plays": 1
+   },
+   {
+    "artist": "Ennio Morricone",
+    "album": "Once Upon a Time in the West - Ennio Morricone Music Collection (The Complete Edition)",
+    "plays": 1
+   },
+   {
+    "artist": "Eternal Time Trio",
+    "album": "Christmas Serenade",
+    "plays": 1
+   },
+   {
+    "artist": "Fink",
+    "album": "2 Meter Sessions",
+    "plays": 1
+   },
+   {
+    "artist": "Frankie Goes to Hollywood",
+    "album": "The All Time Greatest Christmas Songs",
+    "plays": 1
+   },
+   {
+    "artist": "Gavin DeGraw",
+    "album": "Radio 538: Hitzone 60",
+    "plays": 1
+   },
+   {
+    "artist": "Genesis",
+    "album": "Invisible Touch",
+    "plays": 1
+   },
+   {
+    "artist": "Gerard Joling",
+    "album": "Foute Kerst-CD van Q-Music 2008",
+    "plays": 1
+   },
+   {
+    "artist": "Gladys Knight & The Pips",
+    "album": "The All Time Greatest Christmas Songs",
+    "plays": 1
+   },
+   {
+    "artist": "Haddaway",
+    "album": "The Greatest Hits '93, Volume 3",
+    "plays": 1
+   },
+   {
+    "artist": "Hanne Tveter",
+    "album": "Putumayo Presents Latin Christmas",
+    "plays": 1
+   },
+   {
+    "artist": "Heart",
+    "album": "Best Of Classic Rock",
+    "plays": 1
+   },
+   {
+    "artist": "Husky",
+    "album": "Stardust Blues",
+    "plays": 1
+   },
+   {
+    "artist": "James Jackson Jazz Trio",
+    "album": "Frosty The Snowman",
+    "plays": 1
+   },
+   {
+    "artist": "Jesse Marchant",
+    "album": "Jesse Marchant",
+    "plays": 1
+   },
+   {
+    "artist": "John Lennon & Yoko Ono",
+    "album": "Knuffelkerst",
+    "plays": 1
+   },
+   {
+    "artist": "Jono McCleery",
+    "album": "Reconcile",
+    "plays": 1
+   },
+   {
+    "artist": "José Feliciano",
+    "album": "Foute Kerst-CD van Deckers en Ornelis",
+    "plays": 1
+   },
+   {
+    "artist": "K-Ci & JoJo",
+    "album": "TMF Hitzone 8",
+    "plays": 1
+   },
+   {
+    "artist": "K3",
+    "album": "Mamasé!",
+    "plays": 1
+   },
+   {
+    "artist": "Karlito",
+    "album": "Taxi",
+    "plays": 1
+   },
+   {
+    "artist": "Kay Starr",
+    "album": "The Best Of Christmas: 75 Original Recordings",
+    "plays": 1
+   },
+   {
+    "artist": "The Kelly Family",
+    "album": "Foute Kerst-CD van Q-Music 2008",
+    "plays": 1
+   },
+   {
+    "artist": "Kenny Neal",
+    "album": "Putumayo Presents Blues Christmas",
+    "plays": 1
+   },
+   {
+    "artist": "Killing Joke",
+    "album": "Night Time",
+    "plays": 1
+   },
+   {
+    "artist": "Lex Uiting",
+    "album": "LEX",
+    "plays": 1
+   },
+   {
+    "artist": "Liquid Gold",
+    "album": "Foute CD Van Q-Music, Volume 10",
+    "plays": 1
+   },
+   {
+    "artist": "Lucenzo",
+    "album": "Danza Kuduro 2019 (Luigi Ramirez Remix)",
+    "plays": 1
+   },
+   {
+    "artist": "Mama Badema Sissoko",
+    "album": "Soleil de minuit",
+    "plays": 1
+   },
+   {
+    "artist": "The Manhattan Transfer",
+    "album": "The All Time Greatest Christmas Songs",
+    "plays": 1
+   },
+   {
+    "artist": "Mariana Ramos",
+    "album": "Quinta",
+    "plays": 1
+   },
+   {
+    "artist": "Marien Dorleijn (Moss)",
+    "album": "Perfect Kerstkippenvel (by St. Paul) - hetzesdevlak.blogspot.com - eerstehulpbijplaatopnamen",
+    "plays": 1
+   },
+   {
+    "artist": "Martin Landström",
+    "album": "A Wishful Night",
+    "plays": 1
+   },
+   {
+    "artist": "Mathilde Santing",
+    "album": "Het beste uit De Mega Top 100: '99",
+    "plays": 1
+   },
+   {
+    "artist": "Meadow Park",
+    "album": "Winter Wonderland",
+    "plays": 1
+   },
+   {
+    "artist": "Michael Doucet",
+    "album": "Putumayo Presents: Christmas Around The World",
+    "plays": 1
+   },
+   {
+    "artist": "Natalie Imbruglia",
+    "album": "Het beste uit de Mega Top 100: '98",
+    "plays": 1
+   },
+   {
+    "artist": "Natalie Merchant",
+    "album": "A Very Special Christmas 3",
+    "plays": 1
+   },
+   {
+    "artist": "Nick Mulvey",
+    "album": "Moment Of Surrender",
+    "plays": 1
+   },
+   {
+    "artist": "Niels Henningsen",
+    "album": "Jingle Bells",
+    "plays": 1
+   },
+   {
+    "artist": "Noah Kahan",
+    "album": "Dial Drunk (with Post Malone)",
+    "plays": 1
+   },
+   {
+    "artist": "Norah Jones",
+    "album": "The Ultimate Jazz Christmas",
+    "plays": 1
+   },
+   {
+    "artist": "Orange Blue",
+    "album": "Rock Christmas: The Very Best Of",
+    "plays": 1
+   },
+   {
+    "artist": "Orlando \"Cachaíto\" López",
+    "album": "Cachaito (with Angá Díaz, Amadito Valdés, Carlos González, Manuel Galbán & Bigga Morrison)",
+    "plays": 1
+   },
+   {
+    "artist": "Paul McCartney",
+    "album": "Knuffelkerst",
+    "plays": 1
+   },
+   {
+    "artist": "Paul Young",
+    "album": "A Very Special Christmas 2",
+    "plays": 1
+   },
+   {
+    "artist": "Post Malone",
+    "album": "beerbongs & bentleys",
+    "plays": 1
+   },
+   {
+    "artist": "Post Malone",
+    "album": "I Had Some Help",
+    "plays": 1
+   },
+   {
+    "artist": "Prettig Weekend & De Berini's",
+    "album": "Prettig Weekend in Rotterdam",
+    "plays": 1
+   },
+   {
+    "artist": "Putumayo",
+    "album": "Global Pulse by Putumayo",
+    "plays": 1
+   },
+   {
+    "artist": "Ramses Shaffy",
+    "album": "Ramses II",
+    "plays": 1
+   },
+   {
+    "artist": "Ricky Martin",
+    "album": "The All Time Greatest Christmas Songs",
+    "plays": 1
+   },
+   {
+    "artist": "The Rolling Stones",
+    "album": "She's A Rainbow / Dandelion / We Love You",
+    "plays": 1
+   },
+   {
+    "artist": "Roméo",
+    "album": "Het beste uit de Mega Top 100: '98",
+    "plays": 1
+   },
+   {
+    "artist": "Ron Bladworth",
+    "album": "Somewhere In My Memory",
+    "plays": 1
+   },
+   {
+    "artist": "Sabrina Carpenter",
+    "album": "Manchild",
+    "plays": 1
+   },
+   {
+    "artist": "Scott McKenzie",
+    "album": "100 No. 1 Hits, Volume 2",
+    "plays": 1
+   },
+   {
+    "artist": "Seiden Trio",
+    "album": "Frosty the Snowman",
+    "plays": 1
+   },
+   {
+    "artist": "Sheryl Crow",
+    "album": "A Very Special Christmas 3",
+    "plays": 1
+   },
+   {
+    "artist": "Slade",
+    "album": "Foute Kerst-CD van Deckers en Ornelis",
+    "plays": 1
+   },
+   {
+    "artist": "SMiLE.dk",
+    "album": "Smile",
+    "plays": 1
+   },
+   {
+    "artist": "Snow",
+    "album": "Het Beste Uit De Mega Top 50 Van '93",
+    "plays": 1
+   },
+   {
+    "artist": "Solid HarmoniE",
+    "album": "Knuffelkerst",
+    "plays": 1
+   },
+   {
+    "artist": "Solid HarmoniE",
+    "album": "TMF Hitzone 3",
+    "plays": 1
+   },
+   {
+    "artist": "The Specials",
+    "album": "Reflex Of The 80's",
+    "plays": 1
+   },
+   {
+    "artist": "Spider Murphy Gang",
+    "album": "Dolce Vita",
+    "plays": 1
+   },
+   {
+    "artist": "The Supermen Lovers",
+    "album": "The Player",
+    "plays": 1
+   },
+   {
+    "artist": "Susie Arioli",
+    "album": "Putumayo Presents Latin Christmas",
+    "plays": 1
+   },
+   {
+    "artist": "Taylor Swift",
+    "album": "THE TORTURED POETS DEPARTMENT",
+    "plays": 1
+   },
+   {
+    "artist": "Ten Sharp",
+    "album": "Knuffelkerst",
+    "plays": 1
+   },
+   {
+    "artist": "Thames Quartet",
+    "album": "Silent Night",
+    "plays": 1
+   },
+   {
+    "artist": "Tom Jones with Zucchero",
+    "album": "Reload",
+    "plays": 1
+   },
+   {
+    "artist": "Tom Smith & Andy Burrows",
+    "album": "Funny Looking Angels",
+    "plays": 1
+   },
+   {
+    "artist": "The Trammps",
+    "album": "Foute CD van Q-Music, Volume 2",
+    "plays": 1
+   },
+   {
+    "artist": "Urbanus",
+    "album": "Foute Kerst-CD van Deckers en Ornelis",
+    "plays": 1
+   },
+   {
+    "artist": "Uriah Heep",
+    "album": "Demons and Wizards (Deluxe Edition)",
+    "plays": 1
+   },
+   {
+    "artist": "Van Halen",
+    "album": "Best of Volume 1",
+    "plays": 1
+   },
+   {
+    "artist": "Volumia!",
+    "album": "TMF Hitzone 3",
+    "plays": 1
+   },
+   {
+    "artist": "Wallners",
+    "album": "End of Circles",
+    "plays": 1
+   },
+   {
+    "artist": "Wham!",
+    "album": "Foute Kerst-CD van Deckers en Ornelis",
+    "plays": 1
+   },
+   {
+    "artist": "Wildstylez",
+    "album": "Year of Summer",
+    "plays": 1
+   },
+   {
+    "artist": "Zeger Vandersteene",
+    "album": "Douwe Egberts Wenst u een vrolijk Kerstfeest",
+    "plays": 1
+   }
+  ],
+  "risers": {
+   "rule": "plek aller tijden na deze week tegenover ervoor; alleen wie nu in de top 1000 staat en deze week gedraaid is; previous_rank null = nieuw in de ranglijst",
+   "artists": [
+    {
+     "name": "Dream Theater",
+     "rank": 699,
+     "previous_rank": 997,
+     "gained": 298,
+     "plays_week": 33,
+     "total": 91
+    },
+    {
+     "name": "Mark Knopfler",
+     "rank": 902,
+     "previous_rank": 1182,
+     "gained": 280,
+     "plays_week": 18,
+     "total": 66
+    },
+    {
+     "name": "Destiny's Child",
+     "rank": 910,
+     "previous_rank": 944,
+     "gained": 34,
+     "plays_week": 3,
+     "total": 65
+    },
+    {
+     "name": "Korn",
+     "rank": 364,
+     "previous_rank": 395,
+     "gained": 31,
+     "plays_week": 15,
+     "total": 203
+    },
+    {
+     "name": "The Allman Brothers Band",
+     "rank": 351,
+     "previous_rank": 378,
+     "gained": 27,
+     "plays_week": 13,
+     "total": 208
+    },
+    {
+     "name": "Frank Sinatra",
+     "rank": 957,
+     "previous_rank": 980,
+     "gained": 23,
+     "plays_week": 2,
+     "total": 61
+    },
+    {
+     "name": "Maarten van Roozendaal",
+     "rank": 962,
+     "previous_rank": 985,
+     "gained": 23,
+     "plays_week": 2,
+     "total": 61
+    },
+    {
+     "name": "Neil Young",
+     "rank": 443,
+     "previous_rank": 464,
+     "gained": 21,
+     "plays_week": 10,
+     "total": 166
+    },
+    {
+     "name": "Johnny Cash",
+     "rank": 465,
+     "previous_rank": 481,
+     "gained": 16,
+     "plays_week": 8,
+     "total": 157
+    },
+    {
+     "name": "Nirvana",
+     "rank": 280,
+     "previous_rank": 293,
+     "gained": 13,
+     "plays_week": 7,
+     "total": 260
+    }
+   ],
+   "albums": [
+    {
+     "artist": "Sufjan Stevens",
+     "album": "Songs For Christmas",
+     "rank": 625,
+     "previous_rank": 828,
+     "gained": 203,
+     "plays_week": 21,
+     "total": 95
+    },
+    {
+     "artist": "Michael Bublé",
+     "album": "Christmas (Deluxe Special Edition)",
+     "rank": 945,
+     "previous_rank": 1111,
+     "gained": 166,
+     "plays_week": 11,
+     "total": 64
+    },
+    {
+     "artist": "Korn",
+     "album": "Life Is Peachy",
+     "rank": 770,
+     "previous_rank": 933,
+     "gained": 163,
+     "plays_week": 14,
+     "total": 79
+    },
+    {
+     "artist": "The Allman Brothers Band",
+     "album": "At Fillmore East",
+     "rank": 386,
+     "previous_rank": 438,
+     "gained": 52,
+     "plays_week": 13,
+     "total": 141
+    },
+    {
+     "artist": "Nirvana",
+     "album": "Nevermind",
+     "rank": 640,
+     "previous_rank": 686,
+     "gained": 46,
+     "plays_week": 6,
+     "total": 93
+    },
+    {
+     "artist": "Jack Johnson",
+     "album": "All the Light Above It Too",
+     "rank": 862,
+     "previous_rank": 886,
+     "gained": 24,
+     "plays_week": 2,
+     "total": 71
+    },
+    {
+     "artist": "Damien Rice",
+     "album": "9",
+     "rank": 859,
+     "previous_rank": 882,
+     "gained": 23,
+     "plays_week": 2,
+     "total": 71
+    },
+    {
+     "artist": "Birdy",
+     "album": "Fire Within (Deluxe)",
+     "rank": 787,
+     "previous_rank": 809,
+     "gained": 22,
+     "plays_week": 2,
+     "total": 77
+    },
+    {
+     "artist": "Camiel",
+     "album": "Sunset",
+     "rank": 130,
+     "previous_rank": 151,
+     "gained": 21,
+     "plays_week": 15,
+     "total": 263
+    },
+    {
+     "artist": "Trijntje Oosterhuis",
+     "album": "This Is The Season",
+     "rank": 487,
+     "previous_rank": 508,
+     "gained": 21,
+     "plays_week": 4,
+     "total": 117
+    }
+   ]
+  }
+ },
+ "month": {
+  "from": "2026-11-28",
+  "to": "2026-12-27",
+  "artists": [
+   {
+    "name": "Norah Jones",
+    "plays": 49,
+    "total": 900,
+    "rank": 41,
+    "previous_rank": 43,
+    "gained": 2
+   },
+   {
+    "name": "Enya",
+    "plays": 38,
+    "total": 223,
+    "rank": 323,
+    "previous_rank": 322,
+    "gained": -1
+   },
+   {
+    "name": "Ocie Elliott",
+    "plays": 36,
+    "total": 54,
+    "rank": 1072,
+    "previous_rank": 1451,
+    "gained": 379
+   },
+   {
+    "name": "Dream Theater",
+    "plays": 33,
+    "total": 91,
+    "rank": 699,
+    "previous_rank": 997,
+    "gained": 298
+   },
+   {
+    "name": "Daft Punk",
+    "plays": 32,
+    "total": 2495,
+    "rank": 4,
+    "previous_rank": 4,
+    "gained": 0
+   },
+   {
+    "name": "Air",
+    "plays": 31,
+    "total": 1386,
+    "rank": 17,
+    "previous_rank": 17,
+    "gained": 0
+   },
+   {
+    "name": "Gustavo Santaolalla",
+    "plays": 31,
+    "total": 655,
+    "rank": 86,
+    "previous_rank": 86,
+    "gained": 0
+   },
+   {
+    "name": "MF DOOM",
+    "plays": 29,
+    "total": 257,
+    "rank": 284,
+    "previous_rank": 283,
+    "gained": -1
+   },
+   {
+    "name": "Mick Gordon",
+    "plays": 29,
+    "total": 376,
+    "rank": 177,
+    "previous_rank": 177,
+    "gained": 0
+   },
+   {
+    "name": "Thievery Corporation",
+    "plays": 29,
+    "total": 1667,
+    "rank": 9,
+    "previous_rank": 10,
+    "gained": 1
+   },
+   {
+    "name": "Korn",
+    "plays": 27,
+    "total": 203,
+    "rank": 364,
+    "previous_rank": 395,
+    "gained": 31
+   },
+   {
+    "name": "Sufjan Stevens",
+    "plays": 26,
+    "total": 423,
+    "rank": 155,
+    "previous_rank": 160,
+    "gained": 5
+   },
+   {
+    "name": "Tosca",
+    "plays": 26,
+    "total": 1384,
+    "rank": 18,
+    "previous_rank": 18,
+    "gained": 0
+   },
+   {
+    "name": "Trijntje Oosterhuis",
+    "plays": 26,
+    "total": 510,
+    "rank": 119,
+    "previous_rank": 120,
+    "gained": 1
+   },
+   {
+    "name": "Röyksopp",
+    "plays": 25,
+    "total": 3159,
+    "rank": 2,
+    "previous_rank": 2,
+    "gained": 0
+   }
+  ],
+  "albums": [
+   {
+    "artist": "Gustavo Santaolalla",
+    "album": "The Last of Us",
+    "plays": 31,
+    "rank": 56,
+    "previous_rank": 56,
+    "gained": 0
+   },
+   {
+    "artist": "Mick Gordon",
+    "album": "Doom: Original Game Soundtrack",
+    "plays": 29,
+    "rank": 54,
+    "previous_rank": 54,
+    "gained": 0
+   },
+   {
+    "artist": "Sufjan Stevens",
+    "album": "Songs For Christmas",
+    "plays": 26,
+    "rank": 625,
+    "previous_rank": 828,
+    "gained": 203
+   },
+   {
+    "artist": "De Leeuwerikjes",
+    "album": "Sinterklaas Is Jarig",
+    "plays": 24,
+    "rank": 1230,
+    "previous_rank": 1227,
+    "gained": -3
+   },
+   {
+    "artist": "Hans Zimmer",
+    "album": "Interstellar (Original Motion Picture Soundtrack)",
+    "plays": 24,
+    "rank": 90,
+    "previous_rank": 89,
+    "gained": -1
+   },
+   {
+    "artist": "Air",
+    "album": "The Virgin Suicides Redux",
+    "plays": 23,
+    "rank": 574,
+    "previous_rank": 573,
+    "gained": -1
+   },
+   {
+    "artist": "Dream Theater",
+    "album": "Once in a LIVEtime",
+    "plays": 23,
+    "rank": 1150,
+    "previous_rank": 2019,
+    "gained": 869
+   },
+   {
+    "artist": "Ocie Elliott",
+    "album": "Bungalow",
+    "plays": 22,
+    "rank": 2388,
+    "previous_rank": 3690,
+    "gained": 1302
+   },
+   {
+    "artist": "Tosca",
+    "album": "No Hassle",
+    "plays": 22,
+    "rank": 86,
+    "previous_rank": 102,
+    "gained": 16
+   },
+   {
+    "artist": "Ludwig Göransson",
+    "album": "Star Wars: The Mandalorian and Grogu (Original Motion Picture Soundtrack)",
+    "plays": 21,
+    "rank": 1574,
+    "previous_rank": 1570,
+    "gained": -4
+   },
+   {
+    "artist": "C418",
+    "album": "Minecraft - Volume Alpha",
+    "plays": 19,
+    "rank": 382,
+    "previous_rank": 382,
+    "gained": 0
+   },
+   {
+    "artist": "MF DOOM",
+    "album": "Operation: Doomsday",
+    "plays": 19,
+    "rank": 563,
+    "previous_rank": 561,
+    "gained": -2
+   },
+   {
+    "artist": "$Olal",
+    "album": "The Moonshine Sessions",
+    "plays": 19,
+    "rank": 29,
+    "previous_rank": 29,
+    "gained": 0
+   },
+   {
+    "artist": "Koji Kondo",
+    "album": "The Legend of Zelda: Ocarina of Time: Original Sound Track",
+    "plays": 18,
+    "rank": 3112,
+    "previous_rank": 3106,
+    "gained": -6
+   },
+   {
+    "artist": "Mark Knopfler",
+    "album": "Screenplaying",
+    "plays": 18,
+    "rank": 3126,
+    "previous_rank": null,
+    "gained": null
+   }
+  ]
+ },
+ "recent": [
+  {
+   "ts": "2026-12-27T18:53:40+01:00",
+   "artist": "Bad Bunny",
+   "track": "NUEVAYoL",
+   "album": "DeBÍ TiRAR MáS FOToS"
+  },
+  {
+   "ts": "2026-12-27T18:50:30+01:00",
+   "artist": "Cult Of Sound",
+   "track": "Hi Lyfe !",
+   "album": "Just Dance – Decades of Hits: Original Creations (Game Soundt"
+  },
+  {
+   "ts": "2026-12-27T18:47:10+01:00",
+   "artist": "Lyra Gigavolt",
+   "track": "Across All Time",
+   "album": "Just Dance – Decades of Hits: Original Creations (Game Soundt"
+  },
+  {
+   "ts": "2026-12-27T18:44:10+01:00",
+   "artist": "Spice Girls",
+   "track": "Wannabe",
+   "album": "Spice"
+  },
+  {
+   "ts": "2026-12-27T18:40:20+01:00",
+   "artist": "Martin Solveig",
+   "track": "Hello",
+   "album": "Smash"
+  },
+  {
+   "ts": "2026-12-27T18:36:00+01:00",
+   "artist": "Olivia Rodrigo",
+   "track": "drop dead",
+   "album": "you seem pretty sad for a girl so in love"
+  },
+  {
+   "ts": "2026-12-27T18:31:40+01:00",
+   "artist": "Kool & the Gang",
+   "track": "Celebration",
+   "album": "Celebrate!"
+  },
+  {
+   "ts": "2026-12-27T18:27:40+01:00",
+   "artist": "Run–D.M.C.",
+   "track": "It's Tricky",
+   "album": "Raising Hell"
+  },
+  {
+   "ts": "2026-12-27T18:24:20+01:00",
+   "artist": "TLC",
+   "track": "No Scrubs",
+   "album": "FanMail"
+  },
+  {
+   "ts": "2026-12-27T18:19:30+01:00",
+   "artist": "The Supermen Lovers",
+   "track": "Starlight",
+   "album": "The Player"
+  },
+  {
+   "ts": "2026-12-27T18:14:50+01:00",
+   "artist": "SMiLE.dk",
+   "track": "Coconut",
+   "album": "Smile"
+  },
+  {
+   "ts": "2026-12-27T18:09:40+01:00",
+   "artist": "Daft Punk",
+   "track": "Around the World",
+   "album": "Homework"
+  },
+  {
+   "ts": "2026-12-27T18:04:00+01:00",
+   "artist": "Dr. Alban",
+   "track": "Sing Hallelujah!",
+   "album": "One Love"
+  },
+  {
+   "ts": "2026-12-27T18:00:30+01:00",
+   "artist": "Lyra Gigavolt",
+   "track": "Supersonic",
+   "album": "Just Dance – Decades of Hits: Original Creations (Game Soundt"
+  },
+  {
+   "ts": "2026-12-27T17:57:10+01:00",
+   "artist": "No Doubt",
+   "track": "Just a Girl",
+   "album": "Tragic Kingdom"
+  },
+  {
+   "ts": "2026-12-27T17:53:50+01:00",
+   "artist": "Chappell Roan",
+   "track": "HOT TO GO!",
+   "album": "The Rise and Fall of a Midwest Princess"
+  },
+  {
+   "ts": "2026-12-27T17:50:40+01:00",
+   "artist": "Sum 41",
+   "track": "In Too Deep",
+   "album": "All Killer, No Filler"
+  },
+  {
+   "ts": "2026-12-27T17:47:19+01:00",
+   "artist": "Lucenzo",
+   "track": "Danza Kuduro",
+   "album": "Danza Kuduro 2019 (Luigi Ramirez Remix)"
+  },
+  {
+   "ts": "2026-12-27T17:43:29+01:00",
+   "artist": "Frank Boeijen Groep",
+   "track": "Zwart Wit",
+   "album": "Kontakt"
+  },
+  {
+   "ts": "2026-12-27T17:39:09+01:00",
+   "artist": "Donna Summer",
+   "track": "State of Independence",
+   "album": "Donna Summer"
+  },
+  {
+   "ts": "2026-12-27T17:34:49+01:00",
+   "artist": "K3",
+   "track": "Heyah mama",
+   "album": "Mamasé!"
+  },
+  {
+   "ts": "2026-12-27T17:31:09+01:00",
+   "artist": "Korn",
+   "track": "Freak on a Leash",
+   "album": "Follow the Leader"
+  },
+  {
+   "ts": "2026-12-27T17:26:59+01:00",
+   "artist": "Sinéad O'Connor",
+   "track": "Nothing Compares 2 U",
+   "album": "I Do Not Want What I Haven't Got"
+  },
+  {
+   "ts": "2026-12-27T17:23:09+01:00",
+   "artist": "Billy Joel",
+   "track": "Uptown Girl",
+   "album": "The Essential Billy Joel"
+  },
+  {
+   "ts": "2026-12-27T17:19:39+01:00",
+   "artist": "OutKast",
+   "track": "Hey Ya!",
+   "album": "Speakerboxxx / The Love Below"
+  },
+  {
+   "ts": "2026-12-27T17:16:39+01:00",
+   "artist": "Aretha Franklin",
+   "track": "(You Make Me Feel Like) a Natural Woman",
+   "album": "Lady Soul (With Bonus Selections)"
+  },
+  {
+   "ts": "2026-12-27T16:34:39+01:00",
+   "artist": "Linkin Park",
+   "track": "One More Light",
+   "album": "One More Light"
+  },
+  {
+   "ts": "2026-12-27T16:29:19+01:00",
+   "artist": "Killing Joke",
+   "track": "Love Like Blood",
+   "album": "Night Time"
+  },
+  {
+   "ts": "2026-12-27T16:24:29+01:00",
+   "artist": "Dua Lipa",
+   "track": "Be the One",
+   "album": "Be the One"
+  },
+  {
+   "ts": "2026-12-27T16:19:39+01:00",
+   "artist": "Michael Jackson",
+   "track": "Earth Song",
+   "album": "HIStory: Past, Present and Future, Book I"
+  }
+ ],
+ "kast": {
+  "purchases_week": {
+   "from": "2026-12-21",
+   "to": "2026-12-27",
+   "added": 11,
+   "bought": 7,
+   "received": 4,
+   "priced": 7,
+   "total_paid": 16.73
+  },
+  "purchases_year": {
+   "from": "2026-01-01",
+   "to": "2026-12-27",
+   "added": 337,
+   "bought": 260,
+   "received": 77,
+   "priced": 254,
+   "total_paid": 813.4
+  },
+  "new_this_week": [
+   {
+    "release_id": 613055,
+    "artist": "Various",
+    "title": "Merry XXX-Mas",
+    "date_added": "2026-12-26",
+    "plays_total": 0,
+    "first_played": null,
+    "price_paid": 0,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 1207310,
+    "artist": "Various",
+    "title": "Silent Night (The Greatest Hits Of Christmas)",
+    "date_added": "2026-12-26",
+    "plays_total": 0,
+    "first_played": null,
+    "price_paid": 0,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 12652813,
+    "artist": "Eric Clapton",
+    "title": "Happy Xmas",
+    "date_added": "2026-12-26",
+    "plays_total": 8,
+    "first_played": "2025-12-21",
+    "price_paid": 0,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 14180998,
+    "artist": "Various",
+    "title": "Blues & Soul Christmas",
+    "date_added": "2026-12-26",
+    "plays_total": 0,
+    "first_played": null,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 44816,
+    "artist": "Sven Van Hees",
+    "title": "Calypso",
+    "date_added": "2026-12-24",
+    "plays_total": 67,
+    "first_played": "2008-10-18",
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 1160971,
+    "artist": "Paolo Nutini",
+    "title": "These Streets",
+    "date_added": "2026-12-24",
+    "plays_total": 385,
+    "first_played": "2007-03-19",
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 1601229,
+    "artist": "Rod Stewart, Ron Wood",
+    "title": "Unplugged ...And Seated",
+    "date_added": "2026-12-24",
+    "plays_total": 0,
+    "first_played": null,
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 7387548,
+    "artist": "Mark Knopfler",
+    "title": "Screenplaying",
+    "date_added": "2026-12-24",
+    "plays_total": 18,
+    "first_played": "2026-12-24",
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht",
+    "top2000": [
+     {
+      "pos": 1307,
+      "title": "Going Home: Theme Of The Local Hero",
+      "artist": "Mark Knopfler"
+     }
+    ]
+   },
+   {
+    "release_id": 9869524,
+    "artist": "Justin Hurwitz",
+    "title": "La La Land (Original Motion Picture Score)",
+    "date_added": "2026-12-24",
+    "plays_total": 156,
+    "first_played": "2017-02-03",
+    "price_paid": 9.23,
+    "place_bought": "Amazon.nl / Momoxbooks",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 10437497,
+    "artist": "Katie Melua",
+    "title": "Call Off The Search",
+    "date_added": "2026-12-24",
+    "plays_total": 2,
+    "first_played": "2009-03-31",
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 12578465,
+    "artist": "Various",
+    "title": "Ibiza Lounge - Cool Jazz Edition Vol 1",
+    "date_added": "2026-12-24",
+    "plays_total": 0,
+    "first_played": null,
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   }
+  ],
+  "first_played_this_week": [
+   {
+    "release_id": 7387548,
+    "artist": "Mark Knopfler",
+    "title": "Screenplaying",
+    "date_added": "2026-12-24",
+    "first_played": "2026-12-24"
+   }
+  ],
+  "recent_additions": [
+   {
+    "release_id": 14180998,
+    "artist": "Various",
+    "title": "Blues & Soul Christmas",
+    "year": 1997,
+    "format": "CD",
+    "date_added": "2026-12-26",
+    "plays_total": 0,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 12652813,
+    "artist": "Eric Clapton",
+    "title": "Happy Xmas",
+    "year": 2018,
+    "format": "CD",
+    "date_added": "2026-12-26",
+    "plays_total": 8,
+    "price_paid": 0,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 1207310,
+    "artist": "Various",
+    "title": "Silent Night (The Greatest Hits Of Christmas)",
+    "year": 1993,
+    "format": "CD",
+    "date_added": "2026-12-26",
+    "plays_total": 0,
+    "price_paid": 0,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 613055,
+    "artist": "Various",
+    "title": "Merry XXX-Mas",
+    "year": 1997,
+    "format": "CD",
+    "date_added": "2026-12-26",
+    "plays_total": 0,
+    "price_paid": 0,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 12578465,
+    "artist": "Various",
+    "title": "Ibiza Lounge - Cool Jazz Edition Vol 1",
+    "year": 2004,
+    "format": "CD",
+    "date_added": "2026-12-24",
+    "plays_total": 0,
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 10437497,
+    "artist": "Katie Melua",
+    "title": "Call Off The Search",
+    "year": 2003,
+    "format": "CD",
+    "date_added": "2026-12-24",
+    "plays_total": 2,
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 9869524,
+    "artist": "Justin Hurwitz",
+    "title": "La La Land (Original Motion Picture Score)",
+    "year": 2017,
+    "format": "CD",
+    "date_added": "2026-12-24",
+    "plays_total": 156,
+    "price_paid": 9.23,
+    "place_bought": "Amazon.nl / Momoxbooks",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 7387548,
+    "artist": "Mark Knopfler",
+    "title": "Screenplaying",
+    "year": 1993,
+    "format": "CD",
+    "date_added": "2026-12-24",
+    "plays_total": 18,
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 1601229,
+    "artist": "Rod Stewart, Ron Wood",
+    "title": "Unplugged ...And Seated",
+    "year": 1993,
+    "format": "CD",
+    "date_added": "2026-12-24",
+    "plays_total": 0,
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 1160971,
+    "artist": "Paolo Nutini",
+    "title": "These Streets",
+    "year": 2006,
+    "format": "CD",
+    "date_added": "2026-12-24",
+    "plays_total": 385,
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 44816,
+    "artist": "Sven Van Hees",
+    "title": "Calypso",
+    "year": 2002,
+    "format": "CD",
+    "date_added": "2026-12-24",
+    "plays_total": 67,
+    "price_paid": 1.25,
+    "place_bought": "Springplank Zoetermeer",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 9696714,
+    "artist": "Justin Hurwitz",
+    "title": "La La Land (Original Motion Picture Soundtrack)",
+    "year": 2016,
+    "format": "CD",
+    "date_added": "2026-12-19",
+    "plays_total": 303,
+    "price_paid": 5.02,
+    "place_bought": "Amazon.nl / Momoxbooks",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 2100190,
+    "artist": "Various",
+    "title": "Vicky Cristina Barcelona (Motion Picture Soundtrack)",
+    "year": 2008,
+    "format": "CD",
+    "date_added": "2026-12-19",
+    "plays_total": 0,
+    "price_paid": 6.67,
+    "place_bought": "Amazon.nl / Momoxbooks",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 6961860,
+    "artist": "Enya",
+    "title": "The Celts",
+    "year": 1986,
+    "format": "CD",
+    "date_added": "2026-12-13",
+    "plays_total": 16,
+    "price_paid": 0.99,
+    "place_bought": "Rataplan Berkel",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 1516384,
+    "artist": "Trijntje Oosterhuis, Amsterdam Sinfonietta, The Houdini's",
+    "title": "Strange Fruit",
+    "year": 2004,
+    "format": "CD",
+    "date_added": "2026-12-13",
+    "plays_total": 0,
+    "price_paid": 0.99,
+    "place_bought": "Rataplan Berkel",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 779039,
+    "artist": "Enya",
+    "title": "Watermark",
+    "year": 1988,
+    "format": "CD",
+    "date_added": "2026-12-13",
+    "plays_total": 16,
+    "price_paid": 0.99,
+    "place_bought": "Rataplan Berkel",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 417082,
+    "artist": "Enya",
+    "title": "A Day Without Rain",
+    "year": 2000,
+    "format": "CD",
+    "date_added": "2026-12-13",
+    "plays_total": 0,
+    "price_paid": 0.99,
+    "place_bought": "Rataplan Berkel",
+    "place_type": "Kringloop",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 27914796,
+    "artist": "MF Doom",
+    "title": "Operation: Doomsday",
+    "year": 1999,
+    "format": "CD",
+    "date_added": "2026-11-05",
+    "plays_total": 105,
+    "price_paid": 16.99,
+    "place_bought": "Bol.com",
+    "place_type": "Online winkel",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 1608112,
+    "artist": "Nirvana",
+    "title": "In Utero",
+    "year": 1993,
+    "format": "CD",
+    "date_added": "2026-11-05",
+    "plays_total": 24,
+    "price_paid": 2.66,
+    "place_bought": "Marktplaats Berkel",
+    "place_type": "Marktplaats",
+    "acquired": "gekocht"
+   },
+   {
+    "release_id": 11063745,
+    "artist": "The Rolling Stones",
+    "title": "No. 3",
+    "year": 1965,
+    "format": "Vinyl",
+    "date_added": "2026-10-30",
+    "plays_total": 0,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 3920873,
+    "artist": "The Rolling Stones",
+    "title": "Greatest Hits",
+    "year": 1964,
+    "format": "Vinyl",
+    "date_added": "2026-10-30",
+    "plays_total": 0,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 3057093,
+    "artist": "The Rolling Stones",
+    "title": "Aftermath",
+    "year": 1966,
+    "format": "Vinyl",
+    "date_added": "2026-10-30",
+    "plays_total": 6,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 2524809,
+    "artist": "The Rolling Stones",
+    "title": "Out Of Our Heads",
+    "year": 1965,
+    "format": "Vinyl",
+    "date_added": "2026-10-30",
+    "plays_total": 5,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 2311831,
+    "artist": "The Rolling Stones",
+    "title": "Sticky Fingers",
+    "year": 1971,
+    "format": "Vinyl",
+    "date_added": "2026-10-30",
+    "plays_total": 36,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 1969714,
+    "artist": "The Rolling Stones",
+    "title": "The Rolling Stones Vol. 2",
+    "year": 1965,
+    "format": "Vinyl",
+    "date_added": "2026-10-30",
+    "plays_total": 0,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 1866531,
+    "artist": "The Rolling Stones",
+    "title": "The Rolling Stones",
+    "year": 1964,
+    "format": "Vinyl",
+    "date_added": "2026-10-30",
+    "plays_total": 0,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   },
+   {
+    "release_id": 1422052,
+    "artist": "Jan Akkerman",
+    "title": "Profile",
+    "year": 1972,
+    "format": "Vinyl",
+    "date_added": "2026-10-30",
+    "plays_total": 8,
+    "price_paid": null,
+    "place_bought": "Collectie Pa",
+    "place_type": "Gekregen",
+    "acquired": "gekregen"
+   }
+  ]
+ },
+ "lists_owned": {
+  "rule": "Alleen cd en lp. Top 2000: gewone uitvoering op een album of verzamelaar; alleen live, demo of remix telt niet mee. added_this_week = items die er deze week voor het eerst bij kwamen; added_30_days idem voor de laatste 30 dagen.",
+  "rolling_stone_500": {
+   "name": "Rolling Stone 500 (editie 2023)",
+   "total": 500,
+   "owned": 90,
+   "owned_pct": 18,
+   "added_this_week": 0,
+   "added_30_days": 0,
+   "on_wantlist": 14,
+   "highest_missing": [
+    {
+     "rank": 2,
+     "artist": "The Beach Boys",
+     "title": "Pet Sounds",
+     "on_wantlist": false
+    },
+    {
+     "rank": 3,
+     "artist": "Joni Mitchell",
+     "title": "Blue",
+     "on_wantlist": true
+    },
+    {
+     "rank": 9,
+     "artist": "Bob Dylan",
+     "title": "Blood on the Tracks",
+     "on_wantlist": false
+    },
+    {
+     "rank": 13,
+     "artist": "Aretha Franklin",
+     "title": "I Never Loved a Man the Way I Love You",
+     "on_wantlist": false
+    },
+    {
+     "rank": 14,
+     "artist": "The Rolling Stones",
+     "title": "Exile on Main St.",
+     "on_wantlist": false
+    },
+    {
+     "rank": 15,
+     "artist": "Public Enemy",
+     "title": "It Takes a Nation of Millions to Hold Us Back",
+     "on_wantlist": false
+    },
+    {
+     "rank": 16,
+     "artist": "The Clash",
+     "title": "London Calling",
+     "on_wantlist": false
+    },
+    {
+     "rank": 17,
+     "artist": "Kanye West",
+     "title": "My Beautiful Dark Twisted Fantasy",
+     "on_wantlist": false
+    },
+    {
+     "rank": 18,
+     "artist": "Bob Dylan",
+     "title": "Highway 61 Revisited",
+     "on_wantlist": false
+    },
+    {
+     "rank": 19,
+     "artist": "Kendrick Lamar",
+     "title": "To Pimp a Butterfly",
+     "on_wantlist": false
+    }
+   ]
+  },
+  "albums_1001": {
+   "name": "1001 Albums (edities t/m 2026)",
+   "total": 1102,
+   "owned": 139,
+   "owned_pct": 12.6,
+   "added_this_week": 0,
+   "added_30_days": 0,
+   "on_wantlist": 23
+  },
+  "top2000": {
+   "name": "NPO Radio 2 Top 2000 (2026)",
+   "total": 2000,
+   "owned": 716,
+   "owned_pct": 35.8,
+   "added_this_week": 1,
+   "added_30_days": 3,
+   "year": 2026,
+   "live_only": 38,
+   "highest_missing": [
+    {
+     "pos": 6,
+     "artist": "Boudewijn de Groot",
+     "title": "Avond"
+    },
+    {
+     "pos": 7,
+     "artist": "Danny Vera",
+     "title": "Roller Coaster"
+    },
+    {
+     "pos": 10,
+     "artist": "Dolly Parton",
+     "title": "Jolene"
+    },
+    {
+     "pos": 18,
+     "artist": "DI-RECT",
+     "title": "Soldier On"
+    },
+    {
+     "pos": 19,
+     "artist": "Queen",
+     "title": "Love Of My Life"
+    },
+    {
+     "pos": 21,
+     "artist": "The Cure",
+     "title": "A Forest"
+    },
+    {
+     "pos": 23,
+     "artist": "Racoon",
+     "title": "Oceaan"
+    },
+    {
+     "pos": 30,
+     "artist": "Metallica",
+     "title": "One"
+    },
+    {
+     "pos": 31,
+     "artist": "Disturbed",
+     "title": "The Sound Of Silence"
+    },
+    {
+     "pos": 33,
+     "artist": "Phil Collins",
+     "title": "In The Air Tonight"
+    }
+   ]
+  }
+ },
+ "faded": {
+  "rule": "minstens 100 plays, al ongeveer 18 maanden niet gedraaid",
+  "total": 38,
+  "artists": [
+   {
+    "name": "Kyteman",
+    "plays": 376,
+    "peakYear": "2009",
+    "lastPlayed": "2025-05-24"
+   },
+   {
+    "name": "Henry Jackman",
+    "plays": 308,
+    "peakYear": "2019",
+    "lastPlayed": "2021-06-28"
+   },
+   {
+    "name": "Solar Fields",
+    "plays": 270,
+    "peakYear": "2021",
+    "lastPlayed": "2025-02-22"
+   },
+   {
+    "name": "Disclosure",
+    "plays": 263,
+    "peakYear": "2020",
+    "lastPlayed": "2024-10-30"
+   },
+   {
+    "name": "Pennywise",
+    "plays": 254,
+    "peakYear": "2019",
+    "lastPlayed": "2025-04-16"
+   },
+   {
+    "name": "Design-s",
+    "plays": 219,
+    "peakYear": "2009",
+    "lastPlayed": "2025-06-25"
+   },
+   {
+    "name": "Moneybrother",
+    "plays": 205,
+    "peakYear": "2007",
+    "lastPlayed": "2024-05-14"
+   },
+   {
+    "name": "Michael McCann",
+    "plays": 183,
+    "peakYear": "2018",
+    "lastPlayed": "2019-02-27"
+   },
+   {
+    "name": "Hibernation",
+    "plays": 177,
+    "peakYear": "2013",
+    "lastPlayed": "2020-03-29"
+   },
+   {
+    "name": "Bill Elm & Woody Jackson",
+    "plays": 172,
+    "peakYear": "2014",
+    "lastPlayed": "2022-02-01"
+   },
+   {
+    "name": "Leonie Meijer",
+    "plays": 166,
+    "peakYear": "2012",
+    "lastPlayed": "2025-02-28"
+   },
+   {
+    "name": "The Cool Quest",
+    "plays": 166,
+    "peakYear": "2015",
+    "lastPlayed": "2025-06-19"
+   },
+   {
+    "name": "Soldaat van Oranje Cast",
+    "plays": 165,
+    "peakYear": "2011",
+    "lastPlayed": "2024-09-29"
+   },
+   {
+    "name": "Little Boots",
+    "plays": 161,
+    "peakYear": "2009",
+    "lastPlayed": "2019-03-17"
+   },
+   {
+    "name": "David García Díaz",
+    "plays": 151,
+    "peakYear": "2019",
+    "lastPlayed": "2023-11-24"
+   },
+   {
+    "name": "London Music Works",
+    "plays": 146,
+    "peakYear": "2015",
+    "lastPlayed": "2022-08-22"
+   },
+   {
+    "name": "The Shapeshifters",
+    "plays": 143,
+    "peakYear": "2007",
+    "lastPlayed": "2024-08-30"
+   },
+   {
+    "name": "Knife Party",
+    "plays": 128,
+    "peakYear": "2013",
+    "lastPlayed": "2024-07-27"
+   },
+   {
+    "name": "The Fratellis",
+    "plays": 123,
+    "peakYear": "2007",
+    "lastPlayed": "2023-08-04"
+   },
+   {
+    "name": "Alter Ego",
+    "plays": 122,
+    "peakYear": "2008",
+    "lastPlayed": "2023-09-05"
+   },
+   {
+    "name": "Sam Smith",
+    "plays": 122,
+    "peakYear": "2014",
+    "lastPlayed": "2025-05-29"
+   },
+   {
+    "name": "Yeasayer",
+    "plays": 120,
+    "peakYear": "2010",
+    "lastPlayed": "2025-04-28"
+   },
+   {
+    "name": "Gesaffelstein",
+    "plays": 120,
+    "peakYear": "2014",
+    "lastPlayed": "2022-02-05"
+   },
+   {
+    "name": "A Perfect Circle",
+    "plays": 119,
+    "peakYear": "2005",
+    "lastPlayed": "2024-09-25"
+   },
+   {
+    "name": "Kris Berry",
+    "plays": 119,
+    "peakYear": "2019",
+    "lastPlayed": "2024-12-24"
+   },
+   {
+    "name": "JP Cooper",
+    "plays": 118,
+    "peakYear": "2019",
+    "lastPlayed": "2024-01-27"
+   },
+   {
+    "name": "Goose",
+    "plays": 117,
+    "peakYear": "2007",
+    "lastPlayed": "2021-09-18"
+   },
+   {
+    "name": "Mika",
+    "plays": 112,
+    "peakYear": "2008",
+    "lastPlayed": "2024-08-22"
+   },
+   {
+    "name": "George Ezra",
+    "plays": 112,
+    "peakYear": "2020",
+    "lastPlayed": "2025-03-04"
+   },
+   {
+    "name": "Richard Cheese",
+    "plays": 107,
+    "peakYear": "2007",
+    "lastPlayed": "2009-03-25"
+   },
+   {
+    "name": "Music For Programming",
+    "plays": 106,
+    "peakYear": "2015",
+    "lastPlayed": "2016-08-10"
+   },
+   {
+    "name": "PNAU",
+    "plays": 105,
+    "peakYear": "2009",
+    "lastPlayed": "2024-03-22"
+   },
+   {
+    "name": "The Kyteman Orchestra",
+    "plays": 104,
+    "peakYear": "2012",
+    "lastPlayed": "2025-04-12"
+   },
+   {
+    "name": "Red Snapper",
+    "plays": 104,
+    "peakYear": "2012",
+    "lastPlayed": "2022-11-03"
+   },
+   {
+    "name": "Monique Smit",
+    "plays": 103,
+    "peakYear": "2015",
+    "lastPlayed": "2022-05-29"
+   },
+   {
+    "name": "The Last Shadow Puppets",
+    "plays": 102,
+    "peakYear": "2008",
+    "lastPlayed": "2024-07-30"
+   },
+   {
+    "name": "Steve Margoshes",
+    "plays": 102,
+    "peakYear": "2014",
+    "lastPlayed": "2021-07-20"
+   },
+   {
+    "name": "De Vrolijke Mereltjes",
+    "plays": 102,
+    "peakYear": "2014",
+    "lastPlayed": "2015-01-25"
+   }
+  ]
+ },
+ "lookup": {
+  "artists_file": "stats/artists.json",
+  "albums_file": "stats/albums.json",
+  "overview_file": "stats/overview.json",
+  "album_lists": "Bij albums: rolling_stone_rank = plek in Rolling Stone’s 500 Greatest Albums of All Time (editie 2023); in_1001 = staat in 1001 Albums You Must Hear Before You Die (edities t/m 2026). Ontbreekt het veld, dan staat het album er niet in of werd het niet herkend.",
+  "key_rules": "Sleutels: Unicode NFKD, accenten weg, kleine letters, & wordt and, alle leestekens worden spatie, spaties samengevoegd, \"the \" vooraan weg. Albums: artiestsleutel|albumsleutel; bij de albumsleutel vallen haakjes met alleen editie-info of een jaartal weg (deluxe, remaster(ed), expanded, anniversary, edition, bonus, reissue) en ook \"35th Anniversary\" en \"20 Year\". Een soundtrack-toevoeging achteraan valt weg (\"(Original Motion Picture Soundtrack)\", \": Original Soundtrack\", \"OST\"); een score-toevoeging wordt het vaste woord \"score\" (\"La La Land (Original Motion Picture Score)\" wordt \"la la land score\"), zodat score en soundtrack van dezelfde film aparte albums blijven. Staan soundtrack én score in de titel (\"Original Soundtrack and Score\"), dan blijft die zoals hij is. Andere schrijfwijzen van een artiest staan in stats/artists.json onder \"aliases\"."
+ }
+}

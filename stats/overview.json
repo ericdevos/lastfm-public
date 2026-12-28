@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T10:50:54+00:00",
- "data_until": "2026-12-24T10:43:15+00:00",
- "asof": "2026-12-24",
+ "generated_at": "2026-12-28T01:40:15+00:00",
+ "data_until": "2026-12-27T17:53:40+00:00",
+ "asof": "2026-12-28",
  "months": [
   {
    "m": "2005-02",
@@ -1055,7 +1055,7 @@
  "top20": [
   {
    "name": "The Beatles",
-   "n": 3283
+   "n": 3288
   },
   {
    "name": "Röyksopp",
@@ -1067,11 +1067,11 @@
   },
   {
    "name": "Daft Punk",
-   "n": 2494
+   "n": 2495
   },
   {
    "name": "Jason Mraz",
-   "n": 2154
+   "n": 2157
   },
   {
    "name": "Max Richter",
@@ -1086,12 +1086,12 @@
    "n": 1724
   },
   {
-   "name": "The xx",
-   "n": 1648
+   "name": "Thievery Corporation",
+   "n": 1667
   },
   {
-   "name": "Thievery Corporation",
-   "n": 1638
+   "name": "The xx",
+   "n": 1648
   },
   {
    "name": "The Prodigy",
@@ -1107,15 +1107,15 @@
   },
   {
    "name": "Jack Johnson",
-   "n": 1459
+   "n": 1467
   },
   {
    "name": "John Mayer",
-   "n": 1437
+   "n": 1440
   },
   {
    "name": "Acda en de Munnik",
-   "n": 1436
+   "n": 1438
   },
   {
    "name": "Air",
@@ -1123,7 +1123,7 @@
   },
   {
    "name": "Tosca",
-   "n": 1362
+   "n": 1384
   },
   {
    "name": "DJ Shadow",
@@ -1137,19 +1137,27 @@
  "top30d": [
   {
    "name": "Norah Jones",
-   "n": 40
+   "n": 49
   },
   {
    "name": "Enya",
-   "n": 39
+   "n": 38
   },
   {
-   "name": "Daft Punk",
+   "name": "Ocie Elliott",
+   "n": 36
+  },
+  {
+   "name": "Dream Theater",
    "n": 33
   },
   {
-   "name": "Air",
+   "name": "Daft Punk",
    "n": 32
+  },
+  {
+   "name": "Air",
+   "n": 31
   },
   {
    "name": "Gustavo Santaolalla",
@@ -1157,10 +1165,6 @@
   },
   {
    "name": "MF DOOM",
-   "n": 31
-  },
-  {
-   "name": "John Mayer",
    "n": 29
   },
   {
@@ -1168,17 +1172,13 @@
    "n": 29
   },
   {
-   "name": "Röyksopp",
-   "n": 27
-  },
-  {
-   "name": "Goldmund",
-   "n": 25
+   "name": "Thievery Corporation",
+   "n": 29
   }
  ],
  "top30d_period": {
-  "from": "2026-11-21",
-  "to": "2026-12-20"
+  "from": "2026-11-28",
+  "to": "2026-12-27"
  },
  "lists_owned": {
   "rule": "Alleen cd en lp. Top 2000: gewone uitvoering op een album of verzamelaar; alleen live, demo of remix telt niet mee. added_this_week = items die er deze week voor het eerst bij kwamen; added_30_days idem voor de laatste 30 dagen.",
@@ -1265,12 +1265,12 @@
   "top2000": {
    "name": "NPO Radio 2 Top 2000 (2026)",
    "total": 2000,
-   "owned": 715,
+   "owned": 716,
    "owned_pct": 35.8,
-   "added_this_week": 0,
-   "added_30_days": 2,
+   "added_this_week": 1,
+   "added_30_days": 3,
    "year": 2026,
-   "live_only": 37,
+   "live_only": 38,
    "highest_missing": [
     {
      "pos": 6,
