@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T22:57:21+00:00",
-  "date": "2026-12-27",
-  "date_nl": "zondag 27 december 2026",
-  "mail_date": "2026-12-28",
+  "generated_at": "2026-12-29T04:38:25+00:00",
+  "date": "2026-12-28",
+  "date_nl": "maandag 28 december 2026",
+  "mail_date": "2026-12-29",
   "data_until": "2026-12-28T18:45:27+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 87,
+    "plays": 86,
     "avg_year": 78,
     "year": 2026,
     "verdict": "boven",
-    "line": "Gisteren: 87 nummers — boven je daggemiddelde van 2026 (78)."
+    "line": "Gisteren: 86 nummers — boven je daggemiddelde van 2026 (78)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds februari 2022 weer Killing Joke (1× gisteren)."
+      "text": "Voor het eerst sinds november 2025 weer Lola Young (1× gisteren)."
     },
     {
-      "type": "shelf",
-      "label": "Kast × luisteren",
-      "text": "Damien Rice – My Favourite Faded Fantasy (CD Album) staat al sinds minstens 2024 in je kast; gisteren 4 nummers van gedraaid."
+      "type": "new",
+      "label": "Nieuwe aanwinst",
+      "text": "Je haalde onlangs The Rolling Stones – The Rolling Stones in huis (30 oktober); gisteren draaide je 1 nummers van The Rolling Stones."
     },
     {
       "type": "top",
       "label": "Topper",
-      "text": "Jack Johnson was je topper met 8 nummers (vooral Brushfire Fairytales [Remastered (Bonus Version)]); in totaal 1.467 plays sinds december 2006. Dat album staat ook in je kast."
+      "text": "Max Richter was je topper met 22 nummers (vooral Voyager: Essential Max Richter); in totaal 2.056 plays sinds oktober 2008. Dat album staat ook in je kast."
     }
   ],
   "tip": {
-    "date": "2026-12-28",
-    "faded_line": "I Am Kloot – Sky at Night — 165× gedraaid, piek in 2013, laatst op 21 mei 2019.",
+    "date": "2026-12-29",
+    "faded_line": "Flooting Grooves – Upsyde Downe — 163× gedraaid, piek in 2013, laatst op 6 september 2025.",
     "faded": {
       "type": "album",
-      "artist": "I Am Kloot",
-      "album": "Sky at Night",
-      "plays": 165,
+      "artist": "Flooting Grooves",
+      "album": "Upsyde Downe",
+      "plays": 163,
       "peak_year": 2013,
-      "last_played": "2019-05-21",
-      "rank": 338,
+      "last_played": "2025-09-06",
+      "rank": 344,
       "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Mike Oldfield – Amarok (1990, cd), pas 1× gedraaid.",
+    "kast_line": "Pink Floyd – The Piper At The Gates Of Dawn (1967, vinyl), klassieker uit je kast, #253 in de Rolling Stone 500, staat in 1001 Albums You Must Hear Before You Die, pas 2 van de 11 nummers ooit gedraaid.",
     "stats": {
-      "given": 65,
+      "given": 66,
       "followed": 22
     }
   },
@@ -56,241 +56,229 @@
     "lastfm": {
       "highlights": [
         {
-          "type": "round",
-          "n": 350000,
-          "artist": "Ben Howard",
-          "title": "She Treats Me Well",
-          "year": "2025"
-        },
-        {
           "type": "first-artist",
-          "name": "Cut Copy",
-          "total": 328,
+          "name": "Adele",
+          "total": 785,
           "year": "2008"
         },
         {
           "type": "comeback",
-          "name": "The Jeff Healey Band",
-          "gapDays": 545,
-          "since": "2011-07-02",
-          "plays": 12,
-          "before": 86,
+          "name": "Editors",
+          "gapDays": 384,
+          "since": "2011-12-11",
+          "plays": 10,
+          "before": 553,
           "year": "2012"
         },
         {
           "type": "m-track",
-          "artist": "Foo Fighters",
-          "title": "Everlong",
-          "n": 75,
-          "year": "2018"
-        },
-        {
-          "type": "repeat",
-          "artist": "Caroline Polachek",
-          "title": "Sunset",
-          "n": 3,
-          "year": "2023"
+          "artist": "Kiasmos",
+          "title": "Looped",
+          "n": 50,
+          "year": "2025"
         },
         {
           "type": "first-track",
-          "artist": "Silk Sonic",
-          "title": "Skate",
-          "total": 60,
-          "year": "2021"
+          "artist": "Stevie Wonder",
+          "title": "Sir Duke",
+          "total": 59,
+          "year": "2008"
         },
         {
           "type": "busiest",
-          "year": "2021",
-          "plays": 151,
+          "year": "2019",
+          "plays": 132,
           "top": {
-            "name": "Jon Hopkins",
-            "plays": 10
+            "name": "Backstreet Boys",
+            "plays": 3
           }
         },
         {
           "type": "quietest",
-          "year": "2014",
-          "plays": 9,
+          "year": "2013",
+          "plays": 7,
           "top": {
-            "name": "ABBA",
-            "plays": 1
+            "name": "Michiel Borstlap",
+            "plays": 7
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 76,
+          "plays": 83,
           "top": {
-            "name": "Michael Kiwanuka",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2024",
-          "plays": 38,
-          "top": {
-            "name": "José González",
-            "plays": 8
-          }
-        },
-        {
-          "year": "2023",
-          "plays": 118,
-          "top": {
-            "name": "Christian Löffler",
-            "plays": 36
-          }
-        },
-        {
-          "year": "2022",
-          "plays": 95,
-          "top": {
-            "name": "Feyenoord Forever",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2021",
-          "plays": 151,
-          "top": {
-            "name": "Jon Hopkins",
-            "plays": 10
-          }
-        },
-        {
-          "year": "2020",
-          "plays": 89,
-          "top": {
-            "name": "Kiasmos",
+            "name": "Camiel",
             "plays": 14
           }
         },
         {
-          "year": "2019",
-          "plays": 139,
+          "year": "2024",
+          "plays": 108,
           "top": {
-            "name": "Ella Jenkins",
-            "plays": 2
+            "name": "Acda en de Munnik",
+            "plays": 38
           }
         },
         {
-          "year": "2018",
-          "plays": 68,
+          "year": "2023",
+          "plays": 70,
           "top": {
-            "name": "Eurythmics",
-            "plays": 2
+            "name": "Putumayo",
+            "plays": 8
           }
         },
         {
-          "year": "2017",
-          "plays": 76,
+          "year": "2022",
+          "plays": 83,
           "top": {
-            "name": "Julyan Brynn",
-            "plays": 2
-          }
-        },
-        {
-          "year": "2016",
-          "plays": 65,
-          "top": {
-            "name": "Austin Wintory",
+            "name": "Jungle by Night",
             "plays": 18
           }
         },
         {
-          "year": "2015",
-          "plays": 55,
+          "year": "2021",
+          "plays": 57,
           "top": {
-            "name": "CHVRCHES",
-            "plays": 11
+            "name": "Jon Hopkins",
+            "plays": 21
+          }
+        },
+        {
+          "year": "2020",
+          "plays": 57,
+          "top": {
+            "name": "Queen",
+            "plays": 6
+          }
+        },
+        {
+          "year": "2019",
+          "plays": 132,
+          "top": {
+            "name": "Backstreet Boys",
+            "plays": 3
+          }
+        },
+        {
+          "year": "2018",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2017",
+          "plays": 108,
+          "top": {
+            "name": "Ntjam Rosie",
+            "plays": 15
+          }
+        },
+        {
+          "year": "2016",
+          "plays": 59,
+          "top": {
+            "name": "John Williams",
+            "plays": 23
+          }
+        },
+        {
+          "year": "2015",
+          "plays": 10,
+          "top": {
+            "name": "Trentemøller",
+            "plays": 9
           }
         },
         {
           "year": "2014",
-          "plays": 9,
+          "plays": 49,
           "top": {
-            "name": "ABBA",
-            "plays": 1
+            "name": "Soldaat van Oranje Cast",
+            "plays": 20
           }
         },
         {
           "year": "2013",
-          "plays": 0,
-          "top": null
+          "plays": 7,
+          "top": {
+            "name": "Michiel Borstlap",
+            "plays": 7
+          }
         },
         {
           "year": "2012",
-          "plays": 123,
+          "plays": 102,
           "top": {
-            "name": "Red Hot Chili Peppers",
-            "plays": 17
+            "name": "Jamiroquai",
+            "plays": 14
           }
         },
         {
           "year": "2011",
-          "plays": 23,
+          "plays": 26,
           "top": {
-            "name": "Elton John",
-            "plays": 16
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 66,
-          "top": {
-            "name": "Jason Mraz",
-            "plays": 24
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 70,
-          "top": {
-            "name": "Waylon",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 112,
-          "top": {
-            "name": "Life of Agony",
-            "plays": 16
-          }
-        },
-        {
-          "year": "2007",
-          "plays": 35,
-          "top": {
-            "name": "Common",
+            "name": "Camiel",
             "plays": 13
           }
         },
         {
+          "year": "2010",
+          "plays": 22,
+          "top": {
+            "name": "Dada Life",
+            "plays": 3
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 56,
+          "top": {
+            "name": "Flight Of The Conchords",
+            "plays": 11
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 78,
+          "top": {
+            "name": "Flight Of The Conchords",
+            "plays": 4
+          }
+        },
+        {
+          "year": "2007",
+          "plays": 9,
+          "top": {
+            "name": "Sandra Nasic",
+            "plays": 4
+          }
+        },
+        {
           "year": "2006",
-          "plays": 0,
-          "top": null
+          "plays": 26,
+          "top": {
+            "name": "The Beatles",
+            "plays": 26
+          }
         },
         {
           "year": "2005",
-          "plays": 15,
-          "top": {
-            "name": "Di-rect",
-            "plays": 2
-          }
+          "plays": 0,
+          "top": null
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "ABBA",
-      "Austin Wintory",
-      "Foo Fighters",
-      "Jason Mraz",
-      "José González",
-      "Red Hot Chili Peppers",
-      "Silk Sonic",
-      "The Jeff Healey Band"
+      "Acda en de Munnik",
+      "Adele",
+      "Editors",
+      "Flight Of The Conchords",
+      "Jamiroquai",
+      "John Williams",
+      "Michiel Borstlap",
+      "Queen",
+      "Stevie Wonder",
+      "The Beatles"
     ],
     "discogs": []
   }
