@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T17:16:56+00:00",
-  "date": "2026-12-29",
-  "date_nl": "dinsdag 29 december 2026",
-  "mail_date": "2026-12-30",
-  "data_until": "2026-12-30T17:10:48+00:00",
+  "generated_at": "2026-12-30T23:59:53+00:00",
+  "date": "2026-12-30",
+  "date_nl": "woensdag 30 december 2026",
+  "mail_date": "2026-12-31",
+  "data_until": "2026-12-30T18:26:59+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 82,
+    "plays": 54,
     "avg_year": 78,
     "year": 2026,
-    "verdict": "gelijk",
-    "line": "Gisteren: 82 nummers — ongeveer gelijk aan je daggemiddelde van 2026 (78)."
+    "verdict": "onder",
+    "line": "Gisteren: 54 nummers — onder je daggemiddelde van 2026 (78)."
   },
   "highlights": [
     {
       "type": "comeback",
       "label": "Comeback",
-      "text": "Voor het eerst sinds oktober 2019 weer Gordon Haskell (1× gisteren)."
+      "text": "Voor het eerst sinds januari 2021 weer Jon Bryant (1× gisteren)."
     },
     {
       "type": "new",
       "label": "Nieuwe aanwinst",
-      "text": "Je haalde onlangs Katie Melua – Call Off The Search in huis (24 december); gisteren draaide je 1 nummers van Katie Melua."
+      "text": "Je haalde onlangs Paolo Nutini – These Streets in huis (24 december); gisteren draaide je 2 nummers van Paolo Nutini."
     },
     {
-      "type": "milestone",
-      "label": "Mijlpaal",
-      "text": "BLØF ging gisteren over de 100 plays (nu 100)."
+      "type": "top",
+      "label": "Topper",
+      "text": "William Basinski was je topper met 8 nummers (vooral The Disintegration Loops (Remastered)); in totaal 26 plays sinds juni 2016."
     }
   ],
   "tip": {
-    "date": "2026-12-30",
-    "faded_line": "Tycho – Dive — 193× gedraaid, piek in 2014, laatst op 13 november 2023.",
+    "date": "2026-12-31",
+    "faded_line": "Bruce Springsteen – Greatest Hits (1995) — 161× gedraaid, piek in 2009, laatst op 3 december 2025, staat in je kast.",
     "faded": {
       "type": "album",
-      "artist": "Tycho",
-      "album": "Dive",
-      "plays": 193,
-      "peak_year": 2014,
-      "last_played": "2023-11-13",
-      "rank": 277,
-      "in_collection": false,
+      "artist": "Bruce Springsteen",
+      "album": "Greatest Hits",
+      "plays": 161,
+      "peak_year": 2009,
+      "last_played": "2025-12-03",
+      "rank": 355,
+      "in_collection": true,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "Audioslave – Out Of Exile (2005, cd), nog nooit gedraaid.",
+    "kast_line": "Robert Cray – Midnight Stroll (1990, cd), nog nooit gedraaid.",
     "stats": {
-      "given": 67,
+      "given": 68,
       "followed": 22
     }
   },
@@ -57,252 +57,218 @@
       "highlights": [
         {
           "type": "first-artist",
-          "name": "Gregory Porter",
-          "total": 211,
+          "name": "The Herbaliser",
+          "total": 125,
           "year": "2012"
         },
         {
-          "type": "comeback",
-          "name": "DANGERDOOM",
-          "gapDays": 1499,
-          "since": "2012-11-22",
-          "plays": 9,
-          "before": 315,
-          "year": "2016"
-        },
-        {
-          "type": "m-album",
-          "artist": "Aphex Twin",
-          "title": "Selected Ambient Works 85-92",
-          "n": 250,
-          "year": "2020"
+          "type": "m-track",
+          "artist": "Paco De Lucía",
+          "title": "Entre dos aguas",
+          "n": 75,
+          "year": "2024"
         },
         {
           "type": "repeat",
-          "artist": "Jon Hopkins",
-          "title": "Candles",
+          "artist": "Rammstein",
+          "title": "DEUTSCHLAND",
           "n": 3,
-          "year": "2021"
+          "year": "2020"
         },
         {
           "type": "first-track",
-          "artist": "Lykke Li",
-          "title": "I Follow Rivers (The Magician remix)",
-          "total": 80,
-          "year": "2011"
-        },
-        {
-          "type": "kast",
-          "year": "2025",
-          "artist": "Various",
-          "title": "Top 100 Favourite Classical Melodies",
-          "release_id": 12345236,
-          "medium": "CD",
-          "plays": 34,
-          "sameDay": 1
+          "artist": "Technotronic",
+          "title": "Pump Up the Jam - Edit",
+          "total": 37,
+          "year": "2015"
         },
         {
           "type": "busiest",
-          "year": "2009",
-          "plays": 134,
+          "year": "2021",
+          "plays": 149,
           "top": {
-            "name": "Alex Smoke",
-            "plays": 10
+            "name": "Aphex Twin",
+            "plays": 15
           }
         },
         {
           "type": "quietest",
-          "year": "2005",
-          "plays": 2,
+          "year": "2006",
+          "plays": 3,
           "top": {
-            "name": "Radiohead",
-            "plays": 2
+            "name": "Kate Bush",
+            "plays": 1
           }
         }
       ],
       "years": [
         {
           "year": "2025",
-          "plays": 30,
+          "plays": 141,
           "top": {
-            "name": "Edvard Grieg",
-            "plays": 11
+            "name": "Max Richter",
+            "plays": 21
           }
         },
         {
           "year": "2024",
-          "plays": 63,
+          "plays": 107,
           "top": {
-            "name": "Fat Freddy's Drop",
-            "plays": 10
+            "name": "Bremer/McCoy",
+            "plays": 7
           }
         },
         {
           "year": "2023",
-          "plays": 48,
+          "plays": 49,
           "top": {
-            "name": "Major Lazer",
-            "plays": 2
+            "name": "London Philharmonic Orchestra",
+            "plays": 29
           }
         },
         {
           "year": "2022",
-          "plays": 91,
+          "plays": 67,
           "top": {
-            "name": "Nils Frahm",
-            "plays": 18
+            "name": "Kelly Moran",
+            "plays": 2
           }
         },
         {
           "year": "2021",
-          "plays": 118,
+          "plays": 149,
           "top": {
-            "name": "Dole & Kom",
-            "plays": 8
+            "name": "Aphex Twin",
+            "plays": 15
           }
         },
         {
           "year": "2020",
-          "plays": 106,
+          "plays": 78,
           "top": {
-            "name": "Tycho",
-            "plays": 5
+            "name": "Rammstein",
+            "plays": 4
           }
         },
         {
           "year": "2019",
-          "plays": 103,
+          "plays": 85,
           "top": {
-            "name": "Robin Thicke",
-            "plays": 12
+            "name": "Moderat",
+            "plays": 14
           }
         },
         {
           "year": "2018",
-          "plays": 21,
+          "plays": 31,
           "top": {
-            "name": "Jon Hopkins",
-            "plays": 4
+            "name": "The Beatles",
+            "plays": 3
           }
         },
         {
           "year": "2017",
-          "plays": 91,
-          "top": {
-            "name": "Dua Lipa",
-            "plays": 4
-          }
+          "plays": 0,
+          "top": null
         },
         {
           "year": "2016",
-          "plays": 38,
+          "plays": 106,
           "top": {
-            "name": "Aphex Twin",
-            "plays": 10
+            "name": "16 Bit Lolitas",
+            "plays": 3
           }
         },
         {
           "year": "2015",
-          "plays": 13,
+          "plays": 82,
           "top": {
-            "name": "Paul Kalkbrenner",
+            "name": "Queen",
             "plays": 2
           }
         },
         {
           "year": "2014",
-          "plays": 37,
+          "plays": 3,
           "top": {
-            "name": "Anouk",
-            "plays": 2
+            "name": "The Cinematic Orchestra",
+            "plays": 3
           }
         },
         {
           "year": "2013",
-          "plays": 74,
-          "top": {
-            "name": "Booka Shade",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2012",
-          "plays": 42,
-          "top": {
-            "name": "Tiësto",
-            "plays": 8
-          }
-        },
-        {
-          "year": "2011",
-          "plays": 41,
-          "top": {
-            "name": "Ljubljana Symphony Orchestra",
-            "plays": 9
-          }
-        },
-        {
-          "year": "2010",
-          "plays": 89,
-          "top": {
-            "name": "Daft Punk",
-            "plays": 22
-          }
-        },
-        {
-          "year": "2009",
-          "plays": 134,
-          "top": {
-            "name": "Alex Smoke",
-            "plays": 10
-          }
-        },
-        {
-          "year": "2008",
-          "plays": 119,
-          "top": {
-            "name": "Lamb",
-            "plays": 23
-          }
-        },
-        {
-          "year": "2007",
-          "plays": 33,
-          "top": {
-            "name": "Fixkes",
-            "plays": 14
-          }
-        },
-        {
-          "year": "2006",
           "plays": 0,
           "top": null
         },
         {
-          "year": "2005",
-          "plays": 2,
+          "year": "2012",
+          "plays": 79,
           "top": {
-            "name": "Radiohead",
+            "name": "Lindstrøm",
+            "plays": 7
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 140,
+          "top": {
+            "name": "Avicii",
+            "plays": 1
+          }
+        },
+        {
+          "year": "2010",
+          "plays": 115,
+          "top": {
+            "name": "Girl Talk",
+            "plays": 14
+          }
+        },
+        {
+          "year": "2009",
+          "plays": 69,
+          "top": {
+            "name": "The Whitest Boy Alive",
+            "plays": 11
+          }
+        },
+        {
+          "year": "2008",
+          "plays": 80,
+          "top": {
+            "name": "Joss Stone",
             "plays": 2
           }
+        },
+        {
+          "year": "2007",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2006",
+          "plays": 3,
+          "top": {
+            "name": "Kate Bush",
+            "plays": 1
+          }
+        },
+        {
+          "year": "2005",
+          "plays": 0,
+          "top": null
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "Anouk",
-      "Daft Punk",
-      "Edvard Grieg",
-      "Fat Freddy's Drop",
-      "Lamb",
-      "Radiohead",
-      "Robin Thicke",
-      "Various"
+      "Joss Stone",
+      "London Philharmonic Orchestra",
+      "Max Richter",
+      "Moderat",
+      "Paco De Lucía",
+      "Queen",
+      "The Beatles"
     ],
-    "discogs": [
-      {
-        "years_ago": 1,
-        "text": "Vandaag 1 jaar geleden kwam Various – Top 100 Favourite Classical Melodies (None, CD Compilation / Box Set) in je collectie."
-      }
-    ]
+    "discogs": []
   }
 }
