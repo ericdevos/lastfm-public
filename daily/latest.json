@@ -1,54 +1,49 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T17:42:14+00:00",
-  "date": "2026-12-31",
-  "date_nl": "donderdag 31 december 2026",
-  "mail_date": "2027-01-01",
-  "data_until": "2027-01-01T17:35:32+00:00",
+  "generated_at": "2027-01-02T00:05:46+00:00",
+  "date": "2027-01-01",
+  "date_nl": "vrijdag 1 januari 2027",
+  "mail_date": "2027-01-02",
+  "data_until": "2027-01-01T19:21:16+00:00",
   "sync_ok": true,
   "import_days_skipped": 1,
   "yesterday": {
-    "plays": 104,
-    "avg_year": 78,
-    "year": 2026,
-    "verdict": "boven",
-    "line": "Gisteren: 104 nummers — boven je daggemiddelde van 2026 (78)."
+    "plays": 82,
+    "avg_year": 82,
+    "year": 2027,
+    "verdict": "gelijk",
+    "line": "Gisteren: 82 nummers — ongeveer gelijk aan je daggemiddelde van 2027 (82)."
   },
   "highlights": [
     {
-      "type": "comeback",
-      "label": "Comeback",
-      "text": "Voor het eerst sinds augustus 2019 weer Nickelback (1× gisteren)."
-    },
-    {
       "type": "new",
       "label": "Nieuwe aanwinst",
-      "text": "Je nieuwe aanwinst Justin Hurwitz – La La Land (Original Motion Picture Score) (CD Album, binnen sinds 24 december) draaide je gisteren 28×."
+      "text": "Je haalde onlangs Sven Van Hees – Gemini in huis (1 januari); gisteren draaide je 34 nummers van Sven Van Hees."
     },
     {
       "type": "waiting",
       "label": "Nog op de stapel",
-      "text": "Various – Merry XXX-Mas (CD Compilation, binnen sinds 26 december) wacht nog op zijn eerste draaibeurt."
+      "text": "Calixto Sánchez, Manolo Franco – El Camino De La Vida (CD, binnen sinds 1 januari) wacht nog op zijn eerste draaibeurt."
     }
   ],
   "tip": {
-    "date": "2027-01-01",
-    "faded_line": "NOFX – Heavy Petting Zoo (1996) — 158× gedraaid, piek in 2019, laatst op 30 augustus 2024, staat in je kast.",
+    "date": "2027-01-02",
+    "faded_line": "Stephan Bodzin – Powers of Ten — 158× gedraaid, piek in 2017, laatst op 23 december 2025.",
     "faded": {
       "type": "album",
-      "artist": "NOFX",
-      "album": "Heavy Petting Zoo",
+      "artist": "Stephan Bodzin",
+      "album": "Powers of Ten",
       "plays": 158,
-      "peak_year": 2019,
-      "last_played": "2024-08-30",
-      "rank": 362,
-      "in_collection": true,
+      "peak_year": 2017,
+      "last_played": "2025-12-23",
+      "rank": 364,
+      "in_collection": false,
       "rolling_stone_rank": null,
       "in_1001": false
     },
-    "kast_line": "The Who – Live At Leeds (1970, vinyl), klassieker uit je kast, #327 in de Rolling Stone 500, staat in 1001 Albums You Must Hear Before You Die, nog nooit gedraaid.",
+    "kast_line": "Bruce Springsteen – We Shall Overcome - The Seeger Sessions (2006, cd), nog nooit gedraaid.",
     "stats": {
-      "given": 69,
+      "given": 70,
       "followed": 22
     }
   },
@@ -56,221 +51,316 @@
     "lastfm": {
       "highlights": [
         {
-          "type": "round",
-          "n": 200000,
-          "artist": "Masis",
-          "title": "Good Life",
-          "year": "2020"
-        },
-        {
           "type": "first-artist",
-          "name": "Britney Spears",
-          "total": 296,
-          "year": "2008"
+          "name": "The Script",
+          "total": 275,
+          "year": "2009"
         },
         {
-          "type": "m-artist",
-          "name": "AIR",
-          "n": 1000,
-          "year": "2026"
+          "type": "m-album",
+          "artist": "Ferr",
+          "title": "As Above So Below",
+          "n": 250,
+          "year": "2023"
+        },
+        {
+          "type": "repeat",
+          "artist": "Oliver! (Musical Cast Recording);Mariska Van Kolck",
+          "title": "Hij Kan Niet Zonder Mij",
+          "n": 4,
+          "year": "2018"
         },
         {
           "type": "first-track",
-          "artist": "Anthony Hamilton",
-          "title": "The Truth",
-          "total": 32,
-          "year": "2008"
+          "artist": "Bloc Party",
+          "title": "Banquet (Phones disco edit)",
+          "total": 55,
+          "year": "2006"
+        },
+        {
+          "type": "kast",
+          "year": "2026",
+          "artist": "Trijntje Oosterhuis, The Clayton-Hamilton Jazz Orchestra",
+          "title": "Sundays In New York",
+          "release_id": 2652868,
+          "medium": "CD",
+          "plays": 65,
+          "sameDay": 17
         },
         {
           "type": "busiest",
           "year": "2022",
-          "plays": 130,
+          "plays": 143,
           "top": {
-            "name": "Be Svendsen",
-            "plays": 7
+            "name": "Bonobo",
+            "plays": 12
           }
         },
         {
           "type": "quietest",
-          "year": "2020",
-          "plays": 7,
+          "year": "2015",
+          "plays": 22,
           "top": {
-            "name": "George Fitzgerald",
-            "plays": 1
+            "name": "De Vrolijke Mereltjes",
+            "plays": 9
           }
         }
       ],
       "years": [
         {
           "year": "2026",
-          "plays": 63,
+          "plays": 62,
           "top": {
-            "name": "MGMT",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2025",
-          "plays": 70,
-          "top": {
-            "name": "Sting",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2024",
-          "plays": 35,
-          "top": {
-            "name": "Dire Straits",
-            "plays": 7
-          }
-        },
-        {
-          "year": "2023",
-          "plays": 51,
-          "top": {
-            "name": "Fat Freddy's Drop",
-            "plays": 18
-          }
-        },
-        {
-          "year": "2022",
-          "plays": 130,
-          "top": {
-            "name": "Be Svendsen",
-            "plays": 7
-          }
-        },
-        {
-          "year": "2021",
-          "plays": 37,
-          "top": {
-            "name": "The Jackson 5",
-            "plays": 2
-          }
-        },
-        {
-          "year": "2020",
-          "plays": 7,
-          "top": {
-            "name": "George Fitzgerald",
-            "plays": 1
-          }
-        },
-        {
-          "year": "2019",
-          "plays": 26,
-          "top": {
-            "name": "Traveling Wilburys",
-            "plays": 11
-          }
-        },
-        {
-          "year": "2018",
-          "plays": 58,
-          "top": {
-            "name": "The Cinematic Orchestra",
-            "plays": 12
-          }
-        },
-        {
-          "year": "2017",
-          "plays": 77,
-          "top": {
-            "name": "The Beatles",
-            "plays": 4
-          }
-        },
-        {
-          "year": "2016",
-          "plays": 59,
-          "top": {
-            "name": "Wolfgang Amadeus Mozart",
-            "plays": 3
-          }
-        },
-        {
-          "year": "2015",
-          "plays": 68,
-          "top": {
-            "name": "Hibernation",
+            "name": "Jay-Z",
             "plays": 14
           }
         },
         {
-          "year": "2014",
-          "plays": 0,
-          "top": null
-        },
-        {
-          "year": "2013",
-          "plays": 122,
+          "year": "2025",
+          "plays": 75,
           "top": {
-            "name": "Claude‐Michel Schönberg",
-            "plays": 24
+            "name": "Röyksopp",
+            "plays": 32
           }
         },
         {
-          "year": "2012",
-          "plays": 90,
+          "year": "2024",
+          "plays": 98,
           "top": {
-            "name": "Joss Stone",
-            "plays": 13
+            "name": "London Philharmonic Orchestra",
+            "plays": 25
           }
         },
         {
-          "year": "2011",
-          "plays": 42,
+          "year": "2023",
+          "plays": 70,
           "top": {
-            "name": "Jason Mraz",
+            "name": "Thievery Corporation",
+            "plays": 19
+          }
+        },
+        {
+          "year": "2022",
+          "plays": 143,
+          "top": {
+            "name": "Bonobo",
             "plays": 12
           }
         },
         {
-          "year": "2010",
-          "plays": 20,
+          "year": "2021",
+          "plays": 78,
           "top": {
-            "name": "The Cinematic Orchestra",
-            "plays": 7
+            "name": "Angus & Julia Stone",
+            "plays": 4
+          }
+        },
+        {
+          "year": "2020",
+          "plays": 61,
+          "top": {
+            "name": "Placebo",
+            "plays": 33
+          }
+        },
+        {
+          "year": "2019",
+          "plays": 78,
+          "top": {
+            "name": "Austin Wintory",
+            "plays": 10
+          }
+        },
+        {
+          "year": "2018",
+          "plays": 51,
+          "top": {
+            "name": "Justin Hurwitz",
+            "plays": 6
+          }
+        },
+        {
+          "year": "2017",
+          "plays": 36,
+          "top": {
+            "name": "Ludovico Einaudi",
+            "plays": 14
+          }
+        },
+        {
+          "year": "2016",
+          "plays": 0,
+          "top": null
+        },
+        {
+          "year": "2015",
+          "plays": 22,
+          "top": {
+            "name": "De Vrolijke Mereltjes",
+            "plays": 9
+          }
+        },
+        {
+          "year": "2014",
+          "plays": 27,
+          "top": {
+            "name": "Eels",
+            "plays": 14
+          }
+        },
+        {
+          "year": "2013",
+          "plays": 24,
+          "top": {
+            "name": "Andre Hazes",
+            "plays": 16
+          }
+        },
+        {
+          "year": "2012",
+          "plays": 44,
+          "top": {
+            "name": "Daft Punk",
+            "plays": 17
+          }
+        },
+        {
+          "year": "2011",
+          "plays": 34,
+          "top": {
+            "name": "Kyteman",
+            "plays": 14
+          }
+        },
+        {
+          "year": "2010",
+          "plays": 80,
+          "top": {
+            "name": "Anouk",
+            "plays": 13
           }
         },
         {
           "year": "2009",
-          "plays": 50,
+          "plays": 106,
           "top": {
-            "name": "Nina Kinert",
+            "name": "Terranova",
             "plays": 12
           }
         },
         {
           "year": "2008",
-          "plays": 48,
+          "plays": 60,
           "top": {
-            "name": "Common",
-            "plays": 12
+            "name": "will.i.am",
+            "plays": 15
           }
         },
         {
           "year": "2007",
-          "plays": 0,
-          "top": null
+          "plays": 65,
+          "top": {
+            "name": "Editors",
+            "plays": 11
+          }
         },
         {
           "year": "2006",
-          "plays": 0,
-          "top": null
+          "plays": 27,
+          "top": {
+            "name": "Harry Gregson-Williams",
+            "plays": 13
+          }
         }
       ]
     },
     "lastfm_artists_in_collection": [
-      "AIR",
-      "Dire Straits",
-      "Fat Freddy's Drop",
-      "Jason Mraz",
-      "Joss Stone",
-      "The Beatles",
-      "Traveling Wilburys"
+      "Anouk",
+      "Austin Wintory",
+      "Bloc Party",
+      "Bonobo",
+      "Daft Punk",
+      "Editors",
+      "Eels",
+      "Jay-Z",
+      "Justin Hurwitz",
+      "Kyteman",
+      "London Philharmonic Orchestra",
+      "Placebo",
+      "Röyksopp",
+      "The Script",
+      "Thievery Corporation",
+      "Trijntje Oosterhuis, The Clayton-Hamilton Jazz Orchestra"
     ],
-    "discogs": []
+    "discogs": [
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Vangelis – Themes (1989, CD Compilation Reissue Stereo) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Missy Elliott – Under Construction (2002, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Santana – Abraxas (1970, CD Album Reissue Remastered Special Edition Stereo) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam K's Choice – Paradise In Me (1995, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Krezip – Run Around (1998, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam K's Choice – Cocoon Crash (1998, CD Album Reissue) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Trijntje Oosterhuis, Metropole Orchestra – The Look Of Love (Burt Bacharach Songbook) (2006, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Alicia Keys – As I Am (2007, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Trijntje Oosterhuis – For Once In My Life - Songs Of Stevie Wonder - Live (1999, CD) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Leonard Bernstein – West Side Story (The Original Sound Track Recording) (1961, CD Album Reissue Remastered) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Ome Henk – Ome Henk Slaat Wild Om Zich Heen (1994, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Trijntje Oosterhuis, The Clayton-Hamilton Jazz Orchestra – Sundays In New York (2011, CD Album Stereo) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam K's Choice – Echo Mountain (2010, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Gustav Mahler, Roberta Alexander, Concertgebouworkest, Bernard Haitink – Symphony No. 4 (1984, CD) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Ludwig van Beethoven, Arthur Grumiaux, Concertgebouworkest, Sir Colin Davis, Philharmonia Orchestra, Edo de Waart – Violin Concerto / Violin Romances Nos. 1 & 2 (1987, CD Compilation Reissue Remastered) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Van Dik Hout – Van Dik Hout (1994, CD Album) in je collectie."
+      },
+      {
+        "years_ago": 1,
+        "text": "Vandaag 1 jaar geleden kwam Ludwig van Beethoven, Arthur Jussen, Lucas Jussen – Piano Sonates (2010, CD Album) in je collectie."
+      }
+    ]
   }
 }
